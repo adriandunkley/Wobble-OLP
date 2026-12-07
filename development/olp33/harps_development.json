@@ -1,0 +1,41 @@
+[
+  {
+    "star": "GJ514",
+    "n": 156,
+    "learners": 15,
+    "active_folds": 5,
+    "fold_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "star": "HD20003",
+    "n": 196,
+    "learners": 15,
+    "active_folds": 5,
+    "fold_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "star": "GJ436",
+    "n": 135,
+    "learners": 15,
+    "active_folds": 4,
+    "fold_errors": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]
