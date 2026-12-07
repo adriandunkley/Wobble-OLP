@@ -1,0 +1,122 @@
+{
+  "completed": 30,
+  "failures": [],
+  "nights": 3149,
+  "catalogue_sha256": "97ccfd3bfbfa30bdd77c7713d9ecf8220fec1e5a183f87dc3cc57f578114838b",
+  "strata": {
+    "stratified": {
+      "GLS": {
+        "eligible": 15,
+        "any_peak_matches": 8,
+        "passed_matches": 3,
+        "accepted_peaks": 8,
+        "accepted_stars": 7,
+        "unlabelled_passed": 1,
+        "priority_candidates": 1
+      },
+      "LIN": {
+        "eligible": 15,
+        "any_peak_matches": 8,
+        "passed_matches": 5,
+        "accepted_peaks": 11,
+        "accepted_stars": 9,
+        "unlabelled_passed": 2,
+        "priority_candidates": 2
+      },
+      "nested": {
+        "eligible": 15,
+        "any_peak_matches": 8,
+        "passed_matches": 2,
+        "accepted_peaks": 8,
+        "accepted_stars": 7,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      },
+      "split": {
+        "eligible": 15,
+        "any_peak_matches": 8,
+        "passed_matches": 2,
+        "accepted_peaks": 8,
+        "accepted_stars": 7,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      }
+    },
+    "illustrative": {
+      "GLS": {
+        "eligible": 10,
+        "any_peak_matches": 8,
+        "passed_matches": 4,
+        "accepted_peaks": 5,
+        "accepted_stars": 4,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      },
+      "LIN": {
+        "eligible": 10,
+        "any_peak_matches": 7,
+        "passed_matches": 4,
+        "accepted_peaks": 6,
+        "accepted_stars": 5,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      },
+      "nested": {
+        "eligible": 10,
+        "any_peak_matches": 9,
+        "passed_matches": 4,
+        "accepted_peaks": 6,
+        "accepted_stars": 5,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      },
+      "split": {
+        "eligible": 10,
+        "any_peak_matches": 9,
+        "passed_matches": 4,
+        "accepted_peaks": 6,
+        "accepted_stars": 5,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      }
+    },
+    "all": {
+      "GLS": {
+        "eligible": 25,
+        "any_peak_matches": 16,
+        "passed_matches": 7,
+        "accepted_peaks": 13,
+        "accepted_stars": 11,
+        "unlabelled_passed": 1,
+        "priority_candidates": 1
+      },
+      "LIN": {
+        "eligible": 25,
+        "any_peak_matches": 15,
+        "passed_matches": 9,
+        "accepted_peaks": 17,
+        "accepted_stars": 14,
+        "unlabelled_passed": 2,
+        "priority_candidates": 2
+      },
+      "nested": {
+        "eligible": 25,
+        "any_peak_matches": 17,
+        "passed_matches": 6,
+        "accepted_peaks": 14,
+        "accepted_stars": 12,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      },
+      "split": {
+        "eligible": 25,
+        "any_peak_matches": 17,
+        "passed_matches": 6,
+        "accepted_peaks": 14,
+        "accepted_stars": 12,
+        "unlabelled_passed": 0,
+        "priority_candidates": 0
+      }
+    }
+  }
+}

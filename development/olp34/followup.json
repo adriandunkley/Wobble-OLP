@@ -1,0 +1,96 @@
+{
+  "HD103720": {
+    "candidate_days": 5.435125,
+    "known_days": 4.5557,
+    "lin_power_before": 0.4197088118198415,
+    "lin_power_after_known_orbit_and_first_harmonic": 0.026068852596446642,
+    "amplitude_before_ms": 57.820750344321276,
+    "amplitude_after_ms": 2.603400602675136,
+    "spectral_window_power_at_frequency_difference": 0.21211547317745305,
+    "frequency_difference_period_days": 28.15566871819655,
+    "residual_rms_ms": 8.5366622773581
+  },
+  "GJ798": {
+    "candidate_days": 27.131893,
+    "nights": 65,
+    "baseline_days": 5083.05013709981,
+    "lin_power": 0.32482618253565915,
+    "gls_power": 0.17099831829833637,
+    "nested_power": 0.172702436960053,
+    "strongest_lin_period_days": 27.124066900212426,
+    "strongest_gls_period_days": 26.696691896532602,
+    "strongest_nested_period_days": 26.282575683039337,
+    "activity": [
+      {
+        "indicator": "CRX",
+        "peak_period_days": 2.2935881856781015,
+        "power_at_candidate": 0.003110556205416664,
+        "relative_power": 0.012233494501432265
+      },
+      {
+        "indicator": "dLW",
+        "peak_period_days": 479.5330318018687,
+        "power_at_candidate": 0.0306196719197061,
+        "relative_power": 0.049885090786976026
+      },
+      {
+        "indicator": "Halpha",
+        "peak_period_days": 14.640121362614655,
+        "power_at_candidate": 0.026418681161077127,
+        "relative_power": 0.10589357338618134
+      },
+      {
+        "indicator": "NaD1",
+        "peak_period_days": 479.5330318018687,
+        "power_at_candidate": 0.04082968585729137,
+        "relative_power": 0.09165444322681984
+      },
+      {
+        "indicator": "NaD2",
+        "peak_period_days": 368.33696645650787,
+        "power_at_candidate": 0.05157723145412022,
+        "relative_power": 0.16942107974258536
+      },
+      {
+        "indicator": "FWHM_DRS",
+        "peak_period_days": 488.75482087498165,
+        "power_at_candidate": 0.030799581564054532,
+        "relative_power": 0.05982793409827287
+      },
+      {
+        "indicator": "CONTRAST_DRS",
+        "peak_period_days": 479.5330318018687,
+        "power_at_candidate": 0.05473090120581158,
+        "relative_power": 0.08958360989214423
+      },
+      {
+        "indicator": "BIS",
+        "peak_period_days": 1694.3500456999363,
+        "power_at_candidate": 0.0040293155080625125,
+        "relative_power": 0.019145527595885913
+      },
+      {
+        "indicator": "RHKp",
+        "peak_period_days": 5083.05013709981,
+        "power_at_candidate": 0.0059529305870452765,
+        "relative_power": 0.007475302040742255
+      }
+    ],
+    "halves": [
+      {
+        "nights": 33,
+        "best_period_days": 15.8845316784369,
+        "candidate_power": 0.4296294284482549,
+        "candidate_amplitude_ms": 1.5984005903576808
+      },
+      {
+        "nights": 32,
+        "best_period_days": 2.489007020419062,
+        "candidate_power": 0.20307192988042896,
+        "candidate_amplitude_ms": 1.1310012385468757
+      }
+    ],
+    "lin_null_rms_ms": 1.6355135356055244,
+    "lin_orbit_rms_ms": 1.3766133526739692
+  }
+}

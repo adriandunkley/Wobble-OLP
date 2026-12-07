@@ -1,0 +1,215 @@
+{
+  "salt": "OLP34-retrospective-2026-12-06",
+  "selection": [
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "HD7199",
+      "role": "stratified",
+      "host": "HD 7199"
+    },
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "GJ3470",
+      "role": "stratified",
+      "host": "GJ 3470"
+    },
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "HD175607",
+      "role": "stratified",
+      "host": "HD 175607"
+    },
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "HD16417",
+      "role": "stratified",
+      "host": "HD 16417"
+    },
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "GJ880",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "GJ1",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "GJ204",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round1",
+      "suffix": "",
+      "target": "GJ2066",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "BD-141137",
+      "role": "stratified",
+      "host": "TOI-421"
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "HD103720",
+      "role": "stratified",
+      "host": "HD 103720"
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "BD-132130",
+      "role": "stratified",
+      "host": "BD-13 2130"
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "HD25171",
+      "role": "stratified",
+      "host": "HD 25171"
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "HD61383",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "HD157830",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "GJ798",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round2",
+      "suffix": "2",
+      "target": "HD11397",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "HD42618",
+      "role": "stratified",
+      "host": "HD 42618"
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "HD43629",
+      "role": "stratified",
+      "host": "TOI-880"
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "HD210277",
+      "role": "stratified",
+      "host": "HD 210277"
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "HD106315",
+      "role": "stratified",
+      "host": "HD 106315"
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "GJ9075",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "GJ784",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "BD-17751",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round3",
+      "suffix": "3",
+      "target": "HD66040",
+      "role": "stratified",
+      "host": null
+    },
+    {
+      "pool": "round1_demo",
+      "suffix": "",
+      "target": "GJ551",
+      "role": "illustrative",
+      "host": "Proxima Cen"
+    },
+    {
+      "pool": "round1_demo",
+      "suffix": "",
+      "target": "GJ581",
+      "role": "illustrative",
+      "host": "GJ 581"
+    },
+    {
+      "pool": "round1_demo",
+      "suffix": "",
+      "target": "GJ674",
+      "role": "illustrative",
+      "host": "GJ 674"
+    },
+    {
+      "pool": "round1_demo",
+      "suffix": "",
+      "target": "GJ876",
+      "role": "illustrative",
+      "host": "GJ 876"
+    },
+    {
+      "pool": "round1_demo",
+      "suffix": "",
+      "target": "HD41248",
+      "role": "illustrative",
+      "host": null
+    },
+    {
+      "pool": "round1_demo",
+      "suffix": "",
+      "target": "GJ436",
+      "role": "illustrative",
+      "host": "GJ 436"
+    }
+  ]
+}
