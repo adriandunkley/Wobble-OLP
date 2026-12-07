@@ -1,0 +1,691 @@
+{
+  "sha256": "d9b0e02b9581791c95e4ba3256221b28edf076d13617a0ac3351f2ba41c45a39",
+  "metrics": {
+    "word_count": 3902,
+    "sentence_count": 254,
+    "sentence_mean": 15.307086614173228,
+    "sentence_median": 14.0,
+    "sentence_sd": 8.7797033371362,
+    "sentence_cv": 0.5735711542264904,
+    "opening_hhi": 0.005270010540021079,
+    "opening_entropy_normalized": 0.9881643987125962,
+    "marker_rate_per_1000": 1.2813941568426448,
+    "repetition_3gram": 0.02641025641025641,
+    "repetition_4gram": 0.007694280584765324,
+    "repetition_5gram": 0.0028219599794766545
+  },
+  "terms": {
+    "delve": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "delves": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "delving": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "intricate": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "pivotal": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "realm": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "showcasing": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "comprehensive": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "underscores": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "crucial": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "notably": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "additionally": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "potential": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "findings": {
+      "count": 1,
+      "per_1000": 0.25627883136852897
+    },
+    "across": {
+      "count": 1,
+      "per_1000": 0.25627883136852897
+    },
+    "within": {
+      "count": 3,
+      "per_1000": 0.7688364941055869
+    }
+  },
+  "phrase_hits": {},
+  "repeated_openings": [
+    {
+      "opening": "doi https",
+      "count": 5
+    },
+    {
+      "opening": "the original",
+      "count": 4
+    },
+    {
+      "opening": "the initial",
+      "count": 4
+    },
+    {
+      "opening": "this is",
+      "count": 4
+    },
+    {
+      "opening": "they are",
+      "count": 3
+    },
+    {
+      "opening": "the audit",
+      "count": 3
+    },
+    {
+      "opening": "they do",
+      "count": 2
+    },
+    {
+      "opening": "the neural",
+      "count": 2
+    },
+    {
+      "opening": "the cap",
+      "count": 2
+    },
+    {
+      "opening": "this checkpoint",
+      "count": 2
+    },
+    {
+      "opening": "the exact",
+      "count": 2
+    },
+    {
+      "opening": "the full",
+      "count": 2
+    },
+    {
+      "opening": "these are",
+      "count": 2
+    },
+    {
+      "opening": "the corrected",
+      "count": 2
+    },
+    {
+      "opening": "astronomy astrophysics",
+      "count": 2
+    }
+  ],
+  "repeated_ngrams": {
+    "3": [
+      {
+        "phrase": "https doi org",
+        "count": 8
+      },
+      {
+        "phrase": "doi https doi",
+        "count": 7
+      },
+      {
+        "phrase": "amplitude m s",
+        "count": 4
+      },
+      {
+        "phrase": "the reserved stellar",
+        "count": 3
+      },
+      {
+        "phrase": "reserved stellar pool",
+        "count": 3
+      },
+      {
+        "phrase": "they do not",
+        "count": 3
+      },
+      {
+        "phrase": "it does not",
+        "count": 3
+      },
+      {
+        "phrase": "this is a",
+        "count": 3
+      },
+      {
+        "phrase": "they are not",
+        "count": 3
+      },
+      {
+        "phrase": "to m s",
+        "count": 3
+      },
+      {
+        "phrase": "the original preparation",
+        "count": 2
+      },
+      {
+        "phrase": "espresso observations of",
+        "count": 2
+      },
+      {
+        "phrase": "observations of proxima",
+        "count": 2
+      },
+      {
+        "phrase": "the neural vetter",
+        "count": 2
+      },
+      {
+        "phrase": "not establish a",
+        "count": 2
+      },
+      {
+        "phrase": "incorrect period peaks",
+        "count": 2
+      },
+      {
+        "phrase": "the rebuilt activity",
+        "count": 2
+      },
+      {
+        "phrase": "the original v",
+        "count": 2
+      },
+      {
+        "phrase": "code was recovered",
+        "count": 2
+      },
+      {
+        "phrase": "recovered from the",
+        "count": 2
+      },
+      {
+        "phrase": "legacy preparation verification",
+        "count": 2
+      },
+      {
+        "phrase": "uses the same",
+        "count": 2
+      },
+      {
+        "phrase": "are retained in",
+        "count": 2
+      },
+      {
+        "phrase": "the initial protocol",
+        "count": 2
+      },
+      {
+        "phrase": "gj and hd",
+        "count": 2
+      },
+      {
+        "phrase": "nasa exoplanet archive",
+        "count": 2
+      },
+      {
+        "phrase": "and is not",
+        "count": 2
+      },
+      {
+        "phrase": "gls lin nested",
+        "count": 2
+      },
+      {
+        "phrase": "lin nested olp",
+        "count": 2
+      },
+      {
+        "phrase": "nested olp split",
+        "count": 2
+      }
+    ],
+    "4": [
+      {
+        "phrase": "doi https doi org",
+        "count": 7
+      },
+      {
+        "phrase": "the reserved stellar pool",
+        "count": 3
+      },
+      {
+        "phrase": "espresso observations of proxima",
+        "count": 2
+      },
+      {
+        "phrase": "gls lin nested olp",
+        "count": 2
+      },
+      {
+        "phrase": "lin nested olp split",
+        "count": 2
+      },
+      {
+        "phrase": "nested olp split olp",
+        "count": 2
+      },
+      {
+        "phrase": "olp split olp gls",
+        "count": 2
+      },
+      {
+        "phrase": "it does not mean",
+        "count": 2
+      },
+      {
+        "phrase": "family has reference draws",
+        "count": 2
+      },
+      {
+        "phrase": "has reference draws and",
+        "count": 2
+      },
+      {
+        "phrase": "reference draws and calibration",
+        "count": 2
+      },
+      {
+        "phrase": "draws and calibration draws",
+        "count": 2
+      },
+      {
+        "phrase": "days with amplitude m",
+        "count": 2
+      },
+      {
+        "phrase": "with amplitude m s",
+        "count": 2
+      },
+      {
+        "phrase": "amplitude m s and",
+        "count": 2
+      },
+      {
+        "phrase": "they are not a",
+        "count": 2
+      },
+      {
+        "phrase": "from to m s",
+        "count": 2
+      },
+      {
+        "phrase": "it is a diagnostic",
+        "count": 2
+      },
+      {
+        "phrase": "is a diagnostic rather",
+        "count": 2
+      },
+      {
+        "phrase": "a diagnostic rather than",
+        "count": 2
+      },
+      {
+        "phrase": "residual degrees of freedom",
+        "count": 2
+      },
+      {
+        "phrase": "https arxiv org abs",
+        "count": 2
+      },
+      {
+        "phrase": "journal doi https doi",
+        "count": 2
+      },
+      {
+        "phrase": "k and m dwarfs",
+        "count": 2
+      }
+    ],
+    "5": [
+      {
+        "phrase": "gls lin nested olp split",
+        "count": 2
+      },
+      {
+        "phrase": "lin nested olp split olp",
+        "count": 2
+      },
+      {
+        "phrase": "nested olp split olp gls",
+        "count": 2
+      },
+      {
+        "phrase": "family has reference draws and",
+        "count": 2
+      },
+      {
+        "phrase": "has reference draws and calibration",
+        "count": 2
+      },
+      {
+        "phrase": "reference draws and calibration draws",
+        "count": 2
+      },
+      {
+        "phrase": "days with amplitude m s",
+        "count": 2
+      },
+      {
+        "phrase": "with amplitude m s and",
+        "count": 2
+      },
+      {
+        "phrase": "it is a diagnostic rather",
+        "count": 2
+      },
+      {
+        "phrase": "is a diagnostic rather than",
+        "count": 2
+      },
+      {
+        "phrase": "journal doi https doi org",
+        "count": 2
+      }
+    ]
+  },
+  "rhetorical_roles": [
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "method",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "method",
+    "method",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "method",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "result",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "method",
+    "other",
+    "limitation",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "limitation",
+    "other",
+    "other",
+    "result",
+    "method",
+    "result",
+    "other",
+    "other",
+    "other",
+    "method",
+    "method",
+    "method",
+    "other",
+    "other",
+    "other",
+    "method",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "limitation",
+    "result",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "method",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "limitation",
+    "method",
+    "other",
+    "result",
+    "other",
+    "other",
+    "result",
+    "other",
+    "limitation",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "limitation",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "method",
+    "other",
+    "other",
+    "result"
+  ],
+  "role_transitions": {
+    "other -> other": 146,
+    "other -> result": 15,
+    "result -> other": 15,
+    "other -> method": 28,
+    "method -> other": 29,
+    "method -> method": 6,
+    "other -> limitation": 6,
+    "limitation -> other": 4,
+    "result -> method": 1,
+    "method -> result": 1,
+    "limitation -> result": 1,
+    "limitation -> method": 1
+  },
+  "limits": [
+    "Editorial diagnostics, not authorship evidence or AI probability.",
+    "Regex sentence and role heuristics are not syntactic parsing.",
+    "Inspect extraction; abbreviated, mathematical and unordered passage text can distort counts.",
+    "Marker list is a small review vocabulary, not the complete published marker sets."
+  ],
+  "input": "/workspace/scratch/8c361ed0989e/Wobble-OLP/development/olp35/RESEARCH_REPORT.md"
+}

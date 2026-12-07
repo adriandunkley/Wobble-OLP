@@ -1,0 +1,54 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T02:44:55 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T02:44:55	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F155%2F111%2Ftable2&ID=HD+196877&-out.all=&-out.max=10	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+
+#RESOURCE=yCat_51550111
+#Name: J/AJ/155/111
+#Title: Abundances in the local region. III. Southern dwarfs (Luck, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/aj/155/111	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/aj/155/111	    IVOID of underlying data collection
+#INFO	creator=Luck R.E.	    First author or institution
+#INFO	cites=bibcode:2018AJ....155..111L	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/155/111	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.51550111	    Dataset identifier that can be used for citation
+#INFO	publication_date=2019-01-07	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_AJ_155_111_table2:
+#Name: J/AJ/155/111/table2
+#Title: Effective temperature, mass, and age data
+#Column	ID	(a12)	Primary identifier (G1)	[ucd=meta.id;meta.main]
+#Column	Teff	(I4)	[4174/6815] Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I2)	[8/99]? Standard deviation in Teff	[ucd=stat.error;phys.temperature.effective]
+#Column	o_Teff	(I2)	[1/13] Number of color(s) used to derive Teff	[ucd=meta.number]
+#Column	logL	(F5.2)	[-1.12/0.79] Log luminosity (logL/L_{Sun}_)	[ucd=phys.luminosity]
+#Column	B1Mass	(F5.2)	[0.62/1.45]? Mass determined from the Bertelli et al. (1994, J/A+AS/106/275) isochrones	[ucd=phys.mass]
+#Column	B1Age	(F5.2)	[0.63/12.02]? Age determined from the Bertelli et al. (1994, J/A+AS/106/275) isochrones	[ucd=time.age]
+#Column	DMass	(F5.2)	[0.57/1.49]? Mass determined from the Dotter et al. (2008ApJS..178...89D) isochrones	[ucd=phys.mass]
+#Column	DAge	(F5.2)	[0.6/12.5]? Age determined from the Dotter et al. (2008ApJS..178...89D) isochrones	[ucd=time.age]
+#Column	YMass	(F5.2)	[0.58/1.51]? Mass determined from the Demarque et al. (2004ApJS..155..667D) isochrones	[ucd=phys.mass]
+#Column	YAge	(F5.2)	[0.6/12.0]? Age determined from the Demarque et al. (2004ApJS..155..667D) isochrones	[ucd=time.age]
+#Column	B2Mass	(F5.2)	[0.56/1.48]? Mass determined from the BaSTI Team (2016) isochrones (1)	[ucd=phys.mass]
+#Column	B2Age	(F5.2)	[0.6/12.5]? Age determined from the BaSTI Team (2016) isochrones (1)	[ucd=time.age]
+#Column	Massavg	(F5.2)	[0.57/1.47]? Average mass	[ucd=phys.mass]
+#Column	MRange	(F5.2)	[0/0.49]? Range in mass determination	[ucd=stat.error]
+#Column	Ageavg	(F5.2)	[0.6/12.13]? Average age	[ucd=time.age;stat.mean]
+#Column	ARange	(F5.2)	[0/10.79]? Range in age determination	[ucd=stat.error]
+#Column	Mass	(F5.2)	[0.57/1.47] Adopted mass (2)	[ucd=phys.mass]
+#Column	logg	(F5.2)	[3.79/5.13] Log surface gravity (G2)	[ucd=phys.gravity]
+ID	Teff	e_Teff	o_Teff	logL	B1Mass	B1Age	DMass	DAge	YMass	YAge	B2Mass	B2Age	Massavg	MRange	Ageavg	ARange	Mass	logg
+ 	K	K	 	[Lsun]	Msun	Gyr	Msun	Gyr	Msun	Gyr	Msun	Gyr	Msun	Msun	Gyr	Gyr	Msun	[cm/s2]
+------------	----	--	--	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----
+HD 196877   	4174	66	12	-1.12	     	     	     	     	 0.58	 0.60	 0.56	 5.29	 0.57	 0.02	 2.95	 4.69	 0.57	 4.74
+

@@ -1,0 +1,47 @@
+{
+  "code_sha256": "7cb455cc0f690a6ab4ae7813538d8e96be6ca85b779bfd5436e3fcc15f0ecc2b",
+  "helper_sha256": "78a8c31e5105628f9bd6b0eb4aeabc1f248402a6395734dbc0075cd2f2edcf19",
+  "protocol_sha256": "78626b2593000cc5fccec4e35dfa5c7e9ceb7354c60197507bba01a272c23011",
+  "original": {
+    "input_sha256": "c462eb56db844a0bf7e2ac28bb9c23fc2ba4f6ed327b70e898eeaf6262deb0fa",
+    "nights": 85,
+    "nuisance_rank": 15,
+    "known_keplerian": {
+      "period_days": 4.555853310031507,
+      "eccentricity": 0.0888069466319135,
+      "omega_rad": -1.5627429342843073,
+      "mean_anomaly_reference_rad": 2.099564895109949,
+      "jitter_ms": 7.475161374468537,
+      "nll": 293.6959223225604,
+      "success": true
+    },
+    "known_semiamplitude_ms": 87.8204484317788,
+    "candidate_period_days": 5.435125,
+    "candidate_amplitude_before_known_ms": 49.826177252489366,
+    "candidate_amplitude_after_known_ms": 2.6622075042375117,
+    "known_model_residual_rms_ms": 7.629682924017416,
+    "after_alias_residual_rms_ms": 7.470544981005532,
+    "note": "The added alias fit holds known-orbit P/e/mean-anomaly fixed, then jointly refits its two linear Keplerian coefficients, nuisance coefficients, alias coefficients and jitter. Post-selection diagnostic; no independent planet test."
+  },
+  "rebuilt": {
+    "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+    "nights": 85,
+    "nuisance_rank": 15,
+    "known_keplerian": {
+      "period_days": 4.555789404803625,
+      "eccentricity": 0.09339302606146588,
+      "omega_rad": -1.6889724000209296,
+      "mean_anomaly_reference_rad": 2.169244976250905,
+      "jitter_ms": 6.2321889304974665,
+      "nll": 279.7873398299078,
+      "success": true
+    },
+    "known_semiamplitude_ms": 87.38015292595006,
+    "candidate_period_days": 5.435125,
+    "candidate_amplitude_before_known_ms": 54.050351814986655,
+    "candidate_amplitude_after_known_ms": 1.7868450009644956,
+    "known_model_residual_rms_ms": 6.524165227309886,
+    "after_alias_residual_rms_ms": 6.454144596975941,
+    "note": "The added alias fit holds known-orbit P/e/mean-anomaly fixed, then jointly refits its two linear Keplerian coefficients, nuisance coefficients, alias coefficients and jitter. Post-selection diagnostic; no independent planet test."
+  }
+}

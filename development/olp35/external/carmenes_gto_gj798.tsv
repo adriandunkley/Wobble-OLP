@@ -1,0 +1,50 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T02:47:09 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T02:47:09	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F670%2FA139%2Ftable1&-c=310.57826226+-52.69926454&-c.rs=60&-out.all=&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=310.578262-52.699265,rs=60.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_36700139
+#Name: J/A+A/670/A139
+#Title: CARMENES search for exoplanets around M dwarfs (Ribas+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/670/a139	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/670/a139	    IVOID of underlying data collection
+#INFO	creator=Ribas I.	    First author or institution
+#INFO	cites=bibcode:2023A&A...670A.139R	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/670/A139	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36700139	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	J_A_A_670_A139_table1:
+#Name: J/A+A/670/A139/table1
+#Title: CARMENES GTO stars properties
+#Column	Karmn	(A11)	CARMENES star name	[ucd=meta.id]
+#Column	Name	(a24)	Alternative star name	[ucd=meta.id;meta.main]
+#Column	NAVC	(I3)	? Number of nightly zero point corrected radial velocity measurements	[ucd=meta.number]
+#Column	NRVC	(I3)	Number of spectra in DR1	[ucd=meta.number]
+#Column	Mass	(F7.4)	? Mass of the star in solar units	[ucd=phys.mass]
+#Column	e_Mass	(F7.4)	? Mass of the star uncertainty	[ucd=stat.error;phys.mass]
+#Column	Rad	(F7.4)	? Radius of the star in solar units	[ucd=phys.size.radius]
+#Column	e_Rad	(F7.4)	? Radius of the star uncertainty	[ucd=stat.error]
+#Column	Teff	(I4)	? Effective temperature of the star	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	? Effective temperature uncertainty	[ucd=stat.error;phys.temperature.effective]
+#Column	Prot	(F6.2)	? Rotation period of the star	[ucd=time.period]
+#Column	Ref	(A6)	Reference of the rotation period (1)	[ucd=meta.note]
+#Column	Survey	(A4)	Survey flag (2)	[ucd=meta.code.error]
+#Column	Comm	(a17)	Comments (3)	[ucd=meta.note]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]

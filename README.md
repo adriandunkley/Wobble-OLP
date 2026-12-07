@@ -8,6 +8,8 @@ The original study reports three held-out HARPS RVBank cohorts of 134, 174 and 2
 
 ## Records
 
+- [OLP 3.5 expanded analysis, ESPRESSO control and neural audit](development/olp35/RESEARCH_REPORT.md): corrected implementation and exact historical preparation recovery; scientific status remains **REVISE**.
+- [Complete research files on Google Drive](https://drive.google.com/drive/folders/1iZfwfoGTB3lR2ipD8CwwXFKQ6VLcWZPu)
 - [Technical audit and verification results](audit/2026-12-06-vetting.md)
 - [Round 1 registration](research/claims_registered.md)
 - [Rounds 2 and 3 registration](research/claims_registered_r2.md)

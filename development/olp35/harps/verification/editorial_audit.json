@@ -1,0 +1,406 @@
+{
+  "sha256": "08ddea1903ea504d48866a5dc285196a9a2e1a7ebc669d16e4961b1b8e21eda1",
+  "metrics": {
+    "word_count": 1333,
+    "sentence_count": 90,
+    "sentence_mean": 14.811111111111112,
+    "sentence_median": 12.0,
+    "sentence_sd": 13.557115503455462,
+    "sentence_cv": 0.9153341300157476,
+    "opening_hhi": 0.01234567901234568,
+    "opening_entropy_normalized": 0.9950689572584053,
+    "marker_rate_per_1000": 3.7509377344336086,
+    "repetition_3gram": 0.021788129226145755,
+    "repetition_4gram": 0.012030075187969926,
+    "repetition_5gram": 0.007524454477050414
+  },
+  "terms": {
+    "delve": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "delves": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "delving": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "intricate": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "pivotal": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "realm": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "showcasing": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "comprehensive": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "underscores": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "crucial": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "notably": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "additionally": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "potential": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "findings": {
+      "count": 0,
+      "per_1000": 0.0
+    },
+    "across": {
+      "count": 2,
+      "per_1000": 1.5003750937734435
+    },
+    "within": {
+      "count": 3,
+      "per_1000": 2.250562640660165
+    }
+  },
+  "phrase_hits": {},
+  "repeated_openings": [
+    {
+      "opening": "the new",
+      "count": 3
+    },
+    {
+      "opening": "it does",
+      "count": 2
+    },
+    {
+      "opening": "the old",
+      "count": 2
+    }
+  ],
+  "repeated_ngrams": {
+    "3": [
+      {
+        "phrase": "the old preparation",
+        "count": 3
+      },
+      {
+        "phrase": "harps rvbank ver",
+        "count": 3
+      },
+      {
+        "phrase": "rvbank ver csv",
+        "count": 3
+      },
+      {
+        "phrase": "ver csv zip",
+        "count": 3
+      },
+      {
+        "phrase": "it does not",
+        "count": 2
+      },
+      {
+        "phrase": "from the observed",
+        "count": 2
+      },
+      {
+        "phrase": "supplied with olp",
+        "count": 2
+      },
+      {
+        "phrase": "prep py prep",
+        "count": 2
+      },
+      {
+        "phrase": "py prep py",
+        "count": 2
+      },
+      {
+        "phrase": "verify legacy preparation",
+        "count": 2
+      },
+      {
+        "phrase": "legacy preparation py",
+        "count": 2
+      },
+      {
+        "phrase": "retained nightly counts",
+        "count": 2
+      },
+      {
+        "phrase": "openblas num threads",
+        "count": 2
+      },
+      {
+        "phrase": "num threads omp",
+        "count": 2
+      },
+      {
+        "phrase": "threads omp num",
+        "count": 2
+      },
+      {
+        "phrase": "omp num threads",
+        "count": 2
+      },
+      {
+        "phrase": "num threads python",
+        "count": 2
+      },
+      {
+        "phrase": "py raw absolute",
+        "count": 2
+      },
+      {
+        "phrase": "raw absolute path",
+        "count": 2
+      },
+      {
+        "phrase": "absolute path harps",
+        "count": 2
+      },
+      {
+        "phrase": "path harps rvbank",
+        "count": 2
+      },
+      {
+        "phrase": "csv zip metadata",
+        "count": 2
+      },
+      {
+        "phrase": "metadata metadata out",
+        "count": 2
+      },
+      {
+        "phrase": "metadata out work",
+        "count": 2
+      },
+      {
+        "phrase": "out work results",
+        "count": 2
+      }
+    ],
+    "4": [
+      {
+        "phrase": "harps rvbank ver csv",
+        "count": 3
+      },
+      {
+        "phrase": "rvbank ver csv zip",
+        "count": 3
+      },
+      {
+        "phrase": "prep py prep py",
+        "count": 2
+      },
+      {
+        "phrase": "verify legacy preparation py",
+        "count": 2
+      },
+      {
+        "phrase": "openblas num threads omp",
+        "count": 2
+      },
+      {
+        "phrase": "num threads omp num",
+        "count": 2
+      },
+      {
+        "phrase": "threads omp num threads",
+        "count": 2
+      },
+      {
+        "phrase": "omp num threads python",
+        "count": 2
+      },
+      {
+        "phrase": "py raw absolute path",
+        "count": 2
+      },
+      {
+        "phrase": "raw absolute path harps",
+        "count": 2
+      },
+      {
+        "phrase": "absolute path harps rvbank",
+        "count": 2
+      },
+      {
+        "phrase": "path harps rvbank ver",
+        "count": 2
+      },
+      {
+        "phrase": "ver csv zip metadata",
+        "count": 2
+      },
+      {
+        "phrase": "metadata metadata out work",
+        "count": 2
+      }
+    ],
+    "5": [
+      {
+        "phrase": "harps rvbank ver csv zip",
+        "count": 3
+      },
+      {
+        "phrase": "openblas num threads omp num",
+        "count": 2
+      },
+      {
+        "phrase": "num threads omp num threads",
+        "count": 2
+      },
+      {
+        "phrase": "threads omp num threads python",
+        "count": 2
+      },
+      {
+        "phrase": "py raw absolute path harps",
+        "count": 2
+      },
+      {
+        "phrase": "raw absolute path harps rvbank",
+        "count": 2
+      },
+      {
+        "phrase": "absolute path harps rvbank ver",
+        "count": 2
+      },
+      {
+        "phrase": "path harps rvbank ver csv",
+        "count": 2
+      },
+      {
+        "phrase": "rvbank ver csv zip metadata",
+        "count": 2
+      }
+    ]
+  },
+  "rhetorical_roles": [
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "method",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result",
+    "result",
+    "other",
+    "other",
+    "result",
+    "other",
+    "other",
+    "other",
+    "other",
+    "result"
+  ],
+  "role_transitions": {
+    "other -> other": 64,
+    "other -> result": 7,
+    "result -> other": 6,
+    "other -> method": 5,
+    "method -> method": 1,
+    "method -> other": 5,
+    "result -> result": 1
+  },
+  "limits": [
+    "Editorial diagnostics, not authorship evidence or AI probability.",
+    "Regex sentence and role heuristics are not syntactic parsing.",
+    "Inspect extraction; abbreviated, mathematical and unordered passage text can distort counts.",
+    "Marker list is a small review vocabulary, not the complete published marker sets."
+  ],
+  "input": "/workspace/scratch/8c361ed0989e/Wobble-OLP/development/olp35/harps/README.md"
+}

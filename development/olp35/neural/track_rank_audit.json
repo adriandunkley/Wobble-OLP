@@ -1,0 +1,8 @@
+{
+  "candidates": 4752,
+  "valid_tracks": 4752,
+  "masked_tracks": 0,
+  "minimum_valid_track_residual_dof": 22,
+  "valid_tracks_have_full_rank": true,
+  "interpretation": "Full rank and positive degrees of freedom establish the conditional WLS calculation only; learned transformations and correlated noise remain outside these formal errors."
+}

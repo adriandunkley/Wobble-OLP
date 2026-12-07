@@ -1,0 +1,9 @@
+{
+  "status": "FAIL: track coefficient uncertainties are not identified",
+  "segments_checked": 1134,
+  "rank_deficient_segments": 1134,
+  "trial_period_days": 27.131893,
+  "scope": "Structural rank test on all simulated template designs; rank deficiency also follows from more columns than observations. It is not a new model performance evaluation.",
+  "cause": "Local segment fit includes all activity/nuisance columns; 12 or13 observations cannot identify14 or15 coefficients. Pseudoinverse gives a minimum-norm coefficient vector but does not identify the requested track uncertainty.",
+  "action": "Keep frozen run and all metrics. Do not deploy. Future feature implementation must fit one global nuisance model jointly with per-segment sinusoids and check residualised-design rank before a new frozen evaluation."
+}

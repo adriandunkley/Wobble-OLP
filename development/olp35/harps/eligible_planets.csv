@@ -1,0 +1,395 @@
+target,pool,role,historical_kept,planet,period_days
+BD+101799,round1,previously_opened,True,HIP 41378 b,15.57209
+BD+101799,round1,previously_opened,True,HIP 41378 c,31.70591
+BD+101799,round1,previously_opened,True,HIP 41378 g,63.19
+BD-114672,round3,previously_opened,True,BD-11 4672 c,74.2
+BD-114672,round3,previously_opened,True,BD-11 4672 b,1634.0
+BD-132130,round2,previously_opened,True,BD-13 2130 b,714.29999
+BD-141137,round2,previously_opened,True,TOI-421 b,5.197576
+BD-141137,round2,previously_opened,True,TOI-421 c,16.067541
+BD-156276,round2,previously_opened,True,K2-265 b,2.36902
+BD-194086,round3,previously_opened,True,K2-233 b,2.4674559
+BD-194086,round3,previously_opened,True,K2-233 d,24.36455
+BD-194086,round3,previously_opened,True,K2-233 c,7.05972
+CD-397945,round3,previously_opened,True,TOI-763 c,12.2737
+CD-397945,round3,previously_opened,True,TOI-763 b,5.6057
+CD-601144,round3,previously_opened,True,TOI-199 b,104.854
+CD-601144,round3,previously_opened,True,TOI-199 c,273.69
+CD-611276,round2,previously_opened,True,TOI-220 b,10.695264
+GJ1044,round2,previously_opened,True,BD-210397 b,1891.0
+GJ1061,round1,previously_opened,True,GJ 1061 d,13.066
+GJ1061,round1,previously_opened,True,GJ 1061 c,6.6821
+GJ1061,round1,previously_opened,True,GJ 1061 b,3.2073
+GJ108,round2,previously_opened,True,HR 810 b,302.79999
+GJ1132,round1,development,True,GJ 1132 c,8.929
+GJ1137,round1,previously_opened,True,GJ 1137 c,9.6412
+GJ1137,round1,previously_opened,True,HD 93083 b,144.72
+GJ1246,round3,previously_opened,True,TOI-2194 b,15.337597
+GJ143,round3,previously_opened,True,HD 21749 c,7.789787
+GJ143,round3,previously_opened,True,GJ 143 b,35.613442
+GJ146,round3,previously_opened,True,HD 22496 b,5.09071
+GJ163,round1,previously_opened,True,GJ 163 b,8.63182
+GJ163,round1,previously_opened,True,GJ 163 d,603.95116
+GJ163,round1,previously_opened,True,GJ 163 c,25.63058
+GJ180,round3,previously_opened,True,GJ 180 d,106.3
+GJ180,round3,previously_opened,True,GJ 180 b,17.133
+GJ180,round3,previously_opened,True,GJ 180 c,24.329
+GJ2046,round1,previously_opened,True,HD 40307 b,4.3123
+GJ2046,round1,previously_opened,True,HD 40307 f,51.76
+GJ2046,round1,previously_opened,True,HD 40307 c,9.6184
+GJ2046,round1,previously_opened,True,HD 40307 d,20.432
+GJ2126,round1,development,True,GJ 2126 b,272.7
+GJ219.0,round1,previously_opened,False,bet Pic c,1202.0
+GJ221,round1,previously_opened,True,BD-06 1339 c,125.94
+GJ253,round1,previously_opened,True,HD 51608 c,95.9446
+GJ253,round1,previously_opened,True,HD 51608 b,14.0726
+GJ273,round1,previously_opened,True,GJ 273 c,4.7234
+GJ273,round1,previously_opened,True,GJ 273 b,18.6498
+GJ279,round2,previously_opened,True,HD 60532 b,201.9
+GJ279,round2,previously_opened,True,HD 60532 c,600.1
+GJ302,round1,previously_opened,True,HD 69830 d,197.0
+GJ302,round1,previously_opened,True,HD 69830 b,8.667
+GJ302,round1,previously_opened,True,HD 69830 c,31.56
+GJ3053,round1,previously_opened,True,LHS 1140 b,24.73723
+GJ3053,round1,previously_opened,True,LHS 1140 c,3.77794
+GJ3082,round3,previously_opened,True,GJ 3082 b,11.949
+GJ3090,round3,previously_opened,True,GJ 3090 b,2.85310198
+GJ3090,round3,previously_opened,True,GJ 3090 c,15.9407
+GJ3138,round1,previously_opened,True,GJ 3138 c,5.974
+GJ3138,round1,previously_opened,True,GJ 3138 d,257.8
+GJ317,round1,previously_opened,True,GJ 317 b,695.69
+GJ3293,round1,previously_opened,True,GJ 3293 b,30.5987
+GJ3293,round1,previously_opened,True,GJ 3293 c,122.6196
+GJ3293,round1,previously_opened,True,GJ 3293 d,48.1345
+GJ3293,round1,previously_opened,True,GJ 3293 e,13.2543
+GJ3323,round1,previously_opened,True,GJ 3323 b,5.3636
+GJ3323,round1,previously_opened,True,GJ 3323 c,40.54
+GJ3341,round1,previously_opened,True,GJ 3341 b,14.207
+GJ341,round3,previously_opened,True,GJ 341 b,7.57686
+GJ3470,round1,previously_opened,True,GJ 3470 b,3.3366496
+GJ357,round3,previously_opened,True,GJ 357 b,3.9306
+GJ357,round3,previously_opened,True,GJ 357 c,9.1247
+GJ357,round3,previously_opened,True,GJ 357 d,55.661
+GJ3634,round2,previously_opened,True,GJ 3634 b,2.64561
+GJ367,round1,development,True,GJ 367 c,11.5301
+GJ367,round1,development,True,GJ 367 d,34.369
+GJ393,round1,previously_opened,True,GJ 393 b,7.02679
+GJ4230,round3,previously_opened,True,HD 207496 b,6.441008
+GJ4291,round1,previously_opened,True,HD 215152 c,7.28243
+GJ4291,round1,previously_opened,True,HD 215152 b,5.75999
+GJ4291,round1,previously_opened,True,HD 215152 d,10.86499
+GJ4291,round1,previously_opened,True,HD 215152 e,25.1967
+GJ433,round2,previously_opened,True,GJ 433 d,36.059
+GJ433,round2,previously_opened,True,GJ 433 b,7.3705
+GJ436,round1,development,True,GJ 436 b,2.64388312
+GJ447,round1,previously_opened,True,Ross 128 b,9.8658
+GJ496.1,round2,previously_opened,True,HD 113538 b,663.2
+GJ496.1,round2,previously_opened,True,HD 113538 c,1818.0
+GJ506,round1,previously_opened,True,61 Vir c,38.021
+GJ506,round1,previously_opened,True,61 Vir d,123.01
+GJ506,round1,previously_opened,True,61 Vir b,4.215
+GJ514,round1,development,True,GJ 514 b,140.43
+GJ536,round1,previously_opened,True,GJ 536 c,32.761
+GJ536,round1,previously_opened,True,GJ 536 b,8.70874
+GJ54.1,round1,previously_opened,True,YZ Cet b,2.02087
+GJ54.1,round1,previously_opened,True,YZ Cet c,3.05989
+GJ54.1,round1,previously_opened,True,YZ Cet d,4.65626
+GJ550,round1,development,True,HD 126525 b,960.41
+GJ551,round1,previously_opened,True,Proxima Cen d,5.12338
+GJ551,round1,previously_opened,True,Proxima Cen b,11.18465
+GJ581,round1,previously_opened,True,GJ 581 c,12.9211
+GJ581,round1,previously_opened,True,GJ 581 e,3.1481
+GJ581,round1,previously_opened,True,GJ 581 b,5.3686
+GJ628,round1,previously_opened,True,Wolf 1061 c,17.8719
+GJ628,round1,previously_opened,True,Wolf 1061 b,4.8869
+GJ628,round1,previously_opened,True,Wolf 1061 d,217.21
+GJ667,round1,development,True,GJ 667 C b,7.203
+GJ667,round1,development,True,GJ 667 C c,28.14
+GJ674,round1,previously_opened,True,GJ 674 b,4.6938
+GJ676,round1,development,True,GJ 676 A b,1051.44521
+GJ676,round1,development,True,GJ 676 A e,35.47358
+GJ676,round1,development,True,GJ 676 A d,3.60076
+GJ691,round1,development,True,HD 160691 b,645.0
+GJ691,round1,development,True,HD 160691 c,3947.0
+GJ691,round1,development,True,HD 160691 d,9.6392
+GJ691,round1,development,True,HD 160691 e,307.9
+GJ699,round1,previously_opened,True,Barnard d,2.3402
+GJ699,round1,previously_opened,True,Barnard b,3.1542
+GJ699,round1,previously_opened,True,Barnard e,6.7392
+GJ699,round1,previously_opened,True,Barnard c,4.1244
+GJ740,round3,previously_opened,True,GJ 740 b,2.37756
+GJ744,round1,previously_opened,True,HD 177565 b,44.505
+GJ752,round1,previously_opened,True,HD 180617 b,105.911
+GJ776,round1,development,True,HD 189567 b,14.288
+GJ776,round1,development,True,HD 189567 c,33.688
+GJ785,round1,previously_opened,True,HD 192310 c,525.8
+GJ785,round1,previously_opened,True,HD 192310 b,74.72
+GJ849,round2,previously_opened,True,GJ 849 b,1925.31
+GJ876,round1,previously_opened,True,GJ 876 b,61.1166
+GJ876,round1,previously_opened,True,GJ 876 c,30.0881
+GJ876,round1,previously_opened,True,GJ 876 e,124.26
+GJ887,round1,previously_opened,True,GJ 887 d,50.77
+GJ887,round1,previously_opened,True,GJ 887 c,21.784
+GJ887,round1,previously_opened,True,GJ 887 b,9.2619
+GJ887,round1,previously_opened,True,GJ 887 e,4.4249
+GJ9018,round3,previously_opened,True,GJ 27.1 b,15.819
+GJ9156,round3,previously_opened,True,HD 28471 d,11.681
+GJ9156,round3,previously_opened,True,HD 28471 c,6.1245
+GJ9156,round3,previously_opened,True,HD 28471 b,3.1649
+GJ9191,round1,development,True,HD 39194 d,33.874
+GJ9191,round1,development,True,HD 39194 b,5.63692
+GJ9191,round1,development,True,HD 39194 c,14.0309
+GJ9201,round2,previously_opened,True,LHS 1815 b,3.814334
+GJ9224,round3,previously_opened,True,TOI-500 c,6.6356
+GJ9224,round3,previously_opened,True,TOI-500 d,26.233
+GJ9224,round3,previously_opened,True,TOI-500 e,61.3
+GJ9479,round1,previously_opened,True,HD 125595 b,9.6737
+GJ9482,round3,previously_opened,True,HIP 70849 b,3649.0
+HD10180,round1,previously_opened,True,HD 10180 c,5.75969
+HD10180,round1,previously_opened,True,HD 10180 d,16.357
+HD10180,round1,previously_opened,True,HD 10180 f,122.744
+HD10180,round1,previously_opened,True,HD 10180 g,604.67
+HD10180,round1,previously_opened,True,HD 10180 h,2205.0
+HD10180,round1,previously_opened,True,HD 10180 e,49.748
+HD101930,round2,previously_opened,True,HD 101930 b,70.46
+HD102117,round2,previously_opened,True,HD 102117 b,20.8133
+HD103197,round2,previously_opened,True,HD 103197 b,47.84
+HD103720,round2,previously_opened,True,HD 103720 b,4.5557
+HD103774,round1,previously_opened,True,HD 103774 b,5.8881
+HD103891,round2,previously_opened,True,HD 103891 b,1919.0
+HD104067,round2,previously_opened,True,HD 104067 b,55.851
+HD104067,round2,previously_opened,True,HD 104067 c,13.8992
+HD105779,round3,previously_opened,True,HD 105779 b,2412.0
+HD106315,round3,previously_opened,True,HD 106315 b,9.55237
+HD106315,round3,previously_opened,True,HD 106315 c,21.05704
+HD10647,round3,previously_opened,True,HD 10647 b,989.2
+HD107148,round3,previously_opened,True,HD 107148 b,48.056
+HD107148,round3,previously_opened,True,HD 107148 c,18.3267
+HD108202,round3,previously_opened,True,HD 108202 b,2990.0
+HD108236,round1,previously_opened,True,TOI-1233.01,14.175685
+HD108236,round1,previously_opened,True,HD 108236 b,3.795963
+HD108236,round1,previously_opened,True,HD 108236 e,19.590025
+HD108236,round1,previously_opened,True,HD 108236 f,29.54115
+HD108236,round1,previously_opened,True,HD 108236 c,6.203449
+HD108341,round2,previously_opened,True,HD 108341 b,1129.0
+HD109271,round1,previously_opened,True,HD 109271 c,30.93
+HD109271,round1,previously_opened,True,HD 109271 b,7.8543
+HD110113,round2,previously_opened,True,HD 110113 b,2.541
+HD110113,round2,previously_opened,True,HD 110113 c,6.744
+HD111232,round2,previously_opened,True,HD 111232 b,1169.13202
+HD111998,round3,previously_opened,True,HD 111998 b,810.0
+HD114729,round2,previously_opened,True,HD 114729 b,1121.79
+HD117207,round1,previously_opened,True,HD 117207 b,2621.75
+HD117618,round3,previously_opened,True,HD 117618 b,25.8
+HD11964,round1,previously_opened,True,HD 11964 b,1945.0
+HD11964,round1,previously_opened,True,HD 11964 c,37.91
+HD121504,round3,previously_opened,True,HD 121504 b,63.33
+HD125612B,round2,previously_opened,True,HD 125612 b,557.69994
+HD125612B,round2,previously_opened,True,HD 125612 c,4.15466
+HD125612B,round2,previously_opened,True,HD 125612 d,2822.72698
+HD134060,round1,development,True,HD 134060 c,1291.5646
+HD134060,round1,development,True,HD 134060 b,3.2696
+HD134606,round1,previously_opened,True,HD 134606 c,58.883
+HD134606,round1,previously_opened,True,HD 134606 b,12.089
+HD134606,round1,previously_opened,True,HD 134606 e,4.3203
+HD134606,round1,previously_opened,True,HD 134606 d,966.5
+HD134606,round1,previously_opened,True,HD 134606 f,26.915
+HD134987,round3,previously_opened,True,HD 134987 b,258.17999
+HD135625,round2,previously_opened,True,HD 135625 b,4055.0
+HD136352,round1,previously_opened,True,HD 136352 b,11.57797
+HD136352,round1,previously_opened,True,HD 136352 d,107.245
+HD136352,round1,previously_opened,True,HD 136352 c,27.59221
+HD137388,round2,previously_opened,True,HD 137388 b,330.0
+HD137496,round2,previously_opened,True,HD 137496 c,479.9
+HD13808,round1,previously_opened,True,HD 13808 c,53.753
+HD13808,round1,previously_opened,True,HD 13808 b,14.1815
+HD143361,round3,previously_opened,True,HD 143361 b,1039.15
+HD145377,round2,previously_opened,True,HD 145377 b,103.95
+HD1461,round1,previously_opened,True,HD 1461 b,5.77152
+HD1461,round1,previously_opened,True,HD 1461 c,13.5052
+HD148156,round3,previously_opened,True,HD 148156 b,1027.0
+HD15337,round1,previously_opened,True,HD 15337 b,4.7559804
+HD15337,round1,previously_opened,True,HD 15337 c,17.180546
+HD153950,round2,previously_opened,True,HD 153950 b,499.39999
+HD154088,round1,previously_opened,True,HD 154088 b,18.56
+HD156098,round2,previously_opened,True,HD 156098 b,21.85849
+HD156411,round3,previously_opened,True,HD 156411 b,842.2
+HD16417,round1,previously_opened,True,HD 16417 b,17.24
+HD165131,round2,previously_opened,True,HD 165131 b,2342.6
+HD166724,round3,previously_opened,True,HD 166724 b,5144.0
+HD167677,round3,previously_opened,True,HD 167677 b,1820.0
+HD1690,round3,previously_opened,True,HD 1690 b,533.0
+HD171028,round2,previously_opened,True,HD 171028 b,550.0
+HD175607,round1,previously_opened,True,HD 175607 b,29.01
+HD176986,round1,previously_opened,True,HD 176986 b,6.49164
+HD176986,round1,previously_opened,True,HD 176986 d,61.376
+HD176986,round1,previously_opened,True,HD 176986 c,16.8124
+HD17926,round3,previously_opened,True,HR 858 c,5.973865
+HD17926,round3,previously_opened,True,HR 858 b,3.585287
+HD17926,round3,previously_opened,True,HR 858 d,11.230511
+HD181433,round1,previously_opened,True,HD 181433 b,9.3745
+HD181433,round1,previously_opened,True,HD 181433 c,1018.5
+HD181720,round2,previously_opened,True,HD 181720 b,956.0
+HD183579,round2,previously_opened,True,HD 183579 b,17.471291
+HD185283,round2,previously_opened,True,HD 185283 b,4060.0
+HD18599,round2,previously_opened,True,HD 18599 b,4.1374354
+HD190622,round2,previously_opened,True,TOI-1054.01,15.5077855
+HD190647,round3,previously_opened,True,HD 190647 b,1176.45
+HD196050,round3,previously_opened,True,HD 196050 b,1392.0
+HD197481,round2,previously_opened,True,AU Mic b,8.463446
+HD197481,round2,previously_opened,True,AU Mic c,18.859023
+HD197481,round2,previously_opened,True,AU Mic d,12.73596
+HD20003,round1,development,True,HD 20003 b,11.8482
+HD20003,round1,development,True,HD 20003 c,33.9239
+HD202206,round2,previously_opened,True,HD 202206 b,256.26
+HD202206,round2,previously_opened,True,HD 202206 c,1299.22
+HD204313,round1,previously_opened,True,HD 204313 b,2041.11539
+HD204313,round1,previously_opened,True,HD 204313 c,34.95875
+HD204941,round2,previously_opened,True,HD 204941 b,1733.0
+HD204961,round1,development,True,GJ 832 b,3853.0
+HD20781,round1,previously_opened,True,HD 20781 b,5.3135
+HD20781,round1,previously_opened,True,HD 20781 c,13.8905
+HD20781,round1,previously_opened,True,HD 20781 d,29.158
+HD20781,round1,previously_opened,True,HD 20781 e,85.5073
+HD20782,round2,previously_opened,True,HD 20782 b,597.0643
+HD207832,round2,previously_opened,True,HD 207832 b,160.07
+HD207832,round2,previously_opened,True,HD 207832 c,1155.7
+HD20794,round1,previously_opened,True,HD 20794 d,89.68
+HD20794,round1,previously_opened,True,HD 20794 f,647.6
+HD20794,round1,previously_opened,True,HD 20794 b,18.314
+HD208487,round3,previously_opened,True,HD 208487 b,129.36
+HD20868,round2,previously_opened,True,HD 20868 b,380.85001
+HD210277,round3,previously_opened,True,HD 210277 b,442.19
+HD215497,round1,previously_opened,True,HD 215497 b,3.93404
+HD215497,round1,previously_opened,True,HD 215497 c,566.0
+HD216435,round3,previously_opened,True,HD 216435 b,1311.0
+HD216437,round2,previously_opened,True,HD 216437 b,1359.0
+HD216770,round2,previously_opened,True,HD 216770 b,118.45
+HD21693,round1,previously_opened,True,HD 21693 b,22.6786
+HD21693,round1,previously_opened,True,HD 21693 c,53.7357
+HD217987,round2,previously_opened,True,GJ 887 d,50.77
+HD217987,round2,previously_opened,True,GJ 887 c,21.784
+HD217987,round2,previously_opened,True,GJ 887 b,9.2619
+HD217987,round2,previously_opened,True,GJ 887 e,4.4249
+HD219828,round2,previously_opened,True,HD 219828 b,3.83483
+HD22049,round2,previously_opened,True,eps Eri b,2680.0
+HD222259A,round2,previously_opened,True,DS Tuc A b,8.138268
+HD24062,round3,previously_opened,True,HD 24085 b,2.0455
+HD25171,round2,previously_opened,True,HD 25171 b,1802.29
+HD27894,round3,previously_opened,True,HD 27894 c,36.07
+HD27894,round3,previously_opened,True,HD 27894 b,18.01939
+HD27894,round3,previously_opened,True,HD 27894 d,5019.54244
+HD28185,round3,previously_opened,True,HD 28185 b,385.92
+HD28254,round2,previously_opened,True,HD 28254 b,1333.0
+HD285968,round1,development,True,HD 285968 b,8.7836
+HD290327,round3,previously_opened,True,HD 290327 b,2443.0
+HD290498,round2,previously_opened,True,TOI-544 c,50.089
+HD30177,round3,previously_opened,True,HD 30177 b,2539.0
+HD304043,round3,previously_opened,True,GJ 422 b,20.129
+HD30669,round2,previously_opened,True,HD 30669 b,1684.0
+HD31527,round1,previously_opened,True,HD 31527 b,16.5535
+HD31527,round1,previously_opened,True,HD 31527 c,51.2053
+HD31527,round1,previously_opened,True,HD 31527 d,271.6737
+HD39091,round1,previously_opened,True,pi Men c,6.267823
+HD39091,round1,previously_opened,True,HD 39091 b,2088.7
+HD39091,round1,previously_opened,True,pi Men d,123.1
+HD42618,round3,previously_opened,True,HD 42618 b,149.61
+HD4308,round1,previously_opened,True,HD 4308 b,15.56
+HD43197,round3,previously_opened,True,HD 43197 b,308.92072
+HD43629,round3,previously_opened,True,TOI-880 c,6.3872703
+HD43629,round3,previously_opened,True,TOI-880.02,2.57571
+HD44219,round2,previously_opened,True,HD 44219 b,472.0
+HD45184,round1,previously_opened,True,HD 45184 c,13.1354
+HD45184,round1,previously_opened,True,HD 45184 b,5.8854
+HD45364,round1,previously_opened,True,HD 45364 b,225.79
+HD45364,round1,previously_opened,True,HD 45364 c,345.43
+HD47186,round1,previously_opened,True,HD 47186 b,4.0845
+HD47186,round1,previously_opened,True,HD 47186 c,1353.6
+HD48265,round2,previously_opened,True,HD 48265 b,778.51
+HD52265,round3,previously_opened,True,HD 52265 b,119.27
+HD564,round1,previously_opened,True,HD 564 b,492.3
+HD5976,round2,previously_opened,True,TOI-261.02,13.03935862135
+HD5976,round2,previously_opened,True,TOI-261.01,3.3639254
+HD61051,round2,previously_opened,True,TOI-1011 b,2.470498
+HD62364,round2,previously_opened,True,HD 62364 b,5138.0
+HD63454,round3,previously_opened,True,HD 63454 b,2.81805
+HD63765,round2,previously_opened,True,HD 63765 b,358.0
+HD67200,round3,previously_opened,True,DMPP-6 c,36.441
+HD67200,round3,previously_opened,True,DMPP-6 b,7.6027
+HD70642,round3,previously_opened,True,HD 70642 b,2124.54
+HD7199,round1,previously_opened,True,HD 7199 b,615.0
+HD72659,round2,previously_opened,True,HD 72659 b,3549.0
+HD73267,round2,previously_opened,True,HD 73267 b,1257.99159
+HD73583,round2,previously_opened,True,HD 73583 b,6.398042
+HD73583,round2,previously_opened,True,HD 73583 c,18.87974
+HD7449,round1,previously_opened,True,HD 7449 b,1270.55195
+HD74698,round1,previously_opened,True,HD 74698 b,15.017
+HD74698,round1,previously_opened,True,HD 74698 c,3449.0
+HD76700,round3,previously_opened,True,HD 76700 b,3.97097
+HD77338,round2,previously_opened,True,HD 77338 b,5.7361
+HD82943,round1,previously_opened,True,HD 82943 b,441.47
+HD82943,round1,previously_opened,True,HD 82943 c,220.078
+HD83443,round3,previously_opened,True,HD 83443 b,2.985628
+HD8535,round3,previously_opened,True,HD 8535 b,1313.0
+HD85390,round1,previously_opened,True,HD 85390 b,799.52
+HD89839,round2,previously_opened,True,HD 89839 b,3391.2
+HD90156,round1,previously_opened,True,HD 90156 b,49.77
+HD93385,round1,previously_opened,True,HD 93385 d,45.85
+HD93385,round1,previously_opened,True,HD 93385 b,7.3426
+HD93385,round1,previously_opened,True,HD 93385 c,13.18
+HD94771,round1,previously_opened,True,HD 94771 b,2164.0
+HD96700,round1,previously_opened,True,HD 96700 b,8.1245
+HD96700,round1,previously_opened,True,HD 96700 d,103.5
+HD96700,round1,previously_opened,True,HD 96700 c,19.88
+HD97507,round1,previously_opened,True,TOI-1203.01,25.502672
+HD97507,round1,previously_opened,True,TOI-1203 c,13.0766
+HD97507,round1,previously_opened,True,TOI-1203 b,4.1572888
+HD97507,round1,previously_opened,True,TOI-1203 e,204.59
+HIP12961,round3,previously_opened,True,HIP 12961 b,57.435
+HIP14101,round3,previously_opened,True,LTT 1445 A b,5.3587635
+HIP14101,round3,previously_opened,True,LTT 1445 A c,3.1239035
+HIP26013,round2,previously_opened,True,TOI-431 c,4.8494
+HIP26013,round2,previously_opened,True,TOI-431 d,12.46103
+HIP49067,round1,previously_opened,True,BD-08 2823 b,5.6
+HIP49067,round1,previously_opened,True,BD-08 2823 c,237.6
+HIP54597,round2,previously_opened,True,HIP 54597 b,3274.0
+K2-138,round2,previously_opened,True,K2-138 b,2.35309
+K2-138,round2,previously_opened,True,K2-138 c,3.56004
+K2-138,round2,previously_opened,True,K2-138 e,8.26146
+K2-138,round2,previously_opened,True,K2-138 d,5.40479
+K2-138,round2,previously_opened,True,K2-138 f,12.75758
+K2-138,round2,previously_opened,True,K2-138 g,41.96797
+K2-314,round2,previously_opened,True,EPIC 249893012 b,3.5951
+K2-314,round2,previously_opened,True,EPIC 249893012 d,35.747
+K2-314,round2,previously_opened,True,EPIC 249893012 c,15.624
+K2-32,round1,previously_opened,True,K2-32 d,31.71701
+K2-32,round1,previously_opened,True,K2-32 c,20.66093
+K2-32,round1,previously_opened,True,K2-32 e,4.34934
+K2-32,round1,previously_opened,True,K2-32 b,8.992
+TOI-1062,round2,previously_opened,True,TOI-1062 b,4.11296
+TOI-1062,round2,previously_opened,True,TOI-1062 c,7.972
+TOI-1130,round2,previously_opened,True,TOI-1130 b,4.074554
+TOI-1130,round2,previously_opened,True,TOI-1130 c,8.3501898
+TOI-2427,round3,previously_opened,True,TOI-2427 c,5.15
+TOI-431,round3,previously_opened,True,TOI-431 c,4.8494
+TOI-431,round3,previously_opened,True,TOI-431 d,12.46103
+TOI-500,round2,previously_opened,True,TOI-500 c,6.6356
+TOI-500,round2,previously_opened,True,TOI-500 d,26.233
+TOI-500,round2,previously_opened,True,TOI-500 e,61.3
+TOI-696,round3,previously_opened,True,LHS 1678 c,3.694284
+TOI-696,round3,previously_opened,True,LHS 1678 d,4.9652229
+TOI-700,round2,previously_opened,True,TOI-700 b,9.97722
+TOI-700,round2,previously_opened,True,TOI-700 c,16.0511039
+TOI-700,round2,previously_opened,True,TOI-700 d,37.423457
+TOI-700,round2,previously_opened,True,TOI-700 e,27.810124
+TOI-776,round3,previously_opened,True,TOI-776 b,8.24662
+TOI-776,round3,previously_opened,True,TOI-776 c,15.665323
+TOI125,round2,previously_opened,True,TOI-125 b,4.65382
+TOI125,round2,previously_opened,True,TOI-125 c,9.15059
+TOI125,round2,previously_opened,True,TOI-125 d,19.98
+TOI175,round1,development,True,L 98-59 b,2.253114
+TOI175,round1,development,True,L 98-59 c,3.6906764
+TOI175,round1,development,True,L 98-59 d,7.450729
+TOI175,round1,development,True,L 98-59 e,12.8278
+TOI175,round1,development,True,L 98-59 f,23.064
+TYC4947-834-1,round3,previously_opened,True,K2-229 c,8.32727

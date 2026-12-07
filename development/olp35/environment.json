@@ -1,0 +1,48 @@
+{
+  "recorded_utc": "2026-12-07T03:10:38.453376+00:00",
+  "python": "3.12.16",
+  "python_implementation": "CPython",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "torch": null,
+    "matplotlib": "3.10.8",
+    "reportlab": "4.4.9"
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "torch_num_threads_set_in_training_code": 2
+  },
+  "workers": {
+    "harps": 3,
+    "neural_simulation": 2
+  },
+  "protocol_sha256": {
+    "harps/protocol.json": "d348bc2b417b96abf4ffbf09dcea73019174159fc63fc8422bbf2e486864884d",
+    "harps/protocol_initial_v1.json": "403a4807a43c8caae7860063ed8817d0fe89fe3ef7e3e3e030143169016133d9",
+    "espresso/protocol.json": "f9fb3879442eb203488e846413528cf5da73dc824d24d246faa9a03e074a435a",
+    "orbits/protocol.json": "78626b2593000cc5fccec4e35dfa5c7e9ceb7354c60197507bba01a272c23011",
+    "neural/protocol.json": "84c98ce72e82eab61e4714b46458ee13a1cb05da73c2e8295d5041c8698ee539",
+    "neural/initial_run/protocol.json": "c94d7c731307fe154d5f5bcc1933e55850e39fd73f8a0e8d01fcb1af191b1029"
+  },
+  "archive_sha256": {
+    "HARPS_RVBank_ver02.csv.zip": "9218ebd833f8971dcf304c7a6d9835de1c988dc5faae131f3eb939c7b9682586",
+    "Wobble_OLP34_real_HARPS_research.zip": "37c4a769a418a941350a5d4ce3e5b3969360e5da483c7f5d2642b89e90079f1f"
+  },
+  "reproducibility_scope": "Pinned CPU environment and fixed seeds; cross-platform floating-point equivalence is not guaranteed. Hashes identify retained inputs and protocol bytes, not an independently notarised registration time.",
+  "neural_recorded_versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "torch": "2.10.0+cpu"
+  },
+  "neural_recorded_versions_source": "neural/results_as_executed.json",
+  "package_inventory_note": "The general runtime inventory does not include the separately installed CPU PyTorch used by the neural job; its executed version is recorded below."
+}

@@ -1,0 +1,6139 @@
+{
+  "legacy_code_sha256": {
+    "config.py": "fa69ecd0618756925a82a1877be5351e8de097e11d95f5c48cc25b4a95e65f3f",
+    "prep.py": "a0e9328084781aee61d1952079b30d13cdf4dfbabcb62996972cf3b81a73414a",
+    "prep2.py": "428e207b1c67dedb232079c61ac6ab81341df2b7b546e1f8a499902d91726166",
+    "prep3.py": "0e5d6acbcbbe15e9713685c4d24bf827801ac9413bd056df6259043827aad9c6"
+  },
+  "stars": 551,
+  "kept_agreements": 551,
+  "historical_kept": 539,
+  "reproduced_kept": 539,
+  "nights_agreements": 539,
+  "supplied_npzs": 30,
+  "details": [
+    {
+      "target": "BD+101799",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 125,
+      "historical_nights": 125,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 110,
+      "historical_nights": 110,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ1061",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 149,
+      "historical_nights": 149,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1085",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 109,
+      "historical_nights": 109,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1132",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 120,
+      "historical_nights": 120,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1137",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 137,
+      "historical_nights": 137,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1214",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ138",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 138,
+      "historical_nights": 138,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ150.0",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 116,
+      "historical_nights": 116,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ163",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 201,
+      "historical_nights": 201,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ17",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 342,
+      "historical_nights": 342,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ191",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 217,
+      "historical_nights": 217,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ204",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 110,
+      "historical_nights": 110,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ2046",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 260,
+      "historical_nights": 260,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ2066",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 108,
+      "historical_nights": 108,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ2126",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 110,
+      "historical_nights": 110,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ213",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 124,
+      "historical_nights": 124,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ219.0",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ221",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 119,
+      "historical_nights": 119,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ253",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 224,
+      "historical_nights": 224,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ273",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 263,
+      "historical_nights": 263,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ275",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 164,
+      "historical_nights": 164,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ29",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 129,
+      "historical_nights": 129,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ294A",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 276,
+      "historical_nights": 276,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ302",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 266,
+      "historical_nights": 266,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3053",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 113,
+      "historical_nights": 113,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ309",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 153,
+      "historical_nights": 153,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ312",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 151,
+      "historical_nights": 151,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3138",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 186,
+      "historical_nights": 186,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ317",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 86,
+      "historical_nights": 86,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3293",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 214,
+      "historical_nights": 214,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3323",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 147,
+      "historical_nights": 147,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3341",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 135,
+      "historical_nights": 135,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3436",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 167,
+      "historical_nights": 167,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3470",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 118,
+      "historical_nights": 118,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ361",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 101,
+      "historical_nights": 101,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ367",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 154,
+      "historical_nights": 154,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ388",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 124,
+      "historical_nights": 124,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ393",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 176,
+      "historical_nights": 176,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ4100",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 125,
+      "historical_nights": 125,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ4291",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 330,
+      "historical_nights": 330,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ436",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 135,
+      "historical_nights": 135,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ442",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 85,
+      "historical_nights": 85,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ447",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 245,
+      "historical_nights": 245,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ472",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 440,
+      "historical_nights": 440,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ506",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 206,
+      "historical_nights": 206,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ514",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 156,
+      "historical_nights": 156,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ536",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 191,
+      "historical_nights": 191,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ54.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 286,
+      "historical_nights": 286,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ541.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 131,
+      "historical_nights": 131,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ550",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 139,
+      "historical_nights": 139,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ551",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 227,
+      "historical_nights": 227,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ559B",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 303,
+      "historical_nights": 303,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ581",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 248,
+      "historical_nights": 248,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ613.0",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 268,
+      "historical_nights": 268,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ616",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 191,
+      "historical_nights": 191,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ628",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 189,
+      "historical_nights": 189,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ634.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 114,
+      "historical_nights": 114,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ654",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 187,
+      "historical_nights": 187,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ656",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 427,
+      "historical_nights": 427,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ667",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 264,
+      "historical_nights": 264,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ674",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 248,
+      "historical_nights": 248,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ676",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 134,
+      "historical_nights": 134,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ691",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 97,
+      "historical_nights": 97,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ693",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ699",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 213,
+      "historical_nights": 213,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ701",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 151,
+      "historical_nights": 151,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ744",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 119,
+      "historical_nights": 119,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ752",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 146,
+      "historical_nights": 146,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ754",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 179,
+      "historical_nights": 179,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ776",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 252,
+      "historical_nights": 252,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ780",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 373,
+      "historical_nights": 373,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ785",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 403,
+      "historical_nights": 403,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ812.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 173,
+      "historical_nights": 173,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ838",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 150,
+      "historical_nights": 150,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ845",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 189,
+      "historical_nights": 189,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ851.3",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 109,
+      "historical_nights": 109,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ87",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 156,
+      "historical_nights": 156,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ876",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 249,
+      "historical_nights": 249,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ880",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 140,
+      "historical_nights": 140,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ887",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 183,
+      "historical_nights": 183,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9008",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 139,
+      "historical_nights": 139,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9121",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 144,
+      "historical_nights": 144,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9191",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 275,
+      "historical_nights": 275,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9255",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 85,
+      "historical_nights": 85,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9396",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 136,
+      "historical_nights": 136,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9479",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 120,
+      "historical_nights": 120,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9592",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 148,
+      "historical_nights": 148,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9774",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 135,
+      "historical_nights": 135,
+      "nights_agree": true
+    },
+    {
+      "target": "HD10180",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 269,
+      "historical_nights": 269,
+      "nights_agree": true
+    },
+    {
+      "target": "HD103774",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 117,
+      "historical_nights": 117,
+      "nights_agree": true
+    },
+    {
+      "target": "HD10700",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 506,
+      "historical_nights": 506,
+      "nights_agree": true
+    },
+    {
+      "target": "HD108236",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 132,
+      "historical_nights": 132,
+      "nights_agree": true
+    },
+    {
+      "target": "HD109271",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 105,
+      "historical_nights": 105,
+      "nights_agree": true
+    },
+    {
+      "target": "HD111777",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 113,
+      "historical_nights": 113,
+      "nights_agree": true
+    },
+    {
+      "target": "HD114613",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 142,
+      "historical_nights": 142,
+      "nights_agree": true
+    },
+    {
+      "target": "HD114853",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 135,
+      "historical_nights": 135,
+      "nights_agree": true
+    },
+    {
+      "target": "HD117207",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 82,
+      "historical_nights": 82,
+      "nights_agree": true
+    },
+    {
+      "target": "HD11964",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 99,
+      "historical_nights": 99,
+      "nights_agree": true
+    },
+    {
+      "target": "HD129642",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 131,
+      "historical_nights": 131,
+      "nights_agree": true
+    },
+    {
+      "target": "HD134060",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 154,
+      "historical_nights": 154,
+      "nights_agree": true
+    },
+    {
+      "target": "HD134606",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 219,
+      "historical_nights": 219,
+      "nights_agree": true
+    },
+    {
+      "target": "HD136352",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 217,
+      "historical_nights": 217,
+      "nights_agree": true
+    },
+    {
+      "target": "HD13808",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 231,
+      "historical_nights": 231,
+      "nights_agree": true
+    },
+    {
+      "target": "HD1461",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 266,
+      "historical_nights": 266,
+      "nights_agree": true
+    },
+    {
+      "target": "HD149396",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 105,
+      "historical_nights": 105,
+      "nights_agree": true
+    },
+    {
+      "target": "HD15337",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 116,
+      "historical_nights": 116,
+      "nights_agree": true
+    },
+    {
+      "target": "HD154088",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 179,
+      "historical_nights": 179,
+      "nights_agree": true
+    },
+    {
+      "target": "HD157172",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 123,
+      "historical_nights": 123,
+      "nights_agree": true
+    },
+    {
+      "target": "HD157347",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 97,
+      "historical_nights": 97,
+      "nights_agree": true
+    },
+    {
+      "target": "HD16008",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 103,
+      "historical_nights": 103,
+      "nights_agree": true
+    },
+    {
+      "target": "HD161098",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 170,
+      "historical_nights": 170,
+      "nights_agree": true
+    },
+    {
+      "target": "HD16417",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 119,
+      "historical_nights": 119,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD175607",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 115,
+      "historical_nights": 115,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD176986",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 182,
+      "historical_nights": 182,
+      "nights_agree": true
+    },
+    {
+      "target": "HD181433",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 188,
+      "historical_nights": 188,
+      "nights_agree": true
+    },
+    {
+      "target": "HD199847",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 99,
+      "historical_nights": 99,
+      "nights_agree": true
+    },
+    {
+      "target": "HD20003",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 196,
+      "historical_nights": 196,
+      "nights_agree": true
+    },
+    {
+      "target": "HD204313",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 119,
+      "historical_nights": 119,
+      "nights_agree": true
+    },
+    {
+      "target": "HD204961",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 180,
+      "historical_nights": 180,
+      "nights_agree": true
+    },
+    {
+      "target": "HD20781",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 227,
+      "historical_nights": 227,
+      "nights_agree": true
+    },
+    {
+      "target": "HD20794",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 547,
+      "historical_nights": 547,
+      "nights_agree": true
+    },
+    {
+      "target": "HD215497",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 107,
+      "historical_nights": 107,
+      "nights_agree": true
+    },
+    {
+      "target": "HD21693",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 219,
+      "historical_nights": 219,
+      "nights_agree": true
+    },
+    {
+      "target": "HD220507",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 205,
+      "historical_nights": 205,
+      "nights_agree": true
+    },
+    {
+      "target": "HD223171",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 143,
+      "historical_nights": 143,
+      "nights_agree": true
+    },
+    {
+      "target": "HD224817",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 102,
+      "historical_nights": 102,
+      "nights_agree": true
+    },
+    {
+      "target": "HD285968",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 106,
+      "historical_nights": 106,
+      "nights_agree": true
+    },
+    {
+      "target": "HD297396",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 104,
+      "historical_nights": 104,
+      "nights_agree": true
+    },
+    {
+      "target": "HD31128",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 197,
+      "historical_nights": 197,
+      "nights_agree": true
+    },
+    {
+      "target": "HD31527",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 256,
+      "historical_nights": 256,
+      "nights_agree": true
+    },
+    {
+      "target": "HD32564",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 193,
+      "historical_nights": 193,
+      "nights_agree": true
+    },
+    {
+      "target": "HD36379",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 137,
+      "historical_nights": 137,
+      "nights_agree": true
+    },
+    {
+      "target": "HD39091",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 205,
+      "historical_nights": 205,
+      "nights_agree": true
+    },
+    {
+      "target": "HD41248",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 163,
+      "historical_nights": 163,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD42581",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 197,
+      "historical_nights": 197,
+      "nights_agree": true
+    },
+    {
+      "target": "HD4308",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 141,
+      "historical_nights": 141,
+      "nights_agree": true
+    },
+    {
+      "target": "HD45184",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 209,
+      "historical_nights": 209,
+      "nights_agree": true
+    },
+    {
+      "target": "HD45364",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 114,
+      "historical_nights": 114,
+      "nights_agree": true
+    },
+    {
+      "target": "HD47186",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 147,
+      "historical_nights": 147,
+      "nights_agree": true
+    },
+    {
+      "target": "HD564",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 106,
+      "historical_nights": 106,
+      "nights_agree": true
+    },
+    {
+      "target": "HD68978",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 113,
+      "historical_nights": 113,
+      "nights_agree": true
+    },
+    {
+      "target": "HD71835",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 152,
+      "historical_nights": 152,
+      "nights_agree": true
+    },
+    {
+      "target": "HD7199",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 127,
+      "historical_nights": 127,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD7449",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 105,
+      "historical_nights": 105,
+      "nights_agree": true
+    },
+    {
+      "target": "HD74698",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 132,
+      "historical_nights": 132,
+      "nights_agree": true
+    },
+    {
+      "target": "HD78429",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 139,
+      "historical_nights": 139,
+      "nights_agree": true
+    },
+    {
+      "target": "HD82516",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 140,
+      "historical_nights": 140,
+      "nights_agree": true
+    },
+    {
+      "target": "HD82943",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 114,
+      "historical_nights": 114,
+      "nights_agree": true
+    },
+    {
+      "target": "HD85390",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 114,
+      "historical_nights": 114,
+      "nights_agree": true
+    },
+    {
+      "target": "HD85512",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 579,
+      "historical_nights": 579,
+      "nights_agree": true
+    },
+    {
+      "target": "HD87838",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 153,
+      "historical_nights": 153,
+      "nights_agree": true
+    },
+    {
+      "target": "HD90156",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 130,
+      "historical_nights": 130,
+      "nights_agree": true
+    },
+    {
+      "target": "HD93385",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 241,
+      "historical_nights": 241,
+      "nights_agree": true
+    },
+    {
+      "target": "HD94771",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 122,
+      "historical_nights": 122,
+      "nights_agree": true
+    },
+    {
+      "target": "HD95456",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 124,
+      "historical_nights": 124,
+      "nights_agree": true
+    },
+    {
+      "target": "HD96700",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 227,
+      "historical_nights": 227,
+      "nights_agree": true
+    },
+    {
+      "target": "HD97507",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 134,
+      "historical_nights": 134,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP103039",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 147,
+      "historical_nights": 147,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP112414",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 143,
+      "historical_nights": 143,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP49067",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 109,
+      "historical_nights": 109,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP9786",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 172,
+      "historical_nights": 172,
+      "nights_agree": true
+    },
+    {
+      "target": "K2-32",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 115,
+      "historical_nights": 115,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI175",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 107,
+      "historical_nights": 107,
+      "nights_agree": true
+    },
+    {
+      "target": "BD-132130",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 59,
+      "historical_nights": 59,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "BD-141137",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 88,
+      "historical_nights": 88,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "BD-156276",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 77,
+      "historical_nights": 77,
+      "nights_agree": true
+    },
+    {
+      "target": "CD-4911404",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "CD-611276",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 71,
+      "historical_nights": 71,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1044",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 98,
+      "historical_nights": 98,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1079",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 78,
+      "historical_nights": 78,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ108",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1126",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1191",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 72,
+      "historical_nights": 72,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ126",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 72,
+      "historical_nights": 72,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ132",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ205",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ225.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ279",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ293.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 87,
+      "historical_nights": 87,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3148",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3187",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3200",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 75,
+      "historical_nights": 75,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3446",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 93,
+      "historical_nights": 93,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3543",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 96,
+      "historical_nights": 96,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3634",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 68,
+      "historical_nights": 68,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3648",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 72,
+      "historical_nights": 72,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3822",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ406",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ423.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 78,
+      "historical_nights": 78,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ4303",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 80,
+      "historical_nights": 80,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ433",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 85,
+      "historical_nights": 85,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ446",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 73,
+      "historical_nights": 73,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ496.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 92,
+      "historical_nights": 92,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ542",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 73,
+      "historical_nights": 73,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ587",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 97,
+      "historical_nights": 97,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ588",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 82,
+      "historical_nights": 82,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ653",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 70,
+      "historical_nights": 70,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ707",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ715",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 64,
+      "historical_nights": 64,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ729",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 96,
+      "historical_nights": 96,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ798",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ825",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 83,
+      "historical_nights": 83,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ825.2",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 86,
+      "historical_nights": 86,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ849",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ853",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9055",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 60,
+      "historical_nights": 60,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ908",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 87,
+      "historical_nights": 87,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9201",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 86,
+      "historical_nights": 86,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9263",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9322",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 93,
+      "historical_nights": 93,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9659",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9824",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true
+    },
+    {
+      "target": "HD101930",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "HD102117",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 71,
+      "historical_nights": 71,
+      "nights_agree": true
+    },
+    {
+      "target": "HD103197",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 61,
+      "historical_nights": 61,
+      "nights_agree": true
+    },
+    {
+      "target": "HD103720",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 85,
+      "historical_nights": 85,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD103891",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 93,
+      "historical_nights": 93,
+      "nights_agree": true
+    },
+    {
+      "target": "HD104067",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 87,
+      "historical_nights": 87,
+      "nights_agree": true
+    },
+    {
+      "target": "HD104800",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true
+    },
+    {
+      "target": "HD107094",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 64,
+      "historical_nights": 64,
+      "nights_agree": true
+    },
+    {
+      "target": "HD108341",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "HD110113",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 79,
+      "historical_nights": 79,
+      "nights_agree": true
+    },
+    {
+      "target": "HD111232",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 85,
+      "historical_nights": 85,
+      "nights_agree": true
+    },
+    {
+      "target": "HD11397",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD114076",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 93,
+      "historical_nights": 93,
+      "nights_agree": true
+    },
+    {
+      "target": "HD114729",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 71,
+      "historical_nights": 71,
+      "nights_agree": true
+    },
+    {
+      "target": "HD119173",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 98,
+      "historical_nights": 98,
+      "nights_agree": true
+    },
+    {
+      "target": "HD119949",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 82,
+      "historical_nights": 82,
+      "nights_agree": true
+    },
+    {
+      "target": "HD122194",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 61,
+      "historical_nights": 61,
+      "nights_agree": true
+    },
+    {
+      "target": "HD125612B",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "HD126793",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 87,
+      "historical_nights": 87,
+      "nights_agree": true
+    },
+    {
+      "target": "HD126803",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 61,
+      "historical_nights": 61,
+      "nights_agree": true
+    },
+    {
+      "target": "HD13060",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 92,
+      "historical_nights": 92,
+      "nights_agree": true
+    },
+    {
+      "target": "HD131664",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "HD133633",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 68,
+      "historical_nights": 68,
+      "nights_agree": true
+    },
+    {
+      "target": "HD134088",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 80,
+      "historical_nights": 80,
+      "nights_agree": true
+    },
+    {
+      "target": "HD135625",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 89,
+      "historical_nights": 89,
+      "nights_agree": true
+    },
+    {
+      "target": "HD137388",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 92,
+      "historical_nights": 92,
+      "nights_agree": true
+    },
+    {
+      "target": "HD137496",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 77,
+      "historical_nights": 77,
+      "nights_agree": true
+    },
+    {
+      "target": "HD145377",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 71,
+      "historical_nights": 71,
+      "nights_agree": true
+    },
+    {
+      "target": "HD148211",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 73,
+      "historical_nights": 73,
+      "nights_agree": true
+    },
+    {
+      "target": "HD153950",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 63,
+      "historical_nights": 63,
+      "nights_agree": true
+    },
+    {
+      "target": "HD156098",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 80,
+      "historical_nights": 80,
+      "nights_agree": true
+    },
+    {
+      "target": "HD157830",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 63,
+      "historical_nights": 63,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD16280",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 71,
+      "historical_nights": 71,
+      "nights_agree": true
+    },
+    {
+      "target": "HD165131",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD168863",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 75,
+      "historical_nights": 75,
+      "nights_agree": true
+    },
+    {
+      "target": "HD171028",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "HD172568",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "HD176354",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 73,
+      "historical_nights": 73,
+      "nights_agree": true
+    },
+    {
+      "target": "HD181720",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 84,
+      "historical_nights": 84,
+      "nights_agree": true
+    },
+    {
+      "target": "HD183579",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 70,
+      "historical_nights": 70,
+      "nights_agree": true
+    },
+    {
+      "target": "HD185283",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 80,
+      "historical_nights": 80,
+      "nights_agree": true
+    },
+    {
+      "target": "HD18599",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 81,
+      "historical_nights": 81,
+      "nights_agree": true
+    },
+    {
+      "target": "HD190622",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 97,
+      "historical_nights": 97,
+      "nights_agree": true
+    },
+    {
+      "target": "HD19230",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 66,
+      "historical_nights": 66,
+      "nights_agree": true
+    },
+    {
+      "target": "HD19641",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 78,
+      "historical_nights": 78,
+      "nights_agree": true
+    },
+    {
+      "target": "HD197027",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 73,
+      "historical_nights": 73,
+      "nights_agree": true
+    },
+    {
+      "target": "HD197197",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 95,
+      "historical_nights": 95,
+      "nights_agree": true
+    },
+    {
+      "target": "HD197481",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 73,
+      "historical_nights": 73,
+      "nights_agree": true
+    },
+    {
+      "target": "HD19827",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "HD199289",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 66,
+      "historical_nights": 66,
+      "nights_agree": true
+    },
+    {
+      "target": "HD199604",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 73,
+      "historical_nights": 73,
+      "nights_agree": true
+    },
+    {
+      "target": "HD202206",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 78,
+      "historical_nights": 78,
+      "nights_agree": true
+    },
+    {
+      "target": "HD204941",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 96,
+      "historical_nights": 96,
+      "nights_agree": true
+    },
+    {
+      "target": "HD205536",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 75,
+      "historical_nights": 75,
+      "nights_agree": true
+    },
+    {
+      "target": "HD206998",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 88,
+      "historical_nights": 88,
+      "nights_agree": true
+    },
+    {
+      "target": "HD2071",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 85,
+      "historical_nights": 85,
+      "nights_agree": true
+    },
+    {
+      "target": "HD20782",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true
+    },
+    {
+      "target": "HD207832",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true
+    },
+    {
+      "target": "HD207869",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 79,
+      "historical_nights": 79,
+      "nights_agree": true
+    },
+    {
+      "target": "HD20868",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 59,
+      "historical_nights": 59,
+      "nights_agree": true
+    },
+    {
+      "target": "HD208704",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 71,
+      "historical_nights": 71,
+      "nights_agree": true
+    },
+    {
+      "target": "HD21132",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 92,
+      "historical_nights": 92,
+      "nights_agree": true
+    },
+    {
+      "target": "HD21209A",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 63,
+      "historical_nights": 63,
+      "nights_agree": true
+    },
+    {
+      "target": "HD216437",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 61,
+      "historical_nights": 61,
+      "nights_agree": true
+    },
+    {
+      "target": "HD216770",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 63,
+      "historical_nights": 63,
+      "nights_agree": true
+    },
+    {
+      "target": "HD217987",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 98,
+      "historical_nights": 98,
+      "nights_agree": true
+    },
+    {
+      "target": "HD218504",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 61,
+      "historical_nights": 61,
+      "nights_agree": true
+    },
+    {
+      "target": "HD219828",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 93,
+      "historical_nights": 93,
+      "nights_agree": true
+    },
+    {
+      "target": "HD22049",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 94,
+      "historical_nights": 94,
+      "nights_agree": true
+    },
+    {
+      "target": "HD222259A",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true
+    },
+    {
+      "target": "HD222669",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "HD24633",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 61,
+      "historical_nights": 61,
+      "nights_agree": true
+    },
+    {
+      "target": "HD25171",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD26965",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 85,
+      "historical_nights": 85,
+      "nights_agree": true
+    },
+    {
+      "target": "HD28254",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "HD290498",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 78,
+      "historical_nights": 78,
+      "nights_agree": true
+    },
+    {
+      "target": "HD30669",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true
+    },
+    {
+      "target": "HD31103",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 80,
+      "historical_nights": 80,
+      "nights_agree": true
+    },
+    {
+      "target": "HD31822",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 86,
+      "historical_nights": 86,
+      "nights_agree": true
+    },
+    {
+      "target": "HD3220",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 60,
+      "historical_nights": 60,
+      "nights_agree": true
+    },
+    {
+      "target": "HD36152",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 64,
+      "historical_nights": 64,
+      "nights_agree": true
+    },
+    {
+      "target": "HD3964",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "HD44219",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 64,
+      "historical_nights": 64,
+      "nights_agree": true
+    },
+    {
+      "target": "HD4457",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true
+    },
+    {
+      "target": "HD45289",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 63,
+      "historical_nights": 63,
+      "nights_agree": true
+    },
+    {
+      "target": "HD457",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 95,
+      "historical_nights": 95,
+      "nights_agree": true
+    },
+    {
+      "target": "HD48265",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 72,
+      "historical_nights": 72,
+      "nights_agree": true
+    },
+    {
+      "target": "HD4915",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 95,
+      "historical_nights": 95,
+      "nights_agree": true
+    },
+    {
+      "target": "HD5388",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 78,
+      "historical_nights": 78,
+      "nights_agree": true
+    },
+    {
+      "target": "HD56380",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 86,
+      "historical_nights": 86,
+      "nights_agree": true
+    },
+    {
+      "target": "HD59711A",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 68,
+      "historical_nights": 68,
+      "nights_agree": true
+    },
+    {
+      "target": "HD5976",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 74,
+      "historical_nights": 74,
+      "nights_agree": true
+    },
+    {
+      "target": "HD61051",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 66,
+      "historical_nights": 66,
+      "nights_agree": true
+    },
+    {
+      "target": "HD61383",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD61986",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 92,
+      "historical_nights": 92,
+      "nights_agree": true
+    },
+    {
+      "target": "HD62364",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 59,
+      "historical_nights": 59,
+      "nights_agree": true
+    },
+    {
+      "target": "HD63765",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 81,
+      "historical_nights": 81,
+      "nights_agree": true
+    },
+    {
+      "target": "HD6718",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 71,
+      "historical_nights": 71,
+      "nights_agree": true
+    },
+    {
+      "target": "HD69611",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 69,
+      "historical_nights": 69,
+      "nights_agree": true
+    },
+    {
+      "target": "HD72659",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "HD73267",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 76,
+      "historical_nights": 76,
+      "nights_agree": true
+    },
+    {
+      "target": "HD73583",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "HD77110",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 95,
+      "historical_nights": 95,
+      "nights_agree": true
+    },
+    {
+      "target": "HD77338",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 80,
+      "historical_nights": 80,
+      "nights_agree": true
+    },
+    {
+      "target": "HD78747",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 59,
+      "historical_nights": 59,
+      "nights_agree": true
+    },
+    {
+      "target": "HD79601",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 84,
+      "historical_nights": 84,
+      "nights_agree": true
+    },
+    {
+      "target": "HD85725",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 87,
+      "historical_nights": 87,
+      "nights_agree": true
+    },
+    {
+      "target": "HD8828",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 80,
+      "historical_nights": 80,
+      "nights_agree": true
+    },
+    {
+      "target": "HD89839",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 84,
+      "historical_nights": 84,
+      "nights_agree": true
+    },
+    {
+      "target": "HD92719",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "HD95542",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 82,
+      "historical_nights": 82,
+      "nights_agree": true
+    },
+    {
+      "target": "HD9578",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 79,
+      "historical_nights": 79,
+      "nights_agree": true
+    },
+    {
+      "target": "HD96423",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 78,
+      "historical_nights": 78,
+      "nights_agree": true
+    },
+    {
+      "target": "HD967",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 72,
+      "historical_nights": 72,
+      "nights_agree": true
+    },
+    {
+      "target": "HD97037",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP26013",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 72,
+      "historical_nights": 72,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP54597",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "K2-138",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 83,
+      "historical_nights": 83,
+      "nights_agree": true
+    },
+    {
+      "target": "K2-314",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-1062",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 63,
+      "historical_nights": 63,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-1130",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 67,
+      "historical_nights": 67,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-500",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 68,
+      "historical_nights": 68,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-700",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 62,
+      "historical_nights": 62,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI125",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "TYC183-755-1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 65,
+      "historical_nights": 65,
+      "nights_agree": true
+    },
+    {
+      "target": "BD-022880",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "BD-114672",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "BD-17751",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 35,
+      "historical_nights": 35,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "BD-194086",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 59,
+      "historical_nights": 59,
+      "nights_agree": true
+    },
+    {
+      "target": "CD-287935",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "CD-397945",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "CD-601144",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ105A",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ115",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1239",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ1246",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ128",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ143",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ146",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ177",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ180",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 55,
+      "historical_nights": 55,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ183",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ2049",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 55,
+      "historical_nights": 55,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ223.3",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ224",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3082",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3090",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3218",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 44,
+      "historical_nights": 44,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ327",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ33",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 39,
+      "historical_nights": 39,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3376",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3389",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ341",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ357",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3677",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 39,
+      "historical_nights": 39,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ369",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3752",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3769",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ379.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ3830",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ390",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ398.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ4230",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ479",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ544",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ579.2",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ604",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ615",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ634",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ660.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ680",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ695.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ696",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ740",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 59,
+      "historical_nights": 59,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ784",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ787",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ797",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ827.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ846",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ849.1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ877",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 49,
+      "historical_nights": 49,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ881",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ9018",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ902",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "GJ9075",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "GJ9103A",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 38,
+      "historical_nights": 38,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9156",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 44,
+      "historical_nights": 44,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9222",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 44,
+      "historical_nights": 44,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9224",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9482",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 56,
+      "historical_nights": 56,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ95",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 39,
+      "historical_nights": 39,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9527",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "GJ9833",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD104006",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 39,
+      "historical_nights": 39,
+      "nights_agree": true
+    },
+    {
+      "target": "HD104982",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD105",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD105690",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 44,
+      "historical_nights": 44,
+      "nights_agree": true
+    },
+    {
+      "target": "HD105779",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD106315",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD10647",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true
+    },
+    {
+      "target": "HD107148",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD108063",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "HD108202",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD111564",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD11195",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 56,
+      "historical_nights": 56,
+      "nights_agree": true
+    },
+    {
+      "target": "HD111998",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 55,
+      "historical_nights": 55,
+      "nights_agree": true
+    },
+    {
+      "target": "HD114330",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD115031",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD115169",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 39,
+      "historical_nights": 39,
+      "nights_agree": true
+    },
+    {
+      "target": "HD11608",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD117618",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 55,
+      "historical_nights": 55,
+      "nights_agree": true
+    },
+    {
+      "target": "HD12039",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD121504",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD124523",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD125881",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD129956",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "HD131653",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD132569",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD13357",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD134987",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "HD138573",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 39,
+      "historical_nights": 39,
+      "nights_agree": true
+    },
+    {
+      "target": "HD138799",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "HD141624",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD142331",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD143361",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD145927",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true
+    },
+    {
+      "target": "HD14745",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 55,
+      "historical_nights": 55,
+      "nights_agree": true
+    },
+    {
+      "target": "HD147513",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD148156",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 56,
+      "historical_nights": 56,
+      "nights_agree": true
+    },
+    {
+      "target": "HD150139",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "HD150177",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 38,
+      "historical_nights": 38,
+      "nights_agree": true
+    },
+    {
+      "target": "HD156079",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HD15612",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "HD156411",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD161566",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD16548",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD166724",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true
+    },
+    {
+      "target": "HD167060",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "HD167677",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD1690",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "HD16905",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD171587",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD172513",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD17548",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD17926",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "HD179346",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD183216",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD188815",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD190647",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true
+    },
+    {
+      "target": "HD190984",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "HD191797",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 44,
+      "historical_nights": 44,
+      "nights_agree": true
+    },
+    {
+      "target": "HD193193",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "HD195145",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD196050",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "HD196390",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "HD196800",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD200538",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "HD200633",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD202871",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 56,
+      "historical_nights": 56,
+      "nights_agree": true
+    },
+    {
+      "target": "HD205294",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true
+    },
+    {
+      "target": "HD208487",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "HD20852",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "HD210277",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD210752",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD210797",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HD212036",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true
+    },
+    {
+      "target": "HD215641",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HD215906",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD216435",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "HD218340",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "HD219057",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD221503",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 49,
+      "historical_nights": 49,
+      "nights_agree": true
+    },
+    {
+      "target": "HD221580",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "HD221638",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "HD223238",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HD224383",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD224685",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 55,
+      "historical_nights": 55,
+      "nights_agree": true
+    },
+    {
+      "target": "HD23901",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 49,
+      "historical_nights": 49,
+      "nights_agree": true
+    },
+    {
+      "target": "HD24062",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD24112",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD27063",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD27536",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    },
+    {
+      "target": "HD27894",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "HD28185",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 39,
+      "historical_nights": 39,
+      "nights_agree": true
+    },
+    {
+      "target": "HD290327",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "HD30177",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "HD304043",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 56,
+      "historical_nights": 56,
+      "nights_agree": true
+    },
+    {
+      "target": "HD31532",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD33473",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 52,
+      "historical_nights": 52,
+      "nights_agree": true
+    },
+    {
+      "target": "HD35650",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD37990",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD42618",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD43197",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD43629",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD43834B",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD48115",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "HD50499",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD51754",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "HD52265",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 55,
+      "historical_nights": 55,
+      "nights_agree": true
+    },
+    {
+      "target": "HD55693",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD62128",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 38,
+      "historical_nights": 38,
+      "nights_agree": true
+    },
+    {
+      "target": "HD63454",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "HD66040",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 57,
+      "historical_nights": 57,
+      "nights_agree": true,
+      "supplied_npz_checks": {
+        "t": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "rv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "erv": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "era": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "Z": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "znames": {
+          "same_shape": true,
+          "array_equal": true
+        },
+        "zmiss": {
+          "same_shape": true,
+          "array_equal": true,
+          "max_abs_diff": 0.0
+        },
+        "is_activity": {
+          "same_shape": true,
+          "array_equal": true
+        }
+      }
+    },
+    {
+      "target": "HD67200",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD68284",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 44,
+      "historical_nights": 44,
+      "nights_agree": true
+    },
+    {
+      "target": "HD68607",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD70642",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "HD74957",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "HD76700",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HD78558",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "HD83443",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 51,
+      "historical_nights": 51,
+      "nights_agree": true
+    },
+    {
+      "target": "HD8535",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 58,
+      "historical_nights": 58,
+      "nights_agree": true
+    },
+    {
+      "target": "HD87109",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HD88072",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 40,
+      "historical_nights": 40,
+      "nights_agree": true
+    },
+    {
+      "target": "HD89454",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 50,
+      "historical_nights": 50,
+      "nights_agree": true
+    },
+    {
+      "target": "HD94151",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "HD95799",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "HD96445",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HD9986",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 44,
+      "historical_nights": 44,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP12961",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 49,
+      "historical_nights": 49,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP14101",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 36,
+      "historical_nights": 36,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP18918",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP29788",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP63157",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP80683",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 47,
+      "historical_nights": 47,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP8361",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 45,
+      "historical_nights": 45,
+      "nights_agree": true
+    },
+    {
+      "target": "HIP9603",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-2427",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 41,
+      "historical_nights": 41,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-431",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 53,
+      "historical_nights": 53,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-696",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 43,
+      "historical_nights": 43,
+      "nights_agree": true
+    },
+    {
+      "target": "TOI-776",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 56,
+      "historical_nights": 56,
+      "nights_agree": true
+    },
+    {
+      "target": "TYC4947-834-1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 54,
+      "historical_nights": 54,
+      "nights_agree": true
+    },
+    {
+      "target": "TYC5600-377-1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 46,
+      "historical_nights": 46,
+      "nights_agree": true
+    },
+    {
+      "target": "TYC6296-1176-1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 42,
+      "historical_nights": 42,
+      "nights_agree": true
+    },
+    {
+      "target": "TYC6296-478-1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 48,
+      "historical_nights": 48,
+      "nights_agree": true
+    },
+    {
+      "target": "TYC7063-637-1",
+      "historical_kept": true,
+      "reproduced_kept": true,
+      "kept_agrees": true,
+      "reproduced_nights": 38,
+      "historical_nights": 38,
+      "nights_agree": true
+    },
+    {
+      "target": "TYC8522-455-1",
+      "historical_kept": false,
+      "reproduced_kept": false,
+      "kept_agrees": true
+    }
+  ]
+}

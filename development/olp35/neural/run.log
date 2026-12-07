@@ -1,0 +1,192 @@
+SIM_OK HD224817 train 72 3.6
+SIM_OK HD20003 train 72 3.9
+SIM_OK GJ2126 train 72 4.4
+SIM_OK GJ87 train 72 4.3
+SIM_OK TOI175 train 72 2.7
+SIM_OK HD149396 train 72 3.5
+SIM_OK GJ691 train 72 3.5
+SIM_OK GJ550 train 72 3.7
+SIM_OK GJ667 train 72 4.0
+SIM_OK GJ312 train 72 3.9
+SIM_OK GJ367 train 72 4.2
+SIM_OK HD285968 train 72 4.1
+SIM_OK HD134060 train 72 3.8
+SIM_OK GJ754 train 72 3.5
+SIM_OK GJ9191 tune 72 4.0
+SIM_OK GJ9774 tune 72 4.2
+SIM_OK GJ776 tune 72 3.9
+SIM_OK GJ616 calibration 72 3.9
+SIM_OK GJ1132 calibration 72 2.5
+SIM_OK HD114853 calibration 72 3.6
+SIM_OK GJ514 calibration 72 3.5
+SIM_OK GJ472 regression 72 4.4
+SIM_OK GJ309 regression 72 4.0
+SIM_OK GJ1085 regression 72 4.0
+SIM_OK HD204961 regression 72 3.8
+SIM_OK GJ436 regression 72 3.6
+SIM_OK GJ676 regression 72 4.0
+SIM_OK HD221638 test 72 2.5
+SIM_OK HD457 test 72 4.2
+SIM_OK HD87109 test 72 2.2
+SIM_OK GJ9527 test 72 2.0
+SIM_OK HD89839 test 72 3.9
+SIM_OK GJ9201 test 72 3.9
+TRAIN_MEMBER 0 24 0.0988 15.3
+TRAIN_MEMBER 1 16 0.1076 28.9
+TRAIN_MEMBER 2 25 0.0957 42.4
+TRAIN_MEMBER 3 21 0.1051 55.7
+TRAIN_MEMBER 4 21 0.0936 69.8
+{
+  "fusion": {
+    "test": {
+      "candidate_roc_auc": 0.9451461745801369,
+      "candidate_average_precision": 0.869793472701823,
+      "candidate_brier": 0.09182248264551163,
+      "labelled_candidates": 864,
+      "positive_candidates": 175,
+      "null_series": 216,
+      "false_positive_series": 57,
+      "false_positive_fraction": 0.2638888888888889,
+      "injected_series": 216,
+      "recovered_series": 161,
+      "recovery_fraction": 0.7453703703703703,
+      "injected_series_wrong_frequency_accepted": 76,
+      "injected_series_wrong_frequency_fraction": 0.35185185185185186,
+      "injected_series_both_correct_and_wrong": 54,
+      "injected_series_only_wrong": 22,
+      "candidate_selection_recovery_fraction": 0.8009259259259259,
+      "group_bootstrap": {
+        "false_positive_fraction_95_percentile": [
+          0.05092592592592592,
+          0.48148148148148145
+        ],
+        "recovery_fraction_95_percentile": [
+          0.6064814814814815,
+          0.8379629629629629
+        ],
+        "resamples": 2000,
+        "unit": "star",
+        "n_groups": 6
+      }
+    },
+    "threshold": 0.09691183269023895
+  },
+  "logistic": {
+    "test": {
+      "candidate_roc_auc": 0.9310221853618079,
+      "candidate_average_precision": 0.8502114093754474,
+      "candidate_brier": 0.09217454285297562,
+      "labelled_candidates": 864,
+      "positive_candidates": 175,
+      "null_series": 216,
+      "false_positive_series": 57,
+      "false_positive_fraction": 0.2638888888888889,
+      "injected_series": 216,
+      "recovered_series": 159,
+      "recovery_fraction": 0.7361111111111112,
+      "injected_series_wrong_frequency_accepted": 80,
+      "injected_series_wrong_frequency_fraction": 0.37037037037037035,
+      "injected_series_both_correct_and_wrong": 56,
+      "injected_series_only_wrong": 24,
+      "candidate_selection_recovery_fraction": 0.8009259259259259,
+      "group_bootstrap": {
+        "false_positive_fraction_95_percentile": [
+          0.08333333333333333,
+          0.44907407407407407
+        ],
+        "recovery_fraction_95_percentile": [
+          0.6064814814814815,
+          0.8240740740740741
+        ],
+        "resamples": 2000,
+        "unit": "star",
+        "n_groups": 6
+      }
+    },
+    "threshold": 0.17741957778332731
+  },
+  "shuffled_fusion": {
+    "test": {
+      "candidate_roc_auc": 0.6481111341488701,
+      "candidate_average_precision": 0.37684267581316677,
+      "candidate_brier": 0.1523851603269577,
+      "labelled_candidates": 864,
+      "positive_candidates": 175,
+      "null_series": 216,
+      "false_positive_series": 16,
+      "false_positive_fraction": 0.07407407407407407,
+      "injected_series": 216,
+      "recovered_series": 49,
+      "recovery_fraction": 0.22685185185185186,
+      "injected_series_wrong_frequency_accepted": 37,
+      "injected_series_wrong_frequency_fraction": 0.1712962962962963,
+      "injected_series_both_correct_and_wrong": 18,
+      "injected_series_only_wrong": 19,
+      "candidate_selection_recovery_fraction": 0.8009259259259259,
+      "group_bootstrap": {
+        "false_positive_fraction_95_percentile": [
+          0.027777777777777776,
+          0.125
+        ],
+        "recovery_fraction_95_percentile": [
+          0.12037037037037036,
+          0.36574074074074076
+        ],
+        "resamples": 2000,
+        "unit": "star",
+        "n_groups": 6
+      }
+    },
+    "threshold": 0.3058259189128876
+  }
+}
+[
+  {
+    "target": "GJ798",
+    "period_days": 26.70876253879286,
+    "amplitude_ms": 1.527974048872837,
+    "source": "nested",
+    "neural_score": 0.2860080301761627,
+    "simulation_threshold": 0.09691183269023895,
+    "exceeds_simulation_threshold": true,
+    "nights": 65,
+    "input_sha256": "5801be00e299c7ce8e67b7e04a6e78d08fc351464f417ed8cac1c8843ca7b634",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  },
+  {
+    "target": "GJ798",
+    "period_days": 615.3586446932637,
+    "amplitude_ms": 1.6528232357034225,
+    "source": "GLS",
+    "neural_score": 0.0012140629114583135,
+    "simulation_threshold": 0.09691183269023895,
+    "exceeds_simulation_threshold": false,
+    "nights": 65,
+    "input_sha256": "5801be00e299c7ce8e67b7e04a6e78d08fc351464f417ed8cac1c8843ca7b634",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  },
+  {
+    "target": "HD103720",
+    "period_days": 4.5556680183211,
+    "amplitude_ms": 87.01637536590879,
+    "source": "nested",
+    "neural_score": 0.9995098114013672,
+    "simulation_threshold": 0.09691183269023895,
+    "exceeds_simulation_threshold": true,
+    "nights": 85,
+    "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  },
+  {
+    "target": "HD103720",
+    "period_days": 5.435357710355711,
+    "amplitude_ms": 52.25302439054256,
+    "source": "nested",
+    "neural_score": 0.00047107547288760543,
+    "simulation_threshold": 0.09691183269023895,
+    "exceeds_simulation_threshold": false,
+    "nights": 85,
+    "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  }
+]

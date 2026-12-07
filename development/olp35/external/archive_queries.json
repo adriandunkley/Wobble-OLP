@@ -1,0 +1,7 @@
+{
+  "eso_raw_instrument_counts.csv": {
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+instrument%2Ctarget%2Cdp_cat%2CCOUNT%28%2A%29+AS+n+FROM+dbo.raw+WHERE+ra+BETWEEN+310.53+AND+310.63+AND+dec+BETWEEN+-52.73+AND+-52.67+GROUP+BY+instrument%2Ctarget%2Cdp_cat",
+    "query": "SELECT instrument,target,dp_cat,COUNT(*) AS n FROM dbo.raw WHERE ra BETWEEN 310.53 AND 310.63 AND dec BETWEEN -52.73 AND -52.67 GROUP BY instrument,target,dp_cat",
+    "note": "Position rectangle used because POINT(ra,dec) in full raw table evaluates invalid rows before sky filter."
+  }
+}

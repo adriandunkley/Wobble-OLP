@@ -1,0 +1,14 @@
+{
+  "legacy_code_sha256": {
+    "config.py": "fa69ecd0618756925a82a1877be5351e8de097e11d95f5c48cc25b4a95e65f3f",
+    "prep.py": "a0e9328084781aee61d1952079b30d13cdf4dfbabcb62996972cf3b81a73414a",
+    "prep2.py": "428e207b1c67dedb232079c61ac6ab81341df2b7b546e1f8a499902d91726166",
+    "prep3.py": "0e5d6acbcbbe15e9713685c4d24bf827801ac9413bd056df6259043827aad9c6"
+  },
+  "stars": 551,
+  "kept_agreements": 551,
+  "historical_kept": 539,
+  "reproduced_kept": 539,
+  "nights_agreements": 539,
+  "supplied_npzs": 30
+}

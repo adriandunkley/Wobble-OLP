@@ -1,0 +1,199 @@
+{
+  "review_scope": "Read-only; no retraining, threshold adjustment, split change, or model selection",
+  "hashes": {
+    "protocol.json": "84c98ce72e82eab61e4714b46458ee13a1cb05da73c2e8295d5041c8698ee539",
+    "train_vetter.py": "1b93bd79c05fa5c15c27a5e287d452a7e88b5a2951adcf1f96de9be077c792f1",
+    "network.py": "7a7cb744729b5e5d9b4ce1f5b70cbd5ac914094a3b6e08d6cd325c2a6ba8cf21",
+    "results.json": "c32f1bc452580571abe2de0d5db5bc4d1687f23339240f90ea0f4726eb109fb0",
+    "weights_safe.npz": "edbdc1411407ea6eb092dd94207ec4f2b4b894300a65de4ccaa723a9f698200e",
+    "scored_candidates.csv": "416660187df84d05e1a3dab1f8cd71821abbc6faad1a2b5b9da3a5382d8bdcbe",
+    "simulated_cases.csv": "b26a691b2a6351cace3e4f828e1aa8d016fb9ce590a233937864ac62eacc9651",
+    "results_as_executed.json": "fb269f2d33cc70767aded8ca1631193d99c1e47c0b67c4fc12be0f8cc1a80853"
+  },
+  "split_intersections": {
+    "train__tune": [],
+    "train__calibration": [],
+    "train__regression": [],
+    "train__test": [],
+    "tune__calibration": [],
+    "tune__regression": [],
+    "tune__test": [],
+    "calibration__regression": [],
+    "calibration__test": [],
+    "regression__test": []
+  },
+  "inference_intersection": [],
+  "split_counts": [
+    {
+      "split": "train",
+      "stars": 14,
+      "cases": 1008,
+      "candidates": 2016,
+      "null_series": 504,
+      "injected_series": 504,
+      "label_counts": {
+        "0": 1594,
+        "1": 422
+      },
+      "nights": [
+        90
+      ]
+    },
+    {
+      "split": "tune",
+      "stars": 3,
+      "cases": 216,
+      "candidates": 432,
+      "null_series": 108,
+      "injected_series": 108,
+      "label_counts": {
+        "0": 336,
+        "1": 96
+      },
+      "nights": [
+        90
+      ]
+    },
+    {
+      "split": "calibration",
+      "stars": 4,
+      "cases": 288,
+      "candidates": 576,
+      "null_series": 144,
+      "injected_series": 144,
+      "label_counts": {
+        "0": 461,
+        "1": 115
+      },
+      "nights": [
+        90
+      ]
+    },
+    {
+      "split": "regression",
+      "stars": 6,
+      "cases": 432,
+      "candidates": 864,
+      "null_series": 216,
+      "injected_series": 216,
+      "label_counts": {
+        "0": 693,
+        "1": 171
+      },
+      "nights": [
+        90
+      ]
+    },
+    {
+      "split": "test",
+      "stars": 6,
+      "cases": 432,
+      "candidates": 864,
+      "null_series": 216,
+      "injected_series": 216,
+      "label_counts": {
+        "0": 689,
+        "1": 175
+      },
+      "nights": [
+        41,
+        42,
+        54,
+        86,
+        88,
+        90
+      ]
+    }
+  ],
+  "label_mismatch_count": 0,
+  "scaler": {
+    "max_mean_difference": 0.0,
+    "max_scale_difference": 0.0,
+    "constant_training_features": [
+      "log_nights",
+      "half_comparison_valid"
+    ]
+  },
+  "safe_weights": {
+    "object_arrays": 0,
+    "all_five_member_reload": true,
+    "ensemble_max_score_difference_vs_saved_csv": 2.9795837352963872e-08,
+    "logistic_max_score_difference_vs_saved_csv": 1.1102230246251565e-16,
+    "array_count": 245
+  },
+  "independent_metrics": {
+    "fusion": {
+      "threshold": 0.09691183,
+      "candidate_roc_auc": 0.9451461745801369,
+      "candidate_average_precision": 0.869793472701823,
+      "candidate_brier": 0.09182248612523677,
+      "labelled_candidate_count": 864,
+      "positive_candidate_count": 175,
+      "null_series": 216,
+      "false_positive_series": 57,
+      "injected_series": 216,
+      "correct_recovered_series": 161,
+      "injected_series_with_accepted_wrong_candidate": 76,
+      "injected_series_only_wrong_accepted": 22,
+      "injected_series_correct_and_wrong_accepted": 54,
+      "wrong_injected_candidates": 257,
+      "accepted_wrong_injected_candidates": 84
+    },
+    "logistic": {
+      "threshold": 0.1774195777833273,
+      "candidate_roc_auc": 0.9310221853618079,
+      "candidate_average_precision": 0.8502114093754474,
+      "candidate_brier": 0.09217454285297562,
+      "labelled_candidate_count": 864,
+      "positive_candidate_count": 175,
+      "null_series": 216,
+      "false_positive_series": 57,
+      "injected_series": 216,
+      "correct_recovered_series": 159,
+      "injected_series_with_accepted_wrong_candidate": 80,
+      "injected_series_only_wrong_accepted": 24,
+      "injected_series_correct_and_wrong_accepted": 56,
+      "wrong_injected_candidates": 257,
+      "accepted_wrong_injected_candidates": 90
+    },
+    "shuffled_fusion": {
+      "threshold": 0.30582592,
+      "candidate_roc_auc": 0.6481111341488701,
+      "candidate_average_precision": 0.37684267581316677,
+      "candidate_brier": 0.15238516455142878,
+      "labelled_candidate_count": 864,
+      "positive_candidate_count": 175,
+      "null_series": 216,
+      "false_positive_series": 16,
+      "injected_series": 216,
+      "correct_recovered_series": 49,
+      "injected_series_with_accepted_wrong_candidate": 37,
+      "injected_series_only_wrong_accepted": 19,
+      "injected_series_correct_and_wrong_accepted": 18,
+      "wrong_injected_candidates": 257,
+      "accepted_wrong_injected_candidates": 37
+    }
+  },
+  "sham_reverse_auc": 0.3518888658511299,
+  "joint_track_rank_checks": {
+    "candidate_count": 4752,
+    "valid_count": 4752,
+    "invalid_masked_count": 0,
+    "minimum_valid_residual_dof": 22,
+    "minimum_valid_rank_track": 6,
+    "valid_track_rank_equals_columns": true,
+    "invalid_tracks_all_zero": true
+  },
+  "independent_outer_group_leakage_test": {
+    "replay": "GJ776_replay.npz template0 case0",
+    "fold_changes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum": 0.0
+  },
+  "result_annotation_check": "After numerical audit, interpretive fields were added. results_as_executed.json preserves the originally audited output. Model metrics, training-member records and provenance are identical in raw and annotated results."
+}

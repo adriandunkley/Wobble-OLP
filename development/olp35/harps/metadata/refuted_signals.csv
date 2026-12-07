@@ -1,0 +1,25 @@
+# Signals attributed to stellar activity or sampling in the refereed literature, and rotation periods for stars
+# whose rotation period is not in the NASA Exoplanet Archive table. Fixed on 2026-12-06 before any test star was analysed.
+# kind = refuted (a published planet claim later attributed to activity or sampling) or rotation (stellar rotation period, days)
+target,kind,label,period,reference
+GJ581,refuted,GJ 581 d,66.64,Robertson et al. 2014 Science 345 440
+GJ581,refuted,GJ 581 g,36.56,Robertson et al. 2014 Science 345 440
+GJ667,refuted,GJ 667C d,91.61,Robertson & Mahadevan 2014 ApJ 793 L24
+GJ667,rotation,rotation,105.0,Robertson & Mahadevan 2014 ApJ 793 L24
+GJ191,refuted,Kapteyn b,48.62,Robertson et al. 2015 ApJ 805 L22
+GJ191,rotation,rotation,143.0,Robertson et al. 2015 ApJ 805 L22
+GJ559B,refuted,alpha Cen B b,3.2357,Rajpaul et al. 2016 MNRAS 456 L6
+GJ559B,rotation,rotation,38.0,Dumusque et al. 2012 Nature 491 207
+HD41248,refuted,HD 41248 b,18.357,Santos et al. 2014 A&A 566 A35; Faria et al. 2020 A&A 635 A13
+HD41248,refuted,HD 41248 c,25.648,Santos et al. 2014 A&A 566 A35; Faria et al. 2020 A&A 635 A13
+HD41248,rotation,rotation,25.0,Santos et al. 2014 A&A 566 A35
+HD204961,refuted,GJ 832 c,35.68,Gorrini et al. 2022 A&A 664 A64
+HD204961,rotation,rotation,37.5,Gorrini et al. 2022 A&A 664 A64
+GJ388,refuted,AD Leo b,2.2258,Carleo et al. 2020 A&A 638 A5
+GJ388,rotation,rotation,2.23,Carleo et al. 2020 A&A 638 A5
+GJ699,refuted,Barnard b (2018),232.8,Lubin et al. 2021 AJ 162 61
+GJ674,rotation,rotation,35.0,Bonfils et al. 2007 A&A 474 293
+GJ876,rotation,rotation,87.3,Suarez Mascareno et al. 2015 MNRAS 452 2745
+HD85512,rotation,rotation,47.13,Pepe et al. 2011 A&A 534 A58
+GJ785,rotation,rotation,47.67,Pepe et al. 2011 A&A 534 A58
+HD20794,rotation,rotation,33.19,Pepe et al. 2011 A&A 534 A58

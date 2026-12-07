@@ -1,0 +1,22 @@
+[
+  {
+    "test": "test_fixed_smoother_amplitude",
+    "status": "PASS",
+    "seconds": 0.017601966857910156
+  },
+  {
+    "test": "test_full_library",
+    "status": "PASS",
+    "seconds": 0.18349504470825195
+  },
+  {
+    "test": "test_gls_and_pvalue",
+    "status": "PASS",
+    "seconds": 0.03934764862060547
+  },
+  {
+    "test": "test_outer_invariance",
+    "status": "PASS",
+    "seconds": 0.01985335350036621
+  }
+]

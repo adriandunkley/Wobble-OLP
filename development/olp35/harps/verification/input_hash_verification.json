@@ -1,0 +1,20 @@
+{
+  "completed": 551,
+  "unique_targets": 551,
+  "matches_whitelist": true,
+  "input_hash_mismatches": [],
+  "failures": [],
+  "peak_rows": 17556,
+  "raw_full_nights": 52198,
+  "scan_nights": 50220,
+  "expected_protocol_sha256": "d348bc2b417b96abf4ffbf09dcea73019174159fc63fc8422bbf2e486864884d",
+  "run_protocol_sha256": "d348bc2b417b96abf4ffbf09dcea73019174159fc63fc8422bbf2e486864884d",
+  "active_fold_distribution": {
+    "0": 8,
+    "1": 1,
+    "2": 10,
+    "3": 26,
+    "4": 93,
+    "5": 413
+  }
+}

@@ -1,0 +1,100 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T02:46:09 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T02:46:09	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F616%2FA7%2F%2A&ID=HIP102186&-out.all=&-out.max=1000	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	CatalogsExamined=2	
+#  2 catalogues with potential matches were examined.
+#
+
+#RESOURCE=yCat_36160007
+#Name: J/A+A/616/A7
+#Title: Gaia DR2 radial velocity standard stars catalog (Soubiran+, 2018)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/616/a7	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/616/a7	    IVOID of underlying data collection
+#INFO	creator=Soubiran C.	    First author or institution
+#INFO	cites=bibcode:2018A&A...616A...7S	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/616/A7	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36160007	    Dataset identifier that can be used for citation
+#INFO	publication_date=2019-11-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.500:	ICRS
+#Table	J_A_A_616_A7_rvstdcat:
+#Name: J/A+A/616/A7/rvstdcat
+#Title: Mean radial velocities on absolute scale
+#Column	ID	(a22)	Star ID (HIP, TYC or 2MASS)	[ucd=meta.id]
+#Column	RV	(F8.3)	[-382.272/339.061] Mean Radial Velocity	[ucd=spect.dopplerVeloc.opt;pos.barycenter]
+#Column	eRV	(F7.4)	[0.0001/0.2157] Internal error of RV	[ucd=stat.error]
+#Column	s_RV	(F7.4)	[0/1.6164] Standard deviation of RV	[ucd=stat.stdev]
+#Column	e_RV	(F7.4)	[0.0001/0.6374] Uncertainty of RV	[ucd=stat.error]
+#Column	Tbase	(I5)	Time baseline of the N observations	[ucd=time.epoch]
+#Column	JDm	(I5)	Mean Julian Day of observations (JD-2400000)	[ucd=time.epoch;stat.mean]
+#Column	N	(I3)	Number of ground-based radial velocities	[ucd=meta.number]
+#Column	VC	(A2)	Velocity Plot	[ucd=meta.ref.url]
+#Column	Source	(I19)	? Source ID in Gaia DR2	[ucd=meta.id;meta.main]
+#Column	Flag	(A4)	Calibration or validation status (1)	[ucd=meta.code.error]
+#Column	RVS	(F7.2)	[-382.02/339.66]? Gaia DR2 Radial Velocity	[ucd=spect.dopplerVeloc.opt;pos.barycenter]
+#Column	e_RVS	(F5.2)	[0.11/19.07]? Gaia DR2 Radial Velocity error	[ucd=stat.error]
+#Column	o_RVS	(I3)	[0/92] Number of RVS transits	[ucd=meta.number]
+#Column	2MASS	(A22)	? 2MASS ID (2MASSJHHMMSSss+DDMMSSS)	[ucd=meta.id]
+#Column	Jmag	(F7.3)	? 2MASS J magnitude	[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F7.3)	? 2MASS H magnitude	[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F7.3)	? 2MASS K magnitude	[ucd=phot.mag;em.IR.K]
+#Column	e_Jmag	(F7.3)	? 2MASS J magnitude error	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	e_Hmag	(F7.3)	? 2MASS H magnitude error	[ucd=stat.error;phot.mag;em.IR.H]
+#Column	e_Kmag	(F7.3)	? 2MASS K magnitude error	[ucd=stat.error;phot.mag;em.IR.K]
+#Column	Qflag	(A3)	2MASS Qflag	[ucd=meta.code.qual]
+#Column	RA_ICRS	(F10.6)	Right ascension (ICRS) (2)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F9.5)	Declination (ICRS) (2)	[ucd=pos.eq.dec;meta.main]
+#Column	Epoch	(F6.1)	Epoch for RAdeg and DEdeg	[ucd=meta.ref;time.epoch]
+#Column	Bmag	(F5.2)	? Simbad B magnitude	[ucd=phot.mag;em.opt.B]
+#Column	Vmag	(F5.2)	? Simbad V magnitude	[ucd=phot.mag;em.opt.V]
+#Column	SpType	(a15)	? Simbad spectral type	[ucd=src.spType]
+#Column	otype	(a14)	Simbad object type	[ucd=src.class]
+#Column	_RA.icrs	(F10.6)	Right ascension (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F9.5)	Declination (ICRS) at Epoch=J2015.5 (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+ID	RV	eRV	s_RV	e_RV	Tbase	JDm	N	VC	Source	Flag	RVS	e_RVS	o_RVS	2MASS	Jmag	Hmag	Kmag	e_Jmag	e_Hmag	e_Kmag	Qflag	RA_ICRS	DE_ICRS	Epoch	Bmag	Vmag	SpType	otype	_RA.icrs	_DE.icrs
+ 	km/s	km/s	km/s	km/s	d	d	 	 	 	 	km/s	km/s	 	 	mag	mag	mag	mag	mag	mag	 	deg	deg	yr	mag	mag	 	 	deg	deg
+----------------------	--------	-------	-------	-------	-----	-----	---	--	-------------------	----	-------	-----	---	----------------------	-------	-------	-------	-------	-------	-------	---	----------	---------	------	-----	-----	---------------	--------------	----------	---------
+HIP102186             	 -47.003	 0.0006	 0.0028	 0.0007	 2189	54669	 16	VC	6471497502884511232	VAL 	 -47.01	 0.15	 13	2MASSJ20421878-5241572	  6.274	  5.665	  5.474	  0.021	  0.031	  0.024	AAA	310.578857	-52.70386	2015.5	10.15	 8.82	K7V            	PM*           	310.578857	-52.70386
+
+#Table	J_A_A_616_A7_rvstdmes:
+#Name: J/A+A/616/A7/rvstdmes
+#Title: Original ground-based radial velocity measurements
+#Column	ID	(a22)	Star ID (HIP, TYC or 2MASS)	[ucd=meta.id]
+#Column	Instr	(A1)	Instrument (1)	[ucd=meta.id;instr]
+#Column	JD	(I5)	Julian Day of observation (JD-2400000)	[ucd=time.epoch;obs]
+#Column	RV	(F8.3)	Radial Velocity	[ucd=spect.dopplerVeloc.opt;pos.barycenter]
+#Column	e_RV	(F7.4)	Radial Velocity error	[ucd=stat.error]
+#Column	Mask	(A2)	Spectral type of the mask used for the CCF (2)	[ucd=src.spType]
+#Column	Idspec	(a24)	? Identification number in public archive (3)	[ucd=meta.id]
+ID	Instr	JD	RV	e_RV	Mask	Idspec
+ 	 	d	km/s	km/s	 	
+----------------------	-	-----	--------	-------	--	------------------------
+HIP102186             	H	53271	 -46.828	 0.0013	 -	 2004-09-23T01:52:22.843
+HIP102186             	H	53512	 -46.821	 0.0015	 -	 2005-05-22T08:32:18.701
+HIP102186             	H	53515	 -46.819	 0.0015	 -	 2005-05-25T09:02:37.573
+HIP102186             	H	54686	 -46.821	 0.0009	 -	 2008-08-08T03:44:30.259
+HIP102186             	H	54722	 -46.813	 0.0009	 -	 2008-09-13T03:22:13.073
+HIP102186             	H	54736	 -46.817	 0.0008	 -	 2008-09-27T01:51:40.903
+HIP102186             	H	54790	 -46.824	 0.0004	 -	 2008-11-20T00:10:58.981
+HIP102186             	H	54792	 -46.823	 0.0004	 -	 2008-11-22T00:15:11.558
+HIP102186             	H	54794	 -46.824	 0.0005	 -	 2008-11-24T00:21:06.425
+HIP102186             	H	54796	 -46.821	 0.0004	 -	 2008-11-26T00:42:45.629
+HIP102186             	H	54798	 -46.822	 0.0005	 -	 2008-11-28T00:18:16.809
+HIP102186             	H	55019	 -46.820	 0.0011	 -	 2009-07-07T06:40:34.285
+HIP102186             	H	55091	 -46.825	 0.0030	 -	 2009-09-17T04:39:20.733
+HIP102186             	H	55329	 -46.818	 0.0036	 -	 2010-05-13T08:41:24.957
+HIP102186             	H	55390	 -46.821	 0.0016	 -	 2010-07-13T06:54:43.899
+HIP102186             	H	55460	 -46.825	 0.0008	 -	 2010-09-21T05:10:43.402
+

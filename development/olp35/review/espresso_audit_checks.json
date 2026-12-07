@@ -1,0 +1,82 @@
+{
+  "tm": {
+    "input_exposures": 114,
+    "nightly_rows": 97,
+    "segment_nights": {
+      "ESP18": 42,
+      "ESP21": 40,
+      "ESP19": 15
+    },
+    "nuisance_columns": 5,
+    "nuisance_rank": 5,
+    "linear_indicator_design_rank": 6,
+    "matches_proxima_b": [
+      {
+        "method": "GLS",
+        "period_days": 11.183372185657147,
+        "amplitude_ms": 1.4108289827416003,
+        "p_model": 0.005
+      },
+      {
+        "method": "LIN",
+        "period_days": 11.182256800306508,
+        "amplitude_ms": 1.3828227904316779,
+        "p_model": 0.005
+      },
+      {
+        "method": "nested",
+        "period_days": 11.185863512081925,
+        "amplitude_ms": 1.3433320195285094,
+        "p_model": 0.005
+      },
+      {
+        "method": "split",
+        "period_days": 11.185863512081925,
+        "amplitude_ms": 1.3433320195285094,
+        "p_model": 0.005
+      }
+    ]
+  },
+  "ccf": {
+    "input_exposures": 114,
+    "nightly_rows": 97,
+    "segment_nights": {
+      "ESP18": 42,
+      "ESP21": 40,
+      "ESP19": 15
+    },
+    "nuisance_columns": 5,
+    "nuisance_rank": 5,
+    "linear_indicator_design_rank": 6,
+    "matches_proxima_b": [
+      {
+        "method": "GLS",
+        "period_days": 11.187372343123297,
+        "amplitude_ms": 1.406906394413688,
+        "p_model": 0.005
+      },
+      {
+        "method": "LIN",
+        "period_days": 11.18753432412853,
+        "amplitude_ms": 1.4112014459714066,
+        "p_model": 0.005
+      },
+      {
+        "method": "nested",
+        "period_days": 11.190490260654638,
+        "amplitude_ms": 1.4354919652059412,
+        "p_model": 0.005
+      },
+      {
+        "method": "split",
+        "period_days": 11.190490260654638,
+        "amplitude_ms": 1.4354919652059412,
+        "p_model": 0.005
+      }
+    ]
+  },
+  "scope": "Code and input/binning/result consistency audit; did not rerun 3-family Monte Carlo control.",
+  "ref_draws_per_family": 59,
+  "cal_draws_per_family": 199,
+  "minimum_model_rank_p": 0.005
+}

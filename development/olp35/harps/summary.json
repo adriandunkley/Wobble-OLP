@@ -1,0 +1,261 @@
+{
+  "completed": 551,
+  "failures": [],
+  "full_nights": 52198,
+  "scan_nights": 50220,
+  "thinned_stars": 22,
+  "olp_active_fold_counts": {
+    "0": 8,
+    "1": 1,
+    "2": 10,
+    "3": 26,
+    "4": 93,
+    "5": 413
+  },
+  "zero_active_olp_fold_targets": [
+    "BD-194086",
+    "CD-397945",
+    "GJ9224",
+    "HD17926",
+    "HD222259A",
+    "TOI-2427",
+    "TOI-431",
+    "TYC4947-834-1"
+  ],
+  "catalogue_sha256": "97ccfd3bfbfa30bdd77c7713d9ecf8220fec1e5a183f87dc3cc57f578114838b",
+  "family_size_stars_methods": 2204,
+  "smallest_possible_model_p": 0.016666666666666666,
+  "adjusted_p_interpretation": "Descriptive Bonferroni arithmetic; model scores are not independently validated real-star false alarm probabilities. Finite Monte Carlo resolution prevents any across-family pass.",
+  "groups": {
+    "all": {
+      "GLS": {
+        "stars": 551,
+        "eligible_catalogue_planets": 385,
+        "any_period_matches": 200,
+        "matched_planets_p05": 110,
+        "peaks_p05": 232,
+        "stars_p05": 195,
+        "unlabelled_peaks_p05": 29,
+        "posthoc_followup_peaks": 24,
+        "bonferroni_passes": 0
+      },
+      "LIN": {
+        "stars": 551,
+        "eligible_catalogue_planets": 385,
+        "any_period_matches": 197,
+        "matched_planets_p05": 115,
+        "peaks_p05": 267,
+        "stars_p05": 218,
+        "unlabelled_peaks_p05": 38,
+        "posthoc_followup_peaks": 27,
+        "bonferroni_passes": 0
+      },
+      "nested": {
+        "stars": 551,
+        "eligible_catalogue_planets": 385,
+        "any_period_matches": 184,
+        "matched_planets_p05": 102,
+        "peaks_p05": 243,
+        "stars_p05": 195,
+        "unlabelled_peaks_p05": 45,
+        "posthoc_followup_peaks": 23,
+        "bonferroni_passes": 0
+      },
+      "split": {
+        "stars": 551,
+        "eligible_catalogue_planets": 385,
+        "any_period_matches": 184,
+        "matched_planets_p05": 100,
+        "peaks_p05": 236,
+        "stars_p05": 192,
+        "unlabelled_peaks_p05": 40,
+        "posthoc_followup_peaks": 21,
+        "bonferroni_passes": 0
+      }
+    },
+    "development": {
+      "GLS": {
+        "stars": 27,
+        "eligible_catalogue_planets": 32,
+        "any_period_matches": 20,
+        "matched_planets_p05": 14,
+        "peaks_p05": 17,
+        "stars_p05": 13,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      },
+      "LIN": {
+        "stars": 27,
+        "eligible_catalogue_planets": 32,
+        "any_period_matches": 18,
+        "matched_planets_p05": 12,
+        "peaks_p05": 19,
+        "stars_p05": 14,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      },
+      "nested": {
+        "stars": 27,
+        "eligible_catalogue_planets": 32,
+        "any_period_matches": 17,
+        "matched_planets_p05": 12,
+        "peaks_p05": 14,
+        "stars_p05": 11,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      },
+      "split": {
+        "stars": 27,
+        "eligible_catalogue_planets": 32,
+        "any_period_matches": 18,
+        "matched_planets_p05": 13,
+        "peaks_p05": 14,
+        "stars_p05": 11,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      }
+    },
+    "previously_opened": {
+      "GLS": {
+        "stars": 524,
+        "eligible_catalogue_planets": 353,
+        "any_period_matches": 180,
+        "matched_planets_p05": 96,
+        "peaks_p05": 215,
+        "stars_p05": 182,
+        "unlabelled_peaks_p05": 29,
+        "posthoc_followup_peaks": 24,
+        "bonferroni_passes": 0
+      },
+      "LIN": {
+        "stars": 524,
+        "eligible_catalogue_planets": 353,
+        "any_period_matches": 179,
+        "matched_planets_p05": 103,
+        "peaks_p05": 248,
+        "stars_p05": 204,
+        "unlabelled_peaks_p05": 38,
+        "posthoc_followup_peaks": 27,
+        "bonferroni_passes": 0
+      },
+      "nested": {
+        "stars": 524,
+        "eligible_catalogue_planets": 353,
+        "any_period_matches": 167,
+        "matched_planets_p05": 90,
+        "peaks_p05": 229,
+        "stars_p05": 184,
+        "unlabelled_peaks_p05": 45,
+        "posthoc_followup_peaks": 23,
+        "bonferroni_passes": 0
+      },
+      "split": {
+        "stars": 524,
+        "eligible_catalogue_planets": 353,
+        "any_period_matches": 166,
+        "matched_planets_p05": 87,
+        "peaks_p05": 222,
+        "stars_p05": 181,
+        "unlabelled_peaks_p05": 40,
+        "posthoc_followup_peaks": 21,
+        "bonferroni_passes": 0
+      }
+    },
+    "historically_kept": {
+      "GLS": {
+        "stars": 539,
+        "eligible_catalogue_planets": 384,
+        "any_period_matches": 200,
+        "matched_planets_p05": 110,
+        "peaks_p05": 226,
+        "stars_p05": 190,
+        "unlabelled_peaks_p05": 29,
+        "posthoc_followup_peaks": 24,
+        "bonferroni_passes": 0
+      },
+      "LIN": {
+        "stars": 539,
+        "eligible_catalogue_planets": 384,
+        "any_period_matches": 197,
+        "matched_planets_p05": 115,
+        "peaks_p05": 259,
+        "stars_p05": 213,
+        "unlabelled_peaks_p05": 38,
+        "posthoc_followup_peaks": 27,
+        "bonferroni_passes": 0
+      },
+      "nested": {
+        "stars": 539,
+        "eligible_catalogue_planets": 384,
+        "any_period_matches": 184,
+        "matched_planets_p05": 102,
+        "peaks_p05": 238,
+        "stars_p05": 190,
+        "unlabelled_peaks_p05": 45,
+        "posthoc_followup_peaks": 23,
+        "bonferroni_passes": 0
+      },
+      "split": {
+        "stars": 539,
+        "eligible_catalogue_planets": 384,
+        "any_period_matches": 184,
+        "matched_planets_p05": 100,
+        "peaks_p05": 230,
+        "stars_p05": 186,
+        "unlabelled_peaks_p05": 40,
+        "posthoc_followup_peaks": 21,
+        "bonferroni_passes": 0
+      }
+    },
+    "historically_rejected": {
+      "GLS": {
+        "stars": 12,
+        "eligible_catalogue_planets": 1,
+        "any_period_matches": 0,
+        "matched_planets_p05": 0,
+        "peaks_p05": 6,
+        "stars_p05": 5,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      },
+      "LIN": {
+        "stars": 12,
+        "eligible_catalogue_planets": 1,
+        "any_period_matches": 0,
+        "matched_planets_p05": 0,
+        "peaks_p05": 8,
+        "stars_p05": 5,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      },
+      "nested": {
+        "stars": 12,
+        "eligible_catalogue_planets": 1,
+        "any_period_matches": 0,
+        "matched_planets_p05": 0,
+        "peaks_p05": 5,
+        "stars_p05": 5,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      },
+      "split": {
+        "stars": 12,
+        "eligible_catalogue_planets": 1,
+        "any_period_matches": 0,
+        "matched_planets_p05": 0,
+        "peaks_p05": 6,
+        "stars_p05": 6,
+        "unlabelled_peaks_p05": 0,
+        "posthoc_followup_peaks": 0,
+        "bonferroni_passes": 0
+      }
+    }
+  }
+}

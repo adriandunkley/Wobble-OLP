@@ -1,0 +1,27 @@
+{
+  "study": "Wobble-OLP 3.5 external-instrument positive control",
+  "type": "empirical retrospective",
+  "target": "Proxima Centauri (GJ551), previously opened known-planet host",
+  "source": "Faria et al. 2022, A&A658 A115; CDS J/A+A/658/A115",
+  "primary_reduction": "template matching",
+  "sensitivity_reduction": "CCF; same spectra, not independent observations",
+  "input_rows": "all114 published quality-selected spectra; no further clipping",
+  "binning": "inverse formal-variance nightly means grouped by floor(BJD) and instrument segment; each reduction separately",
+  "nuisance": "three segment offsets, common linear and quadratic trend; FWHM centred within each segment using FWHM alone",
+  "activity_covariate": "nightly FWHM, with its measured errors used only for binning; one covariate",
+  "search": "2days to data baseline, oversampling3, eight original period bands, one peak per band",
+  "methods": ["GLS", "LIN", "nested15", "split_nested_below200d_GLS_above"],
+  "null_score": "same three fitted conditional covariance families as OLP3.4; refit smoother on every draw",
+  "reference_draws_per_family": 59,
+  "calibration_draws_per_family": 199,
+  "seed": 20261206,
+  "known_period_match_days": 11.184650,
+  "match_tolerance_relative": 0.02,
+  "limitations": [
+    "Known-host positive control; neither a blind discovery nor independent evidence about GJ798.",
+    "An exploratory simulation score is not a calibrated real-star false-alarm probability.",
+    "Published rows have already undergone instrumental exclusions.",
+    "This is not a reproduction of Faria et al.'s joint GP Bayesian model.",
+    "The published BJD time scale is retained; no TDB/UTC convention is invented."
+  ]
+}

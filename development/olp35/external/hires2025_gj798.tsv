@@ -1,0 +1,89 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T02:47:24 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T02:47:24	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F702%2FA68&-c=310.57826226+-52.69926454&-c.rs=60&-out.all=&-out.max=1000	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=310.578262-52.699265,rs=60.	
+#Constraint -out.max=1000
+
+#RESOURCE=yCat_37020068
+#Name: J/A+A/702/A68
+#Title: HIRES/Keck radial velocity database (Teklu+, 2025)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/702/a68	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/702/a68	    IVOID of underlying data collection
+#INFO	creator=Teklu J.T.	    First author or institution
+#INFO	cites=bibcode:2025A&A...702A..68T	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2025	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/702/A68	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bc-ny/lgi	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-08-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_702_A68_table1:
+#Name: J/A+A/702/A68/table1
+#Title: Main stellar parameters of the HIRES and statistical overview of the derived parameters (tables 1 + 2)
+#Column	VC	(A2)	Show the Radial Velocity curve	[ucd=meta.ref.url]
+#Column	Name	(a14)	Star name	[ucd=meta.id;meta.main]
+#Column	Simbad	(a30)	Simbad identifier	[ucd=meta.id]
+#Column	RAJ2000	(F19.15)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F17.13)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	RV	(F8.3)	? Radial velocity (from catalog)	[ucd=phys.veloc;pos.heliocentric]
+#Column	r_RV	(a19)	Source of radial velocity	[ucd=meta.ref;pos.frame]
+#Column	Teff	(F8.3)	? Effective temperature	[ucd=phys.temperature.effective]
+#Column	r_Teff	(A4)	Source of effective temperature error	[ucd=meta.ref;pos.frame]
+#Column	logg	(F7.4)	? Surface gravity	[ucd=phys.gravity]
+#Column	r_logg	(A4)	Source of surface gravity	[ucd=meta.ref;pos.frame]
+#Column	[M/H]	(F7.4)	? Metallicity	[ucd=phys.abund.Z]
+#Column	r_[M/H]	(A4)	Source of metallicity	[ucd=meta.ref;pos.frame]
+#Column	vbroad	(F19.15)	? Rotational velocity	[ucd=phys.veloc.rotat]
+#Column	r_vbroad	(A4)	Source of rotational velocity	[ucd=meta.ref;pos.frame]
+#Column	Timespan	(F21.16)	Time coverage of observations per star	[ucd=time.interval]
+#Column	o_RV	(I4)	velocity measurements per star	[ucd=meta.number]
+#Column	RVCstd	(F22.16)	Standard deviation of NZP-corrected radial velocities per star	[ucd=phys.veloc.dispersion]
+#Column	RHKpMed	(D23.16)	? Median value of the chromospheric activity index RHKp per star	[ucd=spect.index]
+#Column	SvalueMed	(F20.17)	Median value of the Mount Wilson S-index value per star	[ucd=spect.index]
+#Column	HalphaMed	(F21.18)	Median value of the H-alpha per star	[ucd=stat.value;stat.median]
+#Table	J_A_A_702_A68_tablea1:
+#Name: J/A+A/702/A68/tablea1
+#Title: Individual radial velocities with NZP corrected and uncorrected, chromospheric activity indices, and all internal and custom flags
+#Column	Name	(a14)	Star name	[ucd=meta.id;meta.main]
+#Column	Simbad	(a30)	Simbad identifier name	[ucd=meta.id]
+#Column	RAJ2000	(F17.13)	Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F17.13)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	BJD	(F13.5)	Barycentric Julian date	[ucd=time.epoch]
+#Column	MJD	(F13.7)	Modified Julian date (from fits header)	[ucd=time.epoch]
+#Column	RV	(F14.7)	Radial velocity (derived)	[ucd=phys.veloc;pos.heliocentric]
+#Column	RVcor	(F16.9)	NZP corrected radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	CorV	(F6.3)	NZP correction	[ucd=arith.factor]
+#Column	Count	(I6)	Median photons per pixel2025	[ucd=phot.count]
+#Column	ExpTime	(I4)	Exposure time	[ucd=time.duration;obs.exposure]
+#Column	S-value	(F7.4)	Chromosperic activity index S-index (1)	[ucd=spect.index]
+#Column	H-alpha	(F8.5)	? Chromosperic activity index H-index (2)	[ucd=spect.index;em.line.Halpha]
+#Column	RHp	(D23.16)	? Relative chromospheric emission in the CaII H line	[ucd=spect.index]
+#Column	RKp	(D23.16)	? Relative chromospheric emission in the CaII K line	[ucd=spect.index]
+#Column	RHKp	(D23.16)	? Relative chromospheric emission in the CaII H&K lines	[ucd=spect.index]
+#Column	vsiniflag	(F4.1)	? Rotational velocity flag (3)	[ucd=meta.code]
+#Column	metflag	(F4.1)	? Metallicity flag (4)	[ucd=meta.code]
+#Column	RVflag	(F4.1)	? Radial velocity flag (5)	[ucd=meta.code]
+#Column	koaid	(a22)	The standard file identifier for the Keck archive	[ucd=meta.id;meta.file]
+#Column	snr-esti	(F5.1)	? Estimated signal-to- noise ratio (from fits header)	[ucd=stat.snr]
+#Column	EXQUAL-H	(a15)	HIRES internal quality flag for spectra that include the CaII H line (6)	[ucd=meta.code.qual;spect.line]
+#Column	fflux-H	(I1)	? Plateau-like flat flux flag for spectra that include the CaII H line (6)(7)	[ucd=meta.code]
+#Column	nflux-H	(I1)	? Fluxes below zero flag for spectra that include the CaII H line (7)	[ucd=meta.code]
+#Column	nwave-H	(I1)	? Folded wavelengths with negative values flag for spectra that include the CaII H line (7)	[ucd=meta.code]
+#Column	ccfflag-H	(I1)	Flag for the difference between the CCF RV we derived and the catalog RV exceeds 3m/s (Cross-correlation function for spectra that include the CaII H line) (7)	[ucd=meta.code]
+#Column	snrmedH	(F9.5)	? Signal-to-noise ratio per median column for spectra that include the CaII H line (from fits header)	[ucd=stat.snr]
+#Column	EXQUAL-K	(a15)	HIRES internal quality flag for spectra that include the CaII K line (7)	[ucd=meta.code.qual]
+#Column	fflux-K	(I1)	? Plateau-like flat flux flag for spectra that include the CaII K line (7)	[ucd=meta.code]
+#Column	nflux-K	(I1)	? Fluxes below zero flag for spectra that include the CaII K line (7)	[ucd=meta.code]
+#Column	nwave-K	(I1)	? Folded wavelengths with negative values flag for spectra that include the CaII K line (7)	[ucd=meta.code]
+#Column	ccfflag-K	(I1)	? Flag for the difference between the CCF RV we derived and the catalog RV exceeds 3m/s (Cross-correlation function for spectra that include the CaII K line) (7)	[ucd=meta.code]
+#Column	snrmedK	(F9.5)	? Signal-to-noise ratio per median column for spectra that include the CaII K line (from fits header)	[ucd=stat.snr]

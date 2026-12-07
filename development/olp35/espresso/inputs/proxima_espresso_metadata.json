@@ -1,0 +1,114 @@
+{
+  "target": {
+    "primary_name": "Proxima Centauri",
+    "aliases": [
+      "GJ 551",
+      "Gl 551",
+      "HIP 70890",
+      "alpha Cen C"
+    ]
+  },
+  "data_status": "RECOVERED_ACTUAL_EPOCH_RV_ROWS",
+  "paper": {
+    "title": "A candidate short-period sub-Earth orbiting Proxima Centauri",
+    "authors": "Faria et al.",
+    "year": 2022,
+    "journal": "Astronomy & Astrophysics",
+    "volume": 658,
+    "article": "A115",
+    "doi": "10.1051/0004-6361/202142337",
+    "arxiv": "2202.05188",
+    "pdf_url": "https://www.eso.org/public/archives/releases/sciencepapers/eso2202/eso2202a.pdf"
+  },
+  "catalogue": {
+    "id": "J/A+A/658/A115",
+    "table": "table",
+    "dataset_doi": "10.26093/cds/vizier.36580115",
+    "download_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F658%2FA115&-out.all=&-out.max=2000",
+    "download_utc": "2026-12-07T02:49:01",
+    "readme_url": "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/A%2BA/658/A115?format=html&tex=true"
+  },
+  "transformation": "Whitespace stripped; columns renamed; all 114 published rows and published decimal precision preserved. No rows clipped, nightly bins formed, velocities shifted, or uncertainties modified.",
+  "time": {
+    "column": "bjd",
+    "unit": "day",
+    "convention_explicit_in_catalogue": "full Barycentric Julian Date (not BJD-2450000)",
+    "timescale": "Not explicitly specified as TDB or UTC in downloaded catalogue header or inspected paper; preserve published BJD values.",
+    "first_bjd": 2458524.856844,
+    "last_bjd": 2459340.855769,
+    "baseline_days_from_actual_rows": 815.9989249999635
+  },
+  "column_map": {
+    "bjd": "BJD",
+    "rv_ccf_ms": "RV",
+    "rv_ccf_err_ms": "e_RV",
+    "fwhm_ms": "FWHM",
+    "fwhm_err_ms": "e_FWHM",
+    "rv_tm_ms": "RVTM",
+    "rv_tm_err_ms": "e_RVTM",
+    "instrument_segment": "Subset"
+  },
+  "column_units": {
+    "bjd": "day",
+    "rv_ccf_ms": "m/s",
+    "rv_ccf_err_ms": "m/s",
+    "fwhm_ms": "m/s",
+    "fwhm_err_ms": "m/s",
+    "rv_tm_ms": "m/s",
+    "rv_tm_err_ms": "m/s",
+    "instrument_segment": "label"
+  },
+  "n_rows": 114,
+  "n_unique_bjd": 114,
+  "subsets": {
+    "ESP18": {
+      "n_rows": 50,
+      "first_bjd": 2458524.856844,
+      "last_bjd": 2458647.710441,
+      "median_ccf_error_ms": 0.29512499999999997,
+      "median_tm_error_ms": 0.15026
+    },
+    "ESP19": {
+      "n_rows": 15,
+      "first_bjd": 2458667.580224,
+      "last_bjd": 2458753.474025,
+      "median_ccf_error_ms": 0.25467,
+      "median_tm_error_ms": 0.12181
+    },
+    "ESP21": {
+      "n_rows": 49,
+      "first_bjd": 2459236.861543,
+      "last_bjd": 2459340.855769,
+      "median_ccf_error_ms": 0.28105,
+      "median_tm_error_ms": 0.144
+    }
+  },
+  "analysis_notes": [
+    "CCF and template-matching RVs are alternative reductions of the same spectra. They must not be concatenated or counted as independent observations.",
+    "Use separate velocity offsets for ESP18, ESP19, ESP21. The paper reports a June 2019 fibre-link intervention and a later post-COVID calibration-lamp change. ESP18 is a label: those data were observed in 2019.",
+    "If modelling FWHM, also allow its segment offsets. Published study jointly models RV and FWHM stellar activity; a simple periodogram is only a positive-control recovery, not a reproduction of the published inference.",
+    "The published table already excludes three spectra for instrumental issues; no additional exclusions were applied here.",
+    "Suarez Mascareno et al. 2020 includes overlapping ESPRESSO observations. Its ESPRESSO rows must not be appended to the 2022 release as independent data.",
+    "The tabulated RV scale is approximately -21 km/s. Instrumental offsets are fitted; do not interpret its absolute zero point as an external absolute RV calibration.",
+    "This is an external-instrument positive control for the already-opened known GJ551 target, not independent evidence about GJ798."
+  ],
+  "published_instrumental_exclusions_bjd": [
+    2458598.523839,
+    2458695.52992,
+    2459314.583084
+  ],
+  "files": {
+    "J_AA_658_A115.tsv": {
+      "size_bytes": 12129,
+      "sha256": "89ae1326a0105714281bd289690b542c93c757fa0627bfd9a024a55db6110947"
+    },
+    "proxima_espresso_faria2022.csv": {
+      "size_bytes": 9552,
+      "sha256": "9ec1911b38b0c8f9e75ce893ddfa8cc9916d3dbd8ea85b8909360475deb3454b"
+    },
+    "Faria2022.pdf": {
+      "size_bytes": 918953,
+      "sha256": "0bd2afae68b11841942e6e5e014eb6c9cc1d4ff97c2837d98c0fa743c657410f"
+    }
+  }
+}

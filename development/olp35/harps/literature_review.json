@@ -1,0 +1,40 @@
+{
+  "scope": "Targeted post-scan checks, not a systematic literature review or exhaustive candidate vetting",
+  "reviews": [
+    {
+      "target": "HD26965",
+      "period_days": 42.36,
+      "classification": "published_activity_signal",
+      "source": "Burrows et al. 2024, AJ 167, 243",
+      "doi": "10.3847/1538-3881/ad34d5",
+      "url": "https://arxiv.org/abs/2404.17494",
+      "locator": "Abstract",
+      "access": "Primary abstract read; NASA institutional full-paper search excerpt also inspected",
+      "claim": "The published analysis attributes the roughly 42-day signal to rotationally modulated stellar activity."
+    },
+    {
+      "target": "HD107148",
+      "period_days": 77.15,
+      "classification": "published_revised_known_planet_period",
+      "source": "Rosenthal et al. 2021, ApJS 255, 8",
+      "doi": "10.3847/1538-4365/abe23c",
+      "url": "https://doi.org/10.3847/1538-4365/abe23c",
+      "locator": "Appendix A.6",
+      "access": "Primary publisher section returned and read through search; direct DOI open failed",
+      "claim": "The 77-day solution is preferred to the historically reported shorter-period alias. The bundled composite snapshot nevertheless retains 48.056 days."
+    },
+    {
+      "target": "GJ654",
+      "period_days": 15.37,
+      "classification": "previously_published_planet_candidate",
+      "source": "Mignon et al. 2024, A&A 689, A32; preprint posted in 2025",
+      "doi": "10.1051/0004-6361/202346570",
+      "url": "https://arxiv.org/abs/2502.06513",
+      "locator": "Section 6.2.7 and abstract",
+      "access": "Primary abstract read; primary publisher section 6.2.7 returned and read through search; direct DOI open failed",
+      "claim": "A 15.35-day planetary candidate was already reported, with additional measurements required for confirmation."
+    }
+  ],
+  "unchanged_frozen_annotation": true,
+  "no_new_planet_claim": true
+}

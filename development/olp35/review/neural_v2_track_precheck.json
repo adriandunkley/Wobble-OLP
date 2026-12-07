@@ -1,0 +1,13 @@
+{
+  "test": "v2 joint_track vs direct joint WLS; no model outcomes inspected",
+  "info": {
+    "rank_nuisance": 11,
+    "rank_track": 14,
+    "track_columns": 14,
+    "residual_dof": 65,
+    "valid": true
+  },
+  "maximum_coefficient_difference": 8.43769498715119e-15,
+  "maximum_standard_error_difference": 6.106226635438361e-16,
+  "rank_deficient_masked": true
+}

@@ -1,0 +1,23 @@
+{
+  "decision": "HOLD: research checkpoint only; do not deploy for planet confirmation",
+  "fixed_protocol_kept": true,
+  "fusion_nominal_5pct_test_operating_point": "FAILED point estimate: 21/216 simulated null series accepted; calibration 7/144",
+  "independent_known_alias_check": "FAILED: HD103720 5.435357710355711-day alias received score0.9998197555541992",
+  "shuffled_control": {
+    "frozen_one_sided_auc_le_0_6": true,
+    "observed_test_auc": 0.25171039094650205,
+    "inverted_score_auc": 0.748289609053498,
+    "assessment": "Not a clean near-chance control. The frozen one-sided check misses strong reverse discrimination; preserve the result and revise future controls symmetrically before another frozen test."
+  },
+  "interpretation": "High selected-candidate AUC does not establish calibration, alias rejection, or empirical planet accuracy. All learning labels came from the stated simulator; no true-negative labels were assigned to real noncatalogued stars.",
+  "next_requirement": "Revise candidate representation/training to model aliases conditional on known planetary signals, strengthen independent simulation families and a two-sided permutation control, freeze again, then evaluate without using the reserved stellar pool for tuning.",
+  "track_feature_validation": {
+    "status": "FAIL: track coefficient uncertainties are not identified",
+    "segments_checked": 1134,
+    "rank_deficient_segments": 1134,
+    "trial_period_days": 27.131893,
+    "scope": "Structural rank test on all simulated template designs; rank deficiency also follows from more columns than observations. It is not a new model performance evaluation.",
+    "cause": "Local segment fit includes all activity/nuisance columns; 12 or13 observations cannot identify14 or15 coefficients. Pseudoinverse gives a minimum-norm coefficient vector but does not identify the requested track uncertainty.",
+    "action": "Keep frozen run and all metrics. Do not deploy. Future feature implementation must fit one global nuisance model jointly with per-segment sinusoids and check residualised-design rank before a new frozen evaluation."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "known_global_coefficients_max_error": 5.051514762044462e-15,
+  "positive_rank_case": {
+    "rank_nuisance": 13,
+    "rank_track": 14,
+    "track_columns": 14,
+    "residual_dof": 63,
+    "valid": true
+  },
+  "rank_failure_mask_case": {
+    "rank_nuisance": 1,
+    "rank_track": 1,
+    "track_columns": 4,
+    "residual_dof": 28,
+    "valid": false
+  },
+  "rank_failure_all_masked": true,
+  "passed": true
+}

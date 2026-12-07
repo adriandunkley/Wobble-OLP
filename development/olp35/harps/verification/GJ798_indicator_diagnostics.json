@@ -1,0 +1,79 @@
+[
+  {
+    "indicator": "CRX",
+    "power_at_candidate": 0.00265659499585439,
+    "maximum_power": 0.2505031077590585,
+    "relative_power": 0.010605038075653671,
+    "peak_period_days": 2.293795188221937
+  },
+  {
+    "indicator": "dLW",
+    "power_at_candidate": 0.0337245668421271,
+    "maximum_power": 0.6200815747067572,
+    "relative_power": 0.0543873067960063,
+    "peak_period_days": 476.5359503531074
+  },
+  {
+    "indicator": "Halpha",
+    "power_at_candidate": 0.028944610528471904,
+    "maximum_power": 0.2360654653273649,
+    "relative_power": 0.12261264259188794,
+    "peak_period_days": 14.634501354414049
+  },
+  {
+    "indicator": "NaD1",
+    "power_at_candidate": 0.04352286912438416,
+    "maximum_power": 0.44534724817630017,
+    "relative_power": 0.09772793994486458,
+    "peak_period_days": 476.5359503531074
+  },
+  {
+    "indicator": "NaD2",
+    "power_at_candidate": 0.0567310788573493,
+    "maximum_power": 0.30115395615513624,
+    "relative_power": 0.18837899253139775,
+    "peak_period_days": 363.0750097928437
+  },
+  {
+    "indicator": "FWHM_DRS",
+    "power_at_candidate": 0.03442473853847627,
+    "maximum_power": 0.4978311290035643,
+    "relative_power": 0.06914942946090821,
+    "peak_period_days": 491.9080777838528
+  },
+  {
+    "indicator": "CONTRAST_DRS",
+    "power_at_candidate": 0.06163811466240462,
+    "maximum_power": 0.6139291035129327,
+    "relative_power": 0.1003994016731057,
+    "peak_period_days": 476.5359503531074
+  },
+  {
+    "indicator": "BIS",
+    "power_at_candidate": 0.0013183518451766487,
+    "maximum_power": 0.19616736445758293,
+    "relative_power": 0.006720546247955096,
+    "peak_period_days": 95.30719007062149
+  },
+  {
+    "indicator": "RHKp",
+    "power_at_candidate": 0.06286290173903777,
+    "maximum_power": 0.10660410496138384,
+    "relative_power": 0.5896855638139747,
+    "peak_period_days": 55.05108451732649
+  },
+  {
+    "indicator": "BERV",
+    "power_at_candidate": 0.0033366928007212324,
+    "maximum_power": 0.9955662661168345,
+    "relative_power": 0.003351552693459438,
+    "peak_period_days": 363.0750097928437
+  },
+  {
+    "indicator": "SNR_DRS",
+    "power_at_candidate": 0.0629004433317776,
+    "maximum_power": 0.3283197773369158,
+    "relative_power": 0.19158286424893103,
+    "peak_period_days": 167.57308144285096
+  }
+]

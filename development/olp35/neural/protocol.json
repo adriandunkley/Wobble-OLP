@@ -1,0 +1,143 @@
+{
+  "status": "DESIGN: correctness and label-task amendment before new generation",
+  "study": "OLP35 neural corrected-feature retraining",
+  "frozen_utc": "2026-12-07T02:57:39.812908+00:00",
+  "kind": "simulation on real cadence and formal uncertainty; not empirical planet validation",
+  "base_architecture": "Recovered v3_vet.py five-member SpecNet/PhaseNet/TrackNet/ScalNet Fusion; same layer sizes and 32-dimensional embedding",
+  "original_archive_sha256": "75b333659775a8fd68fadf818273f67fad2c0a33d238463eb28a82087be324ed",
+  "original_archive_drive_id": "1uXUIZN-3s8FvgXyef1VirchE3fqZeUNW",
+  "changes": "Regenerate views using corrected 15-learner nested smoother and formal weights; new 20 scalar semantics; raw powers replace invalid nominal FAP normalisation; star-disjoint tuning/calibration/test; retain CNN/GRU fusion architecture, train fresh",
+  "splits": {
+    "train": [
+      "HD224817",
+      "HD20003",
+      "GJ2126",
+      "GJ87",
+      "TOI175",
+      "HD149396",
+      "GJ691",
+      "GJ550",
+      "GJ667",
+      "GJ312",
+      "GJ367",
+      "HD285968",
+      "HD134060",
+      "GJ754"
+    ],
+    "tune": [
+      "GJ9191",
+      "GJ9774",
+      "GJ776"
+    ],
+    "calibration": [
+      "GJ616",
+      "GJ1132",
+      "HD114853",
+      "GJ514"
+    ],
+    "regression": [
+      "GJ472",
+      "GJ309",
+      "GJ1085",
+      "HD204961",
+      "GJ436",
+      "GJ676"
+    ],
+    "test": [
+      "HD457",
+      "HD221638",
+      "HD87109",
+      "HD89839",
+      "GJ9527",
+      "GJ9201"
+    ]
+  },
+  "data": "Thirty-three previously opened HARPS star cadences and formal uncertainties: 27 historical development stars including six reused regression stars, plus six newly selected non-development cadences held out from this v2 fit. No real velocities enter training or labels.",
+  "max_nights": 90,
+  "cadence_selection": "evenly spaced chronological ranks",
+  "templates_per_star": 6,
+  "scenarios_per_template": 12,
+  "families": [
+    "white",
+    "quasi_periodic",
+    "persistent"
+  ],
+  "outcome": "six null and six single-Keplerian injected scenarios per template, alternating",
+  "period_min_days": 2.5,
+  "period_max": "min(1500, span/2)",
+  "design_snr": [
+    3.0,
+    60.0
+  ],
+  "eccentricity": "half circular, half uniform[0,0.7]",
+  "activity_amplitude_error_ratio": [
+    0.5,
+    4.0
+  ],
+  "period_grid_oversample": 3,
+  "bands_days": [
+    2,
+    5,
+    10,
+    20,
+    35,
+    60,
+    100,
+    200,
+    null
+  ],
+  "candidate_selection": "one maximum in each band using nested below200 days and GLS at/above200; retain strongest two by raw power; bounded refinement one grid step",
+  "positive_label": "A selected candidate within 2% relative period of the single injected Keplerian; all other selected candidates are negative.",
+  "negative_label": "Every selected peak not within 2% of a true injected period, including aliases and wrong periods in injected series; all selected peaks from simulated planet-free series. Real noncatalogued stars are never labelled negative.",
+  "architecture_members": 5,
+  "epochs": 45,
+  "member_seeds": [
+    2026120700,
+    2026120701,
+    2026120702,
+    2026120703,
+    2026120704
+  ],
+  "supervised_loss": "fused BCE plus 0.3 times sum of four branch BCEs, unweighted; training data standardisation only",
+  "optimiser": "AdamW lr0.002 weight_decay0.001; original one-cycle schedule max_lr0.003; batch128",
+  "checkpoint_rule": "lowest tuning-star BCE after epoch10; no calibration/test outcomes used",
+  "augmentation": "original local-frequency mirror, phase/time reversal and random indicator dropout",
+  "baseline": "logistic regression C0.3 on same20 scalar features, train scaler only",
+  "negative_control": "same neural architecture one member on permuted training labels; tuning/test labels remain true; diagnostic only",
+  "threshold": "strictly exceed empirical calibration null-series maximum 95th percentile (higher quantile), separately per model",
+  "primary_metrics": [
+    "test null-series false positive fraction",
+    "test injected-series true period recovery fraction including misses",
+    "candidate ROC-AUC and AP on selected labelled rows",
+    "Fraction of injected series accepting at least one wrong frequency; report both correct and wrong accepted, and only wrong accepted."
+  ],
+  "uncertainty": "2000 bootstrap resamples of test star groups; descriptive six-group precision limit",
+  "inference_only_targets": [
+    "GJ798",
+    "HD103720"
+  ],
+  "blind_reserved_pool": "untouched",
+  "seed": 2026120700,
+  "version": "2",
+  "initial_protocol_sha256": "c94d7c731307fe154d5f5bcc1933e55850e39fd73f8a0e8d01fcb1af191b1029",
+  "simulation_seed_salt": "OLP35-neural-v2-",
+  "changes_v2": [
+    "Replace underdetermined local track regressions with global nuisance plus all segment sine/cosine columns; check residualised rank and positive degrees of freedom; mask invalid tracks.",
+    "Every selected candidate receives a label: one only if within 2% of the injected planet period, otherwise zero. Report wrong-frequency acceptance on injected series.",
+    "Preserve the full initial run. Original six test cadences become regression only. Six new non-development cadences were selected by name hash before simulated outcomes. Use a new deterministic simulation seed salt. Architecture, hyperparameters and threshold recipe remain unchanged."
+  ],
+  "fresh_cadence_selection": {
+    "salt": "OLP35-neural-fresh-validation-v2:",
+    "population": "All prepared stars in the three previously opened metadata cohorts, excluding the 27 development stars, GJ798 and HD103720.",
+    "targets": [
+      "HD457",
+      "HD221638",
+      "HD87109",
+      "HD89839",
+      "GJ9527",
+      "GJ9201"
+    ]
+  },
+  "track_method": "Global weighted transformed nuisance design and segment cosine/sine design. Project out the global nuisance, require full segment-design rank and positive residual degrees of freedom. Conditional residual variance multiplies the inverse identified Gram matrix. Mask every invalid track.",
+  "test_interpretation": "Six fresh cadence groups unused by the corrective v2 fit. The same simulator families are used; this is not a new astrophysical blind pool. Original test groups are explicitly retrospective regression."
+}

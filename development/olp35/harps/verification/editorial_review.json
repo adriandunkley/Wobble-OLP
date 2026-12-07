@@ -1,0 +1,20 @@
+{
+  "reviewer": "ChatGPT editorial review",
+  "reviewed_utc": "2026-12-07T02:56:39.228605+00:00",
+  "scope": [
+    "README.md title, six sections, commands, source links and qualifications",
+    "protocol_amendment.json explanation",
+    "review_notes.md and posthoc_review.csv notes, including sources and numerical qualifiers"
+  ],
+  "semantic_redundancy": "PASS",
+  "clarity": "PASS",
+  "basis": "Direct editorial reading, not a user test or authorship classifier. Data population, quality policy, detector, inferential limits and reproduction each serve separate purposes. Repeated retrospective/no-confirmation qualifications retained beside claims and source-data proof because each can be read independently.",
+  "specific_decisions": [
+    "No duplicate conclusion or outcome table added to methodology README; final numerical summary remains machine-readable.",
+    "Distinguished nightly full data from capped detector rows and original preparation reproduction from detection validation.",
+    "Separated relative indicator-power heuristic from significance or proof of activity in GJ798 diagnostic.",
+    "Separated frozen catalogue counts from later literature corrections; retained the original labels for audit and marked remaining review incomplete. Added spaces between quantities, units and prose; no performance claims inferred from descriptive counts."
+  ],
+  "readme_sha256": "08ddea1903ea504d48866a5dc285196a9a2e1a7ebc669d16e4961b1b8e21eda1",
+  "review_notes_sha256": "9c3857d63af2f62a01bea3549c74179b510e1098ac2812108a489e62e690219e"
+}

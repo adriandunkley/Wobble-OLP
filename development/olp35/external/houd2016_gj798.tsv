@@ -1,0 +1,193 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-07T02:44:20 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-07T02:44:20	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJ%2F822%2F97&-c=310.57826226+-52.69926454&-c.rs=60&-out.all=&-out.max=1000	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=310.578262-52.699265,rs=60.	
+#Constraint -out.max=1000
+
+#RESOURCE=yCat_18220097
+#Name: J/ApJ/822/97
+#Title: Rotation-Activity Correlations in K-M dwarfs. I. (Houdebine+, 2016)
+#INFO	ivoid=ivo://cds.vizier/j/apj/822/97	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apj/822/97	    IVOID of underlying data collection
+#INFO	creator=Houdebine E.R.	    First author or institution
+#INFO	cites=bibcode:2016ApJ...822...97H	    Article or Data origin sources
+#INFO	journal=ApJ	    Journal name
+#INFO	original_date=2016	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/822/97	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.18220097	    Dataset identifier that can be used for citation
+#INFO	publication_date=2018-03-12	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJ_822_97_table1:
+#Name: J/ApJ/822/97/table1
+#Title: Stellar parameters for our late-K dwarfs and computed [M/H] values derived from the [M/H]-radius correlation
+#Column	Star	(a11)	Star name	[ucd=meta.id;meta.main]
+#Column	Vmag	(F6.3)	[7.4/13] V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	Col	(F6.3)	[0.6/1.4] (R-I)c or (B-V) color index (1)	[ucd=phot.color;em.opt;em.opt]
+#Column	Teff	(I4)	[3780/4510] Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	[100/100] Teff uncertainty	[ucd=stat.error;phys.temperature.effective]
+#Column	Teffc	(I4)	[3700/4514] Teff+/-{sigma}	[ucd=phys.temperature.effective]
+#Column	e_Teffc	(I3)	[3/314] Teffc uncertainty	[ucd=stat.error]
+#Column	SpT	(a8)	Spectral type	[ucd=src.spType]
+#Column	Plx	(F6.2)	[17.6/286]? Hipparcos parallax	[ucd=pos.parallax]
+#Column	e_Plx	(F5.2)	[0.2/30]? plx uncertainty	[ucd=stat.error;pos.parallax]
+#Column	Dist	(F5.2)	[3.5/56.6]? Distance	[ucd=pos.distance;pos.heliocentric]
+#Column	VMag	(F6.3)	[6.8/12.6]? V-band absolute magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_VMag	(F6.3)	[0.01/0.9]? VMag uncertainty	[ucd=stat.error;phot.mag;em.opt.V]
+#Column	R*	(F6.3)	[0.09/1.1]? Stellar radius	[ucd=phys.size.radius]
+#Column	e_R*	(F6.3)	[0.01/0.3]? R* uncertainty	[ucd=stat.error]
+#Column	R*c	(F6.3)	[0.1/1.1]? Radius corrected for Teff effects	[ucd=phys.size.radius]
+#Column	[M/H]	(F5.2)	[-1.5/0.8]? Metallicity	[ucd=phys.abund]
+#Column	[M/H]c	(F6.3)	[-2.7/-0.002]? [M/H] computed from the [M/H]-radius relationship	[ucd=phys.abund]
+#Column	D	(A1)	Display derived parameters (tables 2 and/or table 7)	[ucd=meta.ref.url]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+Star	Vmag	Col	Teff	e_Teff	Teffc	e_Teffc	SpT	Plx	e_Plx	Dist	VMag	e_VMag	R*	e_R*	R*c	[M/H]	[M/H]c	D	SimbadName	_RA	_DE
+ 	mag	mag	K	K	K	K	 	mas	mas	pc	mag	mag	Rsun	Rsun	Rsun	[Sun]	[Sun]	 	 	deg	deg
+-----------	------	------	----	---	----	---	--------	------	-----	-----	------	------	------	------	------	-----	------	-	----------	---------	---------
+Gl 798     	 8.820	 0.748	4090	100	4135	120	dK6.5   	 82.31	 1.07	12.10	 8.397	 0.048	 0.549	 0.050	 0.567	-1.50	-0.478	*	Gl 798    	310.57826	-52.69926
+
+#Table	J_ApJ_822_97_table2:
+#Name: J/ApJ/822/97/table2
+#Title: Inverted stellar parameters Teff, logg, [Fe/H], and vsini for HARPS and SOPHIE objects using our atlas-based PCA method
+#Column	Star	(a11)	Star name (G1)	[ucd=meta.id;meta.main]
+#Column	l_Teff	(A2)	[<=] Limit flag on Teff	[ucd=meta.code.error;phys.temperature.effective]
+#Column	Teff	(I4)	[3500/4560] Effective temperature	[ucd=phys.temperature.effective]
+#Column	logg	(F4.1)	[4.5/5] Log of surface gravity	[ucd=phys.gravity]
+#Column	[Fe/H]	(F5.2)	[-1.1/-0.06] Metallicity	[ucd=phys.abund.Z]
+#Column	vsini	(F4.1)	[1/12.7] Rotational speed	[ucd=phys]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+Star	l_Teff	Teff	logg	[Fe/H]	vsini	SimbadName	_RA	_DE
+ 	 	K	[cm/s2]	[Sun]	km/s	 	deg	deg
+-----------	--	----	----	-----	----	----------	---------	---------
+Gl 798     	  	4300	 5.0	-0.50	 2.0	Gl 798    	310.57826	-52.69926
+
+#Table	J_ApJ_822_97_table3:
+#Name: J/ApJ/822/97/table3
+#Title: Stellar parameters and the values of vsini from Houdebine, 2010, J/MNRAS/407/1657 for our dM2 stars
+#Column	Star	(a11)	Star name	[ucd=meta.id;meta.main]
+#Column	Vmag	(F6.3)	[7.3/15.8] V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	(R-I)c	(F6.3)	[1/1.8]? (R-I)_C_ color index	[ucd=phot.color;em.opt.R;em.opt.I]
+#Column	Teff	(I4)	[3148/3741] Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	[100] Teff uncertainty	[ucd=stat.error;phys.temperature.effective]
+#Column	SpT	(a7)	Spectral type	[ucd=src.spType]
+#Column	Plx	(F7.3)	[18/549]? Hipparcos parallax	[ucd=pos.parallax]
+#Column	e_Plx	(F5.2)	[0.1/40]? Plx uncertainty	[ucd=stat.error;pos.parallax]
+#Column	VMag	(F6.3)	[8.5/14.3]? Absolute V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_VMag	(F7.4)	[0.008/1]? VMag uncertainty	[ucd=stat.error;phot.mag;em.opt.V]
+#Column	R*	(F6.3)	[0.08/1.4]? Stellar radius	[ucd=phys.size.radius]
+#Column	e_R*	(F6.3)	[0.01/0.7]? R* uncertainty	[ucd=stat.error]
+#Column	l_vsini	(A1)	Limit flag on vsini	[ucd=meta.code.error;phys.veloc.rotat]
+#Column	vsini	(F5.2)	[0.4/80]? Rotational speed	[ucd=phys]
+#Column	l_P/sini	(A1)	Limit flag on P/sini	[ucd=meta.code.error]
+#Column	P/sini	(F6.3)	[0.2/66]? Projected rotational period	[ucd=time.period]
+#Column	e_P/sini	(F5.2)	[0.05/29]? P/sini negative uncertainty	[ucd=stat.error]
+#Column	E_P/sini	(F6.2)	[0.05/330]? P/sini positive uncertainty	[ucd=stat.error;stat.max]
+#Column	f_E_P/sini	(A1)	[i:] i=infinite ; :=uncertainty flag on P/sini	[ucd=meta.code]
+#Column	[M/H]	(F6.3)	[-1.8/1.3]? Metallicity from litterature (not for table 3)	[ucd=phys.abund]
+#Column	[M/H]c	(F6.3)	[-1.8/0.5]? Metallicity (1)	[ucd=phys.abund]
+#Column	H10	(I3)	Display data from Houdebine, 2010, J/MNRAS/407/1657, if any	[ucd=meta.ref.url]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_ApJ_822_97_table4:
+#Name: J/ApJ/822/97/table4
+#Title: Stellar parameters and the values of vsini from Houdebine+ (2015ApJ...801..106H) and [M/H] compiled from the literature for our targets in our list of dM3 stars
+#Column	Star	(a11)	Star name	[ucd=meta.id;meta.main]
+#Column	Vmag	(F6.3)	[7.3/15.8] V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	(R-I)c	(F6.3)	[1/1.8]? (R-I)_C_ color index	[ucd=phot.color;em.opt.R;em.opt.I]
+#Column	Teff	(I4)	[3148/3741] Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	[100] Teff uncertainty	[ucd=stat.error;phys.temperature.effective]
+#Column	SpT	(a7)	Spectral type	[ucd=src.spType]
+#Column	Plx	(F7.3)	[18/549]? Hipparcos parallax	[ucd=pos.parallax]
+#Column	e_Plx	(F5.2)	[0.1/40]? Plx uncertainty	[ucd=stat.error;pos.parallax]
+#Column	VMag	(F6.3)	[8.5/14.3]? Absolute V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_VMag	(F7.4)	[0.008/1]? VMag uncertainty	[ucd=stat.error;phot.mag;em.opt.V]
+#Column	R*	(F6.3)	[0.08/1.4]? Stellar radius	[ucd=phys.size.radius]
+#Column	e_R*	(F6.3)	[0.01/0.7]? R* uncertainty	[ucd=stat.error]
+#Column	l_vsini	(A1)	Limit flag on vsini	[ucd=meta.code.error;phys.veloc.rotat]
+#Column	vsini	(F5.2)	[0.4/80]? Rotational speed	[ucd=phys]
+#Column	l_P/sini	(A1)	Limit flag on P/sini	[ucd=meta.code.error]
+#Column	P/sini	(F6.3)	[0.2/66]? Projected rotational period	[ucd=time.period]
+#Column	e_P/sini	(F5.2)	[0.05/29]? P/sini negative uncertainty	[ucd=stat.error]
+#Column	E_P/sini	(F6.2)	[0.05/330]? P/sini positive uncertainty	[ucd=stat.error;stat.max]
+#Column	f_E_P/sini	(A1)	[i:] i=infinite ; :=uncertainty flag on P/sini	[ucd=meta.code]
+#Column	[M/H]	(F6.3)	[-1.8/1.3]? Metallicity from litterature (not for table 3)	[ucd=phys.abund]
+#Column	[M/H]c	(F6.3)	[-1.8/0.5]? Metallicity (1)	[ucd=phys.abund]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_ApJ_822_97_table5:
+#Name: J/ApJ/822/97/table5
+#Title: Stellar parameters and the values of vsini and [M/H] compiled from the literature for our targets in our list of dM4 stars
+#Column	Star	(a11)	Star name	[ucd=meta.id;meta.main]
+#Column	Vmag	(F6.3)	[7.3/15.8] V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	(R-I)c	(F6.3)	[1/1.8]? (R-I)_C_ color index	[ucd=phot.color;em.opt.R;em.opt.I]
+#Column	Teff	(I4)	[3148/3741] Effective temperature	[ucd=phys.temperature.effective]
+#Column	e_Teff	(I3)	[100] Teff uncertainty	[ucd=stat.error;phys.temperature.effective]
+#Column	SpT	(a7)	Spectral type	[ucd=src.spType]
+#Column	Plx	(F7.3)	[18/549]? Hipparcos parallax	[ucd=pos.parallax]
+#Column	e_Plx	(F5.2)	[0.1/40]? Plx uncertainty	[ucd=stat.error;pos.parallax]
+#Column	VMag	(F6.3)	[8.5/14.3]? Absolute V-band magnitude	[ucd=phot.mag;em.opt.V]
+#Column	e_VMag	(F7.4)	[0.008/1]? VMag uncertainty	[ucd=stat.error;phot.mag;em.opt.V]
+#Column	R*	(F6.3)	[0.08/1.4]? Stellar radius	[ucd=phys.size.radius]
+#Column	u_R*	(A1)	Uncertainty flag on R* (only for table 5)	[ucd=meta.code.error]
+#Column	e_R*	(F6.3)	[0.01/0.7]? R* uncertainty	[ucd=stat.error]
+#Column	l_vsini	(A1)	Limit flag on vsini	[ucd=meta.code.error;phys.veloc.rotat]
+#Column	vsini	(F5.2)	[0.4/80]? Rotational speed	[ucd=phys]
+#Column	l_P/sini	(A1)	Limit flag on P/sini	[ucd=meta.code.error]
+#Column	P/sini	(F6.3)	[0.2/66]? Projected rotational period	[ucd=time.period]
+#Column	e_P/sini	(F5.2)	[0.05/29]? P/sini negative uncertainty	[ucd=stat.error]
+#Column	E_P/sini	(F6.2)	[0.05/330]? P/sini positive uncertainty	[ucd=stat.error;stat.max]
+#Column	f_E_P/sini	(A1)	[i:] i=infinite ; :=uncertainty flag on P/sini	[ucd=meta.code]
+#Column	[M/H]	(F6.3)	[-1.8/1.3]? Metallicity from litterature (not for table 3)	[ucd=phys.abund]
+#Column	[M/H]c	(F6.3)	[-1.8/0.5]? Metallicity (1)	[ucd=phys.abund]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+#Table	J_ApJ_822_97_table7:
+#Name: J/ApJ/822/97/table7
+#Title: Values of vsini we derived for the stars in our late-K stellar sample
+#Column	Star	(a11)	Star name (G1)	[ucd=meta.id;meta.main]
+#Column	HFWHM	(F8.5)	[0.09/0.3]? HARPS FWHM; in Angstroms unit	[ucd=spect.line.width]
+#Column	e_HFWHM	(F7.4)	[0.001/0.004]? HFWHM 3{sigma} uncertainty	[ucd=stat.error]
+#Column	SFWHM	(F7.4)	[0.1/0.3]? SOPHIE FWHM; in Angstroms unit	[ucd=spect.line.width]
+#Column	e_SFWHM	(F7.4)	[0.003/0.004]? SFWHM 3{sigma} uncertainty	[ucd=stat.error]
+#Column	RV	(F7.2)	[-83.5/245]? Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	l_Hvsini	(A1)	Limit flag on Hvsini	[ucd=meta.code.error]
+#Column	Hvsini	(F5.2)	? HARPS rotational speed	[ucd=phys]
+#Column	u_Hvsini	(A1)	Uncertainty flag on Hvsini	[ucd=meta.code.error]
+#Column	e_Hvsini	(F5.2)	[0.1/0.7]? Negative 3{sigma} uncertainty on Hvsini	[ucd=stat.error]
+#Column	E_Hvsini	(F5.2)	[0.1/0.5]? Positive 3{sigma} uncertainty on Hvsini	[ucd=stat.error;stat.max]
+#Column	l_Svsini	(A1)	Limit flag on Svsini	[ucd=meta.code.error]
+#Column	Svsini	(F5.2)	? SOPHIE rotational speed	[ucd=phys]
+#Column	u_Svsini	(A1)	Uncertainty flag on Svsini	[ucd=meta.code.error]
+#Column	e_Svsini	(F5.2)	[0.2/1.1]? Negative 3{sigma} uncertainty on Svsini	[ucd=stat.error]
+#Column	E_Svsini	(F5.2)	[0.2/0.5]? Positive 3{sigma} uncertainty on Svsini	[ucd=stat.error;stat.max]
+#Column	vsini1	(F5.2)	[0/40]? Other value of vsini	[ucd=phys.veloc.rotat]
+#Column	vsini2	(F5.2)	[2/10.8]? Second other value of vsini	[ucd=phys.veloc.rotat]
+#Column	l_P/sini	(A1)	Limit flag on P/sini	[ucd=meta.code.error]
+#Column	P/sini	(F5.2)	? Projected rotational period	[ucd=time.period]
+#Column	f_P/sini	(A1)	a=Rutten (1987, J/A+A/177/131) ; := uncertainty flag on P/sini	[ucd=meta.code]
+#Column	E_P/sini	(F5.2)	[0.2/74]? Positive 3{sigma} uncertainty on P/sini	[ucd=stat.error;stat.max]
+#Column	e_P/sini	(F5.2)	[0.2/24]? Negative 3{sigma} uncertainty on P/sini	[ucd=stat.error]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	_RA	(F9.5)	Right Ascension (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.ra;meta.main]
+#Column	_DE	(F9.5)	Declination (J2000) from SIMBAD (not part of the original data)	[ucd=pos.eq.dec;meta.main]
+Star	HFWHM	e_HFWHM	SFWHM	e_SFWHM	RV	l_Hvsini	Hvsini	u_Hvsini	e_Hvsini	E_Hvsini	l_Svsini	Svsini	u_Svsini	e_Svsini	E_Svsini	vsini1	vsini2	l_P/sini	P/sini	f_P/sini	E_P/sini	e_P/sini	SimbadName	_RA	_DE
+ 	0.1nm	0.1nm	0.1nm	0.1nm	km/s	 	km/s	 	km/s	km/s	 	km/s	 	km/s	km/s	km/s	km/s	 	d	 	d	d	 	deg	deg
+-----------	--------	-------	-------	-------	-------	-	-----	-	-----	-----	-	-----	-	-----	-----	-----	-----	-	-----	-	-----	-----	----------	---------	---------
+Gl 798     	 0.12890	 0.0028	       	       	 -45.71	 	 1.28	 	 0.46	 0.40	 	     	 	     	     	     	     	 	21.70	 	15.00	 6.60	Gl 798    	310.57826	-52.69926
+

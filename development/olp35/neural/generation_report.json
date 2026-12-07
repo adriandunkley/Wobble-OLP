@@ -1,0 +1,302 @@
+{
+  "completed": [
+    {
+      "target": "HD224817",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "19c97c8678bcda56183328df8c0c6c5d69458d402a329e155ffefbecd64c2d0f",
+      "seconds": 3.5667998790740967
+    },
+    {
+      "target": "HD20003",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "12b40d33bd496c73ed5bfdc1bdf89f69ff2b47caab2d1e73f8db16217e8e8e3a",
+      "seconds": 3.8689754009246826
+    },
+    {
+      "target": "GJ2126",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "6bde651b1b7746354a42af3cfa4be139aab8944998ec65145cd7b12dec57caa6",
+      "seconds": 4.40457820892334
+    },
+    {
+      "target": "GJ87",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "a104e4fb86b2aedc3ed93a36b1f0f099378c24b02813f58a7098eb35e9dc7ad8",
+      "seconds": 4.251113414764404
+    },
+    {
+      "target": "TOI175",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "b1cc9143fbf3e6980ff9698a8f2a299eb24a6a0b58239034647edcea3e3c3335",
+      "seconds": 2.681027412414551
+    },
+    {
+      "target": "HD149396",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "eedd972f93a3fe691c1800efd4976949d8f45ee5e9f9a7c479c7c745eeb89b33",
+      "seconds": 3.473238945007324
+    },
+    {
+      "target": "GJ691",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "02b5b2bcd0b2416a696b8c681bb0e7074202531a284b76fe630eca5a3848eb74",
+      "seconds": 3.5406744480133057
+    },
+    {
+      "target": "GJ550",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "cbaa773b0eb990d9e7d024de6d1236a9e309680b96b968343d3b222ab128ba1e",
+      "seconds": 3.7228715419769287
+    },
+    {
+      "target": "GJ667",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "6e2303474b36145485c2445865885e55c62235147a9239292baa7d74f925a72c",
+      "seconds": 3.976330280303955
+    },
+    {
+      "target": "GJ312",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "1691f95b160de6f57f30011da79a9648e1ab1df5c8bbdd8064c786c74ba181df",
+      "seconds": 3.876194715499878
+    },
+    {
+      "target": "GJ367",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "eea5b0315630f44029fe315b1b9232899d5e81f0b55b050a04cf91b8e646ece3",
+      "seconds": 4.239118337631226
+    },
+    {
+      "target": "HD285968",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "996b3b9d1b4340264bbd1df9f36540b0b39ced351b058cb1e68c0214ebde56ee",
+      "seconds": 4.066824913024902
+    },
+    {
+      "target": "HD134060",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "b590dd705c27457603a07a5fac6c3ed6d142e817a0f810d0cf012e276828878a",
+      "seconds": 3.830838441848755
+    },
+    {
+      "target": "GJ754",
+      "split": "train",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "1839f65f102f7bb2662c94a716f10fe6cd5ccd585b989604a52e4c719b9717dd",
+      "seconds": 3.487459421157837
+    },
+    {
+      "target": "GJ9191",
+      "split": "tune",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "2a728bf92f9b535bab2490bbde523d5f33e423ccffd4a4090ae56ed2b8c8c8cc",
+      "seconds": 3.9623632431030273
+    },
+    {
+      "target": "GJ9774",
+      "split": "tune",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "78012f0376c68df582a661e6f4d0fb74e676f99da2d1046546ce284157b78882",
+      "seconds": 4.163804531097412
+    },
+    {
+      "target": "GJ776",
+      "split": "tune",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "d3a0a7af232cec7cacc22868a86e3d5ad1180a4b21c355b013cc1724fc9db49a",
+      "seconds": 3.878049612045288
+    },
+    {
+      "target": "GJ616",
+      "split": "calibration",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "91271dc7657cfacccf20064b15e218cd887b348393227a247fff7afdf89bf234",
+      "seconds": 3.9278061389923096
+    },
+    {
+      "target": "GJ1132",
+      "split": "calibration",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "94d2c3d1e927982e8f49138db70b9d421c25d7808005885eead8563977f158f3",
+      "seconds": 2.501880645751953
+    },
+    {
+      "target": "HD114853",
+      "split": "calibration",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "830cfb2e1727622bd1f4aa334e3edf564f54aac38463781a96e3c51aa49454ec",
+      "seconds": 3.623281240463257
+    },
+    {
+      "target": "GJ514",
+      "split": "calibration",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "6380ba6b41e0f5e89eb2022706707a0c21bcce1c795bb39313d0a3d78a581a86",
+      "seconds": 3.5332698822021484
+    },
+    {
+      "target": "GJ472",
+      "split": "regression",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "534a234056d7021d5930157cdf02d8ebf1602baf951a1cb0e9a6a0dc26ec0266",
+      "seconds": 4.396606206893921
+    },
+    {
+      "target": "GJ309",
+      "split": "regression",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "3032e5933037fa4f946c9516f63f2168333e6675ce613300613026021a751365",
+      "seconds": 3.9624459743499756
+    },
+    {
+      "target": "GJ1085",
+      "split": "regression",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "ded44a0b65bcca18cb6af1fe6d8ca1798a16a3ad2288def89ff22f7131a3cb12",
+      "seconds": 3.9957377910614014
+    },
+    {
+      "target": "HD204961",
+      "split": "regression",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "8e9acf7a66fc08ceb80db66c62e267475a833a6f5068ad0b323b4c093979ef67",
+      "seconds": 3.798485517501831
+    },
+    {
+      "target": "GJ436",
+      "split": "regression",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "c68ec03723338c3da580139bc6fef1b745cdc048ad311c66fdcfdebb203f2401",
+      "seconds": 3.607132911682129
+    },
+    {
+      "target": "GJ676",
+      "split": "regression",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "f97892e94d22537dd30fcfd9e24c104a0244075ffa731b0983363d1be9ea5613",
+      "seconds": 3.997478723526001
+    },
+    {
+      "target": "HD221638",
+      "split": "test",
+      "nights": 54,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "1fc7aee0b2224aee356d8d74395a681a222e470acd0195b6a883850928e9a38f",
+      "seconds": 2.53072452545166
+    },
+    {
+      "target": "HD457",
+      "split": "test",
+      "nights": 90,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "3e80a3126e10ccde897140b50a50c24d4b49284cbfb4b54bed79ab2db0ca1933",
+      "seconds": 4.1602864265441895
+    },
+    {
+      "target": "HD87109",
+      "split": "test",
+      "nights": 42,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "8a6d28fe166d3298fb48202191ebab2d3737e8df618ce583633cd1ac1bb0601d",
+      "seconds": 2.1511003971099854
+    },
+    {
+      "target": "GJ9527",
+      "split": "test",
+      "nights": 41,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "dfe0cdcddb7bbcfaeecf2b60cc56e78f2e8d0ee0098d18b3e8e3d458ec17c23e",
+      "seconds": 1.9653151035308838
+    },
+    {
+      "target": "HD89839",
+      "split": "test",
+      "nights": 88,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "ed0f22d58ea9c8b77659622dab85ca6b6b52ed37b4b173232d262683938eadbc",
+      "seconds": 3.9444668292999268
+    },
+    {
+      "target": "GJ9201",
+      "split": "test",
+      "nights": 86,
+      "candidates": 144,
+      "cases": 72,
+      "cadence_file_sha256": "c618c3f45bde9d22b7857aa1fe7c94b5489ab6a32338433c8635c5ac2bb30090",
+      "seconds": 3.904078245162964
+    }
+  ],
+  "failures": []
+}

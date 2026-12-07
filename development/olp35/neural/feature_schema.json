@@ -1,0 +1,110 @@
+{
+  "scalar_features": [
+    {
+      "index": 0,
+      "name": "log_period_days",
+      "definition": "Base-10 logarithm of the locally refined candidate period in days."
+    },
+    {
+      "index": 1,
+      "name": "log_cycles",
+      "definition": "Base-10 logarithm of observing span divided by candidate period."
+    },
+    {
+      "index": 2,
+      "name": "log_nights",
+      "definition": "Base-10 logarithm of retained observing nights."
+    },
+    {
+      "index": 3,
+      "name": "gls_power",
+      "definition": "GLS fractional weighted variance reduction at the selected grid point."
+    },
+    {
+      "index": 4,
+      "name": "lin_power",
+      "definition": "Linear-activity-decorrelation power at the selected grid point."
+    },
+    {
+      "index": 5,
+      "name": "nested_power",
+      "definition": "Corrected nested OLP power at the selected grid point."
+    },
+    {
+      "index": 6,
+      "name": "lin_minus_gls_power",
+      "definition": "LIN power minus GLS power."
+    },
+    {
+      "index": 7,
+      "name": "nested_minus_gls_power",
+      "definition": "Nested power minus GLS power."
+    },
+    {
+      "index": 8,
+      "name": "log_amplitude_error_ratio",
+      "definition": "Natural logarithm of one plus fitted semiamplitude divided by median formal error."
+    },
+    {
+      "index": 9,
+      "name": "log_amplitude_residual_rms_ratio",
+      "definition": "Natural logarithm of one plus fitted semiamplitude divided by transformed weighted residual RMS."
+    },
+    {
+      "index": 10,
+      "name": "maximum_indicator_power",
+      "definition": "Largest GLS power among available canonical activity indicators at the selected grid point."
+    },
+    {
+      "index": 11,
+      "name": "window_power_at_candidate",
+      "definition": "Squared magnitude of the formal-weighted complex sampling phasor at the refined frequency."
+    },
+    {
+      "index": 12,
+      "name": "phase_coverage",
+      "definition": "Fraction of ten equal phase bins with at least one observation."
+    },
+    {
+      "index": 13,
+      "name": "half_phase_cosine",
+      "definition": "Cosine of the angle between sinusoid coefficient vectors from two chronological halves after linear nuisance fits."
+    },
+    {
+      "index": 14,
+      "name": "half_amplitude_ratio",
+      "definition": "Smaller half-series fitted amplitude divided by the larger, or zero if unavailable."
+    },
+    {
+      "index": 15,
+      "name": "half_comparison_valid",
+      "definition": "One when both half-series fits meet the implemented observation-count and nonzero-amplitude checks; otherwise zero."
+    },
+    {
+      "index": 16,
+      "name": "two_era_balance",
+      "definition": "Four times the post-upgrade observing fraction times its complement."
+    },
+    {
+      "index": 17,
+      "name": "log_error_cv_plus_one",
+      "definition": "Natural logarithm of one plus the formal-error coefficient of variation."
+    },
+    {
+      "index": 18,
+      "name": "nested_mean_coefficient_sum",
+      "definition": "Mean sum of nonnegative learner weights across nested outer folds."
+    },
+    {
+      "index": 19,
+      "name": "log_mean_cadence_days",
+      "definition": "Base-10 logarithm of observing span divided by retained nights."
+    }
+  ],
+  "spectral_view": "34 by 65: three centres f/2, f and 2f, each with nested, GLS and nine canonical indicator powers; final channel is the sampling window.",
+  "phase_view": "11 by 24: transformed velocity residual, phase coverage and nine canonical indicator curves.",
+  "scalar_scaling": "Mean and population standard deviation fitted on training stars only; constant columns use scale one.",
+  "score": "Mean of five sigmoid outputs. This is not an astrophysical planet probability.",
+  "v2_labels": "One exactly when a selected period lies within 2% of the injected period; every other selected peak is zero.",
+  "track_view": "8 by 6: joint global-fit segment cosine and sine amplitudes, conditional errors, normalised time and valid mask; unused rows are zero."
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Final report source and all rendered PDF pages; saved evidence links and claim locators",
+  "report_sha256": "b778b5f9dae3bc09df9befa64353baee23cbd4e65b610f03be564c1c40edfa54",
+  "pdf_sha256": "ecb77a8d2b6904c5717266b023785c845fb07d965dbacf6da6921451d9a9bd27",
+  "pdf_md5": "dd28ec0e10f1e46e20158682ba83bfa8",
+  "pages_rendered_and_visually_inspected": 8,
+  "outside_page_boundary_words": [],
+  "broken_report_links": [],
+  "claim_rows_checked": 21,
+  "portable_espresso_preparation_exact_csv_sha256": "9ec1911b38b0c8f9e75ce893ddfa8cc9916d3dbd8ea85b8909360475deb3454b",
+  "semantic_review": {
+    "retained": "Distinct limits on retrospective survey scores, the independent-instrument known-host control, conditional orbit fits, and simulator-only neural predictions. Repeated scope warnings serve different evidence classes.",
+    "edits": "Copy-edit repaired spacing, clarified free-period circular fit and source type, corrected author attribution and a missing numerical-table link. Final layout prevents short table splits and numerical wrapping.",
+    "outcome": "No further substantive prose changes required; no numerical result altered.",
+    "not_claimed": "External peer review, authorship detection, or newly validated astrophysical claims."
+  },
+  "package_status": "Report ready; this record precedes final archive and remote delivery verification."
+}

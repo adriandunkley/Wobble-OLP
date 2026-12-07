@@ -1,0 +1,38 @@
+{
+  "decision": "HOLD: research checkpoint; do not use these scores to confirm a planet",
+  "fixed_protocol_kept": true,
+  "fresh_cadence_null_false_positive_fraction": 0.2638888888888889,
+  "nominal_calibration_target": 0.05,
+  "correction": "Initial underdetermined tracks and missing wrong-period negative labels repaired under a frozen amendment; initial run preserved.",
+  "rank_check": {
+    "candidates": 4752,
+    "valid_tracks": 4752,
+    "masked_tracks": 0,
+    "minimum_valid_track_residual_dof": 22,
+    "valid_tracks_have_full_rank": true,
+    "interpretation": "Full rank and positive degrees of freedom establish the conditional WLS calculation only; learned transformations and correlated noise remain outside these formal errors."
+  },
+  "shuffled_control": {
+    "frozen_one_sided_pass": false,
+    "auc": 0.6481111341488701,
+    "inverted_auc": 0.3518888658511299,
+    "distance_from_chance": 0.14811113414887012,
+    "scope": "One shuffled training replicate with true tuning-label checkpoint selection. This is a diagnostic, not an exchangeable permutation test or proof of no leakage."
+  },
+  "known_alias_scores": [
+    {
+      "target": "HD103720",
+      "period_days": 5.435357710355711,
+      "amplitude_ms": 52.25302439054256,
+      "source": "nested",
+      "neural_score": 0.00047107547288760543,
+      "simulation_threshold": 0.09691183269023895,
+      "exceeds_simulation_threshold": false,
+      "nights": 85,
+      "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+      "meaning": "simulation-trained score, not planet probability or discovery significance"
+    }
+  ],
+  "scope": "All learning labels derive from synthetic velocities and indicators on real cadence/error inputs. No real noncatalogued negative labels; no independent stellar-population calibration.",
+  "initial_run": "All initial scores, failures, arrays, weights and code remain under initial_run; the changed classification task makes initial and corrected AUCs noncomparable."
+}

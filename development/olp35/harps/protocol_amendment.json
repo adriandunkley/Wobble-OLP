@@ -1,0 +1,23 @@
+{
+  "type": "input_metadata_correction",
+  "before_protocol_sha256": "403a4807a43c8caae7860063ed8817d0fe89fe3ef7e3e3e030143169016133d9",
+  "after_protocol_sha256": "d348bc2b417b96abf4ffbf09dcea73019174159fc63fc8422bbf2e486864884d",
+  "old_era_boundary_bjd": 2457163.0,
+  "new_era_boundary_bjd": 2457170.0,
+  "affected_targets": [
+    "GJ472",
+    "GJ3648",
+    "GJ3830",
+    "GJ559B",
+    "GJ588",
+    "GJ613.0",
+    "GJ656",
+    "GJ695.1",
+    "GJ9482",
+    "HD104006",
+    "HD114330",
+    "HD129956"
+  ],
+  "reason": "Recovered historical config.py establishes2457170 convention; earlier supplied constant affected12 nights. All other preparation rules and detector parameters stay fixed. Saved completed results with identical input hashes are reused; changed input hashes are recomputed. No candidate outcomes used to choose change.",
+  "recorded_utc": "2026-12-07T02:49:52.292370+00:00"
+}

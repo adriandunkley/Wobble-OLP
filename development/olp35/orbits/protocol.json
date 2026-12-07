@@ -1,0 +1,26 @@
+{
+  "study": "Wobble-OLP 3.5 conditional orbital follow-up",
+  "status_at_freeze": "DESIGN",
+  "type": "empirical retrospective",
+  "question": "Does the previously selected GJ798 signal remain stable under raw reconstruction, nuisance-model changes and eccentric Keplerian fitting?",
+  "targets": ["GJ798", "HD103720"],
+  "GJ798_candidate_period_days": 27.131893,
+  "GJ798_local_period_bounds_days": [24.0, 30.0],
+  "HD103720_known_period_days": 4.5557,
+  "HD103720_alias_period_days": 5.435125,
+  "nuisance_models": ["era offsets plus quadratic trend", "era offsets plus quadratic trend plus simultaneous linear indicator coefficients"],
+  "noise_model": "independent Gaussian formal variance plus one fitted nonnegative jitter variance per fitted series",
+  "eccentricity_caps": [0.3, 0.8],
+  "model_comparisons": ["no orbit", "candidate fixed circular", "local period search circular", "local period search eccentric"],
+  "uncertainty": "499 parametric bootstrap draws for fixed-period circular amplitude, conditional on the fitted diagonal noise model and selected frequency; leave-one-night-out sensitivity",
+  "search": "dense uniform frequency scan for circular model; seeded differential evolution and local polish for eccentric model, with circular solution as an explicit competing point",
+  "seed": 20261206,
+  "limits": [
+    "All GJ798 frequency bounds were chosen after the previous exploratory screen; no independent detection significance is claimed.",
+    "BIC differences are descriptive within the stated fitted model and do not correct the historical survey search or establish a planet.",
+    "The old and reconstructed HARPS inputs are the same instrument and largely the same measurements, not independent confirmation.",
+    "Any mass or semimajor axis is conditional on a planetary interpretation, a supplied stellar mass, and the small-companion approximation.",
+    "Eccentricity bounds are sensitivity checks, not validated eccentricity priors.",
+    "No reserved stellar pool is opened."
+  ]
+}

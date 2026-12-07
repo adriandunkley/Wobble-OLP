@@ -1,0 +1,16 @@
+{
+  "metadata_whitelist": 551,
+  "historical_kept": 539,
+  "new_eligible": 551,
+  "full_nights": 52198,
+  "scan_nights": 50220,
+  "thinned_stars": 22,
+  "raw_exposures": 148823,
+  "valid_exposures": 136232,
+  "development_stars": 27,
+  "metadata_source_hashes": {
+    "star_table2.csv": "3a62a29e3ee15da7bbd85faa62d73b847db35587c8b780a2496236beb2692cd5",
+    "star_table3.csv": "dc85561b9a6e7ece44605cf64b2258bac6c4e34e9eb05f91ab484e46aa6d7155",
+    "star_table.csv": "6e10431334b3c832cc82bd6f9b882010cf1e961b53dcd0de69775d92b8a8ed00"
+  }
+}

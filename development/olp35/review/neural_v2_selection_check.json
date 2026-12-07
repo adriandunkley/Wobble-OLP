@@ -1,0 +1,22 @@
+{
+  "population_size": 522,
+  "salt": "OLP35-neural-fresh-validation-v2:",
+  "hash_selected_first_six": [
+    "HD457",
+    "HD221638",
+    "HD87109",
+    "HD89839",
+    "GJ9527",
+    "GJ9201"
+  ],
+  "declared_fresh_test": [
+    "HD457",
+    "HD221638",
+    "HD87109",
+    "HD89839",
+    "GJ9527",
+    "GJ9201"
+  ],
+  "matches": true,
+  "protocol_sha256": "84c98ce72e82eab61e4714b46458ee13a1cb05da73c2e8295d5041c8698ee539"
+}

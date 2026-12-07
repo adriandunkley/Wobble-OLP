@@ -1,0 +1,6 @@
+{
+  "cadence": "GJ776_replay.npz",
+  "maximum_outer_group_prediction_change": 0.0,
+  "passed": true,
+  "scope": "outcomes perturbed in each outer group; entire smoother refitted; feature covariates and formal errors fixed"
+}

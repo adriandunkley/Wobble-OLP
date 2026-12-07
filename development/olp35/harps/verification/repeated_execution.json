@@ -1,0 +1,10 @@
+{
+  "target": "GJ1085",
+  "input_sha256_equal": true,
+  "rows_exactly_equal": true,
+  "independent_execution_modes": [
+    "one-worker fresh runtime check",
+    "three-worker expanded screen"
+  ],
+  "number_peak_rows": 32
+}

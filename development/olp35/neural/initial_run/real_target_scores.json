@@ -1,0 +1,50 @@
+[
+  {
+    "target": "GJ798",
+    "period_days": 26.70876253879286,
+    "amplitude_ms": 1.527974048872837,
+    "source": "nested",
+    "neural_score": 0.2662566602230072,
+    "simulation_threshold": 0.15556833148002625,
+    "exceeds_simulation_threshold": true,
+    "nights": 65,
+    "input_sha256": "5801be00e299c7ce8e67b7e04a6e78d08fc351464f417ed8cac1c8843ca7b634",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  },
+  {
+    "target": "GJ798",
+    "period_days": 615.3586446932637,
+    "amplitude_ms": 1.6528232357034225,
+    "source": "GLS",
+    "neural_score": 0.00027300583315081894,
+    "simulation_threshold": 0.15556833148002625,
+    "exceeds_simulation_threshold": false,
+    "nights": 65,
+    "input_sha256": "5801be00e299c7ce8e67b7e04a6e78d08fc351464f417ed8cac1c8843ca7b634",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  },
+  {
+    "target": "HD103720",
+    "period_days": 4.5556680183211,
+    "amplitude_ms": 87.01637536590879,
+    "source": "nested",
+    "neural_score": 0.9999982118606567,
+    "simulation_threshold": 0.15556833148002625,
+    "exceeds_simulation_threshold": true,
+    "nights": 85,
+    "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  },
+  {
+    "target": "HD103720",
+    "period_days": 5.435357710355711,
+    "amplitude_ms": 52.25302439054256,
+    "source": "nested",
+    "neural_score": 0.9998197555541992,
+    "simulation_threshold": 0.15556833148002625,
+    "exceeds_simulation_threshold": true,
+    "nights": 85,
+    "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+    "meaning": "simulation-trained score, not planet probability or discovery significance"
+  }
+]

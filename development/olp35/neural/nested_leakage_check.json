@@ -1,0 +1,7 @@
+{
+  "cadence": "GJ436_replay.npz",
+  "replay_sha256": "e831f132e1a84b0fb2af3656ac37ba25e1fc711e5d7e2a41f9bca8b20f4be7cb",
+  "maximum_outer_group_prediction_change": 0.0,
+  "passed": true,
+  "scope": "Each held-out outer group perturbed and complete smoother refitted, with covariates and formal errors fixed."
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "target": "GJ798",
+    "requested_period_days": 27.131893,
+    "locally_refined_period_days": 27.14351565084178,
+    "neural_score": 0.26696428656578064,
+    "ensemble_scores": [
+      0.24315181374549866,
+      0.3408277928829193,
+      0.18217982351779938,
+      0.18085508048534393,
+      0.3878069221973419
+    ],
+    "nights": 65,
+    "input_sha256": "5801be00e299c7ce8e67b7e04a6e78d08fc351464f417ed8cac1c8843ca7b634",
+    "automatic_selection": false,
+    "interpretation": "post hoc simulator-trained ranking score; not a planet probability; simulated automatic-search FPR does not apply"
+  },
+  {
+    "target": "HD103720",
+    "requested_period_days": 5.435125,
+    "locally_refined_period_days": 5.435357710355711,
+    "neural_score": 0.00047107560822041706,
+    "ensemble_scores": [
+      0.0008612973615527153,
+      0.0006188390543684363,
+      8.325902308570221e-05,
+      0.0002814393665175885,
+      0.0005105432355776429
+    ],
+    "nights": 85,
+    "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+    "automatic_selection": false,
+    "interpretation": "post hoc simulator-trained ranking score; not a planet probability; simulated automatic-search FPR does not apply"
+  },
+  {
+    "target": "HD103720",
+    "requested_period_days": 4.5557,
+    "locally_refined_period_days": 4.5556680183211,
+    "neural_score": 0.9995097875595093,
+    "ensemble_scores": [
+      0.9999895095825195,
+      0.9980496168136597,
+      0.999920129776001,
+      0.999678373336792,
+      0.9999113082885742
+    ],
+    "nights": 85,
+    "input_sha256": "4e0c30fba20d542c348a9b0d48da33c32e4ce5e349d3f92a6ac098c04a3c338a",
+    "automatic_selection": false,
+    "interpretation": "post hoc simulator-trained ranking score; not a planet probability; simulated automatic-search FPR does not apply"
+  }
+]
